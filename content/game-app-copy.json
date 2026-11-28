@@ -171,10 +171,11 @@
       },
       {
         "heading": "One game across two store names",
-        "text": "On Google Play, you'll find the game as Possum Café: Cosy Barista Game. Night Shift at Possum's Café is the same possum-barista game. The Android version contains ads.",
+        "text": "On Google Play, you'll find the game as Possum Café: Cosy Barista Game. Night Shift at Possum's Café is the same possum-barista game. The Android game itself does not contain ads.",
         "sources": [
           "https://samfa12.itch.io/possum-cafe",
-          "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe"
+          "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe",
+          "https://samfa12.com/games/possum-cafe/"
         ]
       }
     ],
@@ -189,9 +190,9 @@
       },
       {
         "question": "Is the Android version ad-free?",
-        "answer": "No. The Android version contains ads. Check Google Play for current details.",
+        "answer": "Yes. The Android game itself does not contain ads.",
         "sources": [
-          "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe"
+          "https://samfa12.com/games/possum-cafe/"
         ]
       }
     ],
