@@ -122,6 +122,10 @@
       {
         "label": "View on Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe"
+      },
+      {
+        "label": "Play Spawn edition",
+        "url": "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
       }
     ],
     "sortOrder": 2,

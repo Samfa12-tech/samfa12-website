@@ -40,10 +40,11 @@
       "action": "create",
       "officialSources": [
         "https://samfa12.itch.io/possum-cafe",
-        "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe"
+        "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe",
+        "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
       ],
       "notes": "Resolve current display name against the same Google Play package and itch product; retain verified former/platform titles as aliases, not duplicate pages.",
-      "pageModified": "2026-11-11"
+      "pageModified": "2026-11-29"
     },
     {
       "id": "game-the-last-guard",
