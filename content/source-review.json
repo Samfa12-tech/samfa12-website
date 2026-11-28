@@ -93,6 +93,14 @@
           "access": "read-public-source",
           "reviewedAt": "2026-11-29",
           "notes": "The canonical and shared URLs returned the same title, description, cover and canonical public listing."
+        },
+        {
+          "url": "https://samfa12.com/games/possum-cafe/",
+          "identity": "Direct owner confirmation of ad behaviour, recorded on the Samfa12 project page",
+          "access": "owner-confirmation",
+          "reviewedAt": "2026-11-29",
+          "publicLink": false,
+          "notes": "Sam confirmed the Android game itself does not contain ads. Google Play displays a conflicting Contains ads badge for this package. The badge is store metadata and was not used as evidence of in-game behaviour."
         }
       ],
       "engineReview": {
