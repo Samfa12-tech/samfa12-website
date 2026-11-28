@@ -86,6 +86,13 @@
           "url": "https://samfa12.itch.io/possum-cafe",
           "identity": "samfa12.itch.io /possum-cafe",
           "access": "read-public-source"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe",
+          "identity": "Night Shift at Possum’s Cafe by Samfa12 on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-11-29",
+          "notes": "The canonical and shared URLs returned the same title, description, cover and canonical public listing."
         }
       ],
       "engineReview": {
