@@ -519,6 +519,251 @@
         "method": "ASCII-only copy; URL spans counted as 23. No installed twitter-text validator found.",
         "hashtags": 2
       }
+    },
+    "tlg2-target-priority-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-22",
+      "status": "Public Wavedash single-player release dated 22 November; listing rechecked 29 November. Powder runners and jetpack raiders are listed threats. WebGPU is required; no device performance or multiplayer claim.",
+      "sources": [
+        "https://wavedash.com/games/the-last-guard-2-hold-the-wall",
+        "https://samfa12.com/games/the-last-guard-2/"
+      ],
+      "rationale": "Explains the aiming decision created by threats at different heights, separate from generic launch and army-size promotion.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 261,
+        "xWeightedCharacters": 227,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "reef-sweep-ready-menu-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-26",
+      "status": "Public website update records a verified Wavedash publication observation on 26 November UTC. The change removes the fixed splash wait after island-render and input-readiness; no measured loading-time or frame-rate improvement claimed.",
+      "sources": [
+        "https://samfa12.com/updates/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/content/game-app-copy.json",
+        "https://wavedash.com/games/reef-sweep"
+      ],
+      "rationale": "Connects a small readiness check to getting into play. Does not imply changed island graphics or depend on an absent before-and-after.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 255,
+        "xWeightedCharacters": 241,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "dust-spawn-shout-the-bar-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-25",
+      "status": "Released Spawn Shout the Bar update dated 25 November, public listing rechecked 29 November. Only the Spawn remake is described; existing Android, Wavedash and unfinished itch editions are separate.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/dust-on-the-river",
+        "https://samfa12.com/games/dust-on-the-river/"
+      ],
+      "rationale": "A specific social response in the pub, distinct from older adaptation, frontier-premise and release-overview posts.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 268,
+        "xWeightedCharacters": 244,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "gremlin-spawn-trophies-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-26",
+      "status": "Spawn Trophies From the Table public update dated 26 November. Achievement trophies are confirmed there. No claim that five planned boards in the itch prototype are complete or that the editions have matching features.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/gremlin-grenade-pinball",
+        "https://samfa12.com/games/gremlin-grenade-pinball/"
+      ],
+      "rationale": "The odd trophy shapes give an achievement system some character; distinct from the earlier live-grenade premise.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 273,
+        "xWeightedCharacters": 243,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "possum-spawn-usuals-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-28",
+      "status": "Spawn edition released 28 November, listing and website rechecked 29 November. Public description establishes neighbours' usuals and Table Seven's story. No claim about the older Android or itch edition's story content.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe",
+        "https://samfa12.com/games/possum-cafe/"
+      ],
+      "rationale": "Focuses on recurring customers as people rather than another general cafe-service promotion.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 272,
+        "xWeightedCharacters": 257,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "drink-wavedash-fixed-ending-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-28",
+      "status": "First-party website records Wavedash launch on 28 November. Fixed ending, sparse dialogue and consequential choices are existing documented game design. Direct Wavedash listing read was unavailable this review; no new narrative-feature claim.",
+      "sources": [
+        "https://samfa12.com/updates/",
+        "https://samfa12.com/games/drink/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/content/game-app-copy.json",
+        "https://wavedash.com/games/drink"
+      ],
+      "rationale": "Uses the new browser destination to explain a specific narrative constraint, distinct from the earlier Drink/Sober cross-media angle.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 248,
+        "xWeightedCharacters": 239,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "what-we-save-return-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Publicly described third Broken Road novel. Copy concerns the story only, without implying an available edition. Amazon could not be read live; the catalogue's planned 1 December delivery date is not used as release evidence.",
+      "sources": [
+        "https://samfa12.com/books/what-we-save/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/content/book-music-copy.json"
+      ],
+      "rationale": "The concrete return to Auster with refugees, wounded soldiers and grain differs from Book 2's moving-convoy problem. Worth revisiting as the third book approaches its listed date, without a premature release announcement.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 275,
+        "xWeightedCharacters": 259,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "concubine-rituals-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Existing science-fiction novel premise in the current public catalogue. No new manuscript, word-count, revision or edition-availability claim.",
+      "sources": [
+        "https://samfa12.com/books/concubine/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/content/book-music-copy.json"
+      ],
+      "rationale": "Describes how Seren attempts resistance through rituals and assumptions rather than repeating the old abstract power-and-personhood promotion.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 274,
+        "xWeightedCharacters": 261,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "mandible-two-objectives-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Existing playable RTS-lite prototype; current public itch listing explicitly distinguishes holding strongpoints from destroying a colony. Not a new-update announcement.",
+      "sources": [
+        "https://samfa12.itch.io/mandible-wars",
+        "https://samfa12.com/games/mandible-wars/"
+      ],
+      "rationale": "A practical explanation of the two win conditions, distinct from the previously used broad phone-RTS overview.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 276,
+        "xWeightedCharacters": 262,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "breakfast-beat-endless-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Existing browser game, current itch listing confirms Endless Mode unlocks after wave 12. Not the separate Breakfast Beat-down game or a newly released feature.",
+      "sources": [
+        "https://samfa12.itch.io/breakfast-beat",
+        "https://samfa12.com/games/breakfast-beat/"
+      ],
+      "rationale": "An explicit player goal and its follow-on survival challenge, separate from the earlier musical-sequencer design angle.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 241,
+        "xWeightedCharacters": 226,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "tlg2-arsenal-carryover-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Released single-player WebGPU game. The deployed public website says Arsenal upgrades carry into later runs; its exact generated page at the reviewed repository head was checked. No unverified reset, account-sync or performance claim.",
+      "sources": [
+        "https://samfa12.com/games/the-last-guard-2/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/games/the-last-guard-2/index.html",
+        "https://wavedash.com/games/the-last-guard-2-hold-the-wall"
+      ],
+      "rationale": "Explains what salvage means for the next attempt rather than another target-selection or horde-scale post.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 252,
+        "xWeightedCharacters": 232,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "reef-sweep-good-boy-charm-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-29",
+      "status": "Existing public One More Dive update dated 4 November: befriending Good Boy over three days, adding a collected charm and inviting him aboard. Rechecked via the public website update history; direct patch-note details were not independently playable here. No new companion feature claimed.",
+      "sources": [
+        "https://samfa12.com/updates/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/3340f6ed0c44eb04762fd177156fb18560d8c70e/content/game-app-copy.json",
+        "https://wavedash.com/games/reef-sweep/patch-notes"
+      ],
+      "rationale": "A specific use for a collected keepsake and a way to bring a companion on boat travel. Distinct from recent HOME guidance, mask mist, campaign launch and historical Hermit/farm captions.",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. No matching attachment proposed; copy stands alone."
+      },
+      "validation": {
+        "rawCharacters": 268,
+        "xWeightedCharacters": 254,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
     }
   },
   "manualCandidates": {
@@ -618,6 +863,28 @@
         "method": "ASCII-only copy; URL spans counted as 23. No installed twitter-text validator found.",
         "hashtags": 2
       }
+    },
+    "possum-spawn-rory-screenshot-1": {
+      "reviewedAt": "2026-11-29",
+      "evidenceDate": "2026-11-28",
+      "sources": [
+        "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe",
+        "https://samfa12.com/games/possum-cafe/"
+      ],
+      "status": "Released Spawn edition. Official listing identifies this as a screenshot from the maker's play on 28 November. Downloaded and visually inspected 29 November: Rory, dialogue, barista, order cards and game HUD visible. It is separate from the website's promotional launch illustration.",
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/7c871d23-9d4b-4a1a-9095-595edbba401e/seo-preview/seo-thumbnail/value.5a787b3467f898cc554f144abc186bdd93240cdde187a07b055f1a09959d3f6d.webp",
+        "publishing": "Existing 1152x648 game screenshot. Current workflow cannot attach it; manual upload only. The public source remains the asset handoff."
+      },
+      "rationale": "Rory's visible strategic-return line makes a specific recurring-customer caption possible.",
+      "approval": "Manual alternative to possum-spawn-usuals-1, not an extra scheduled post. Check actual X posts and the live Buffer queue for overlap before using.",
+      "caption": "Rory calls it a 'strategic return'. A familiar face back at the counter in the Spawn edition of Night Shift at Possum's Cafe. Actual in-game screenshot. https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe #CozyGames #IndieGames",
+      "validation": {
+        "rawCharacters": 234,
+        "xWeightedCharacters": 199,
+        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "hashtags": 2
+      }
     }
   },
   "withheld": {
@@ -636,6 +903,10 @@
     "chrome-pack-historical-clip-20261122": {
       "reviewedAt": "2026-11-22",
       "reason": "No automatic post added from the inspected historical prototype footage: the terrain/tunnel angle overlaps recent launch material and the CTF terrain post recorded for 20 November. The actual renderer clip is a directed local bot session from 10 November, 40 seconds with capture pauses removed; it is not current-release, online-human-play or performance evidence. Promotional cover artwork is AI-generated and must not be described as gameplay."
+    },
+    "pack-reuse-review-20261129": {
+      "reviewedAt": "2026-11-29",
+      "reason": "Both completed owner-supplied Chrome Coalition and Reef Sweep packs were inspected and every manifest asset hash matched. Historical Chrome prototype footage has directed bots and capture-pause edits; Reef resident footage uses staged careers and cinematic cameras. No fresh, unmatched angle in those older media was selected for automatic scheduling. Existing manual suggestions remain alternatives, not extra posting runs."
     }
   }
 }
