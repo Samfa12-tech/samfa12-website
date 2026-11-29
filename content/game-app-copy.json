@@ -177,6 +177,26 @@
           "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe",
           "https://samfa12.com/games/possum-cafe/"
         ]
+      },
+      {
+        "heading": "The Spawn edition",
+        "text": "Take the late shift, learn the neighbours’ usuals, and find out why Table Seven matters.",
+        "links": [
+          {
+            "label": "Play Spawn edition",
+            "url": "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
+          }
+        ],
+        "illustration": {
+          "src": "/assets/thumbnails/possum-cafe-spawn-launch.webp",
+          "width": 1200,
+          "height": 800,
+          "alt": "Pixel-art illustration of a possum behind a warmly lit café counter beside a rainy river at night",
+          "caption": "Promotional illustration for the Spawn edition."
+        },
+        "sources": [
+          "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
+        ]
       }
     ],
     "faqs": [
