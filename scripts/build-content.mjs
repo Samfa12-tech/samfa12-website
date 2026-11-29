@@ -119,7 +119,9 @@ function productPage(plan, project, content) {
   const audioPreview = content.audioPreview ? `<section class="product-prose" data-theme-player><h2>${html(content.audioPreview.title)}</h2><audio id="product-theme-audio" controls preload="none" aria-label="${html(content.audioPreview.title)}" src="${html(safeUrl(content.audioPreview.src))}"><a href="${html(safeUrl(content.audioPreview.src))}">Listen to the island theme</a></audio><div hidden data-theme-controls><div class="product-actions"><button type="button" class="project-link" data-theme-toggle aria-controls="product-theme-audio" aria-pressed="false">${html(content.audioPreview.title)}</button></div></div><p data-theme-status role="status" aria-live="polite"></p><script src="/assets/reef-sweep-theme-player.js" defer></script></section>` : "";
   const prose = (item) => {
     const actions = (item.links || []).map(({ label, url }) => link(label, url)).join(" ");
-    return `<section class="product-prose"><h2>${html(item.heading)}</h2><p>${html(item.text)}</p>${actions ? `<div class="product-actions">${actions}</div>` : ""}</section>`;
+    const artwork = item.illustration;
+    const figure = artwork ? `<figure style="margin:1rem 0 0"><img src="${html(safeUrl(artwork.src))}" alt="${html(artwork.alt)}" width="${Number(artwork.width)}" height="${Number(artwork.height)}" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:16px"><figcaption>${html(artwork.caption)}</figcaption></figure>` : "";
+    return `<section class="product-prose"><h2>${html(item.heading)}</h2><p>${html(item.text)}</p>${actions ? `<div class="product-actions">${actions}</div>` : ""}${figure}</section>`;
   };
   const details = (content.details || []).filter((item)=>item.kind!=="planned").map(prose).join("\n");
   const planned = (content.details || []).filter((item)=>item.kind==="planned").map(prose).join("\n");
