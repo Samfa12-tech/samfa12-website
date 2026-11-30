@@ -440,6 +440,26 @@
       "combined": {
         "paidUnits": 299
       }
+    },
+    {
+      "capturedAt": "2026-11-30T02:24:26.661Z",
+      "itch": {
+        "views": 6842,
+        "downloads": 241,
+        "purchases": 2
+      },
+      "steam": {
+        "netUnits": 28
+      },
+      "googlePlay": {
+        "netPaidAppPurchases": 252
+      },
+      "amazon": {
+        "netUnits": 17
+      },
+      "combined": {
+        "paidUnits": 299
+      }
     }
   ]
 }
