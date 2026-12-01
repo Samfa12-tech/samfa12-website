@@ -1,7 +1,7 @@
 [
   {
     "route": "/",
-    "pageModified": "2026-11-28"
+    "pageModified": "2026-12-02"
   },
   {
     "route": "/games/",
@@ -53,7 +53,7 @@
   },
   {
     "route": "/links/",
-    "pageModified": "2026-11-04"
+    "pageModified": "2026-12-02"
   },
   {
     "route": "/join/",
