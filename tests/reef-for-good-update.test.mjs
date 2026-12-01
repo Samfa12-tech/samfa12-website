@@ -29,5 +29,5 @@ test('November ledger includes all seven confirmed allocations and records the F
   assert.match(ledger, /Earnings confirmed · Donation made/);
   assert.doesNotMatch(page, /across (?:these )?five games|five-game breakdown|November statement pending/);
   assert.doesNotMatch(ledger, /CapySurf|Kyler|Pending payment/);
-  assert.match(ledger, /Verified against the Foundation’s tax receipt/);
+  assert.ok(ledger.includes('href="/reef-for-good/reef-for-good-november-2026-receipt-redacted.pdf">View the redacted Foundation receipt (PDF)</a>'));
 });
