@@ -31,3 +31,21 @@ test('November ledger includes all seven confirmed allocations and records the F
   assert.doesNotMatch(ledger, /CapySurf|Kyler|Pending payment/);
   assert.ok(ledger.includes('href="/reef-for-good/reef-for-good-november-2026-receipt-redacted.pdf">View the redacted Foundation receipt (PDF)</a>'));
 });
+
+test('closed campaign shows confirmed community gifts separately and still links to every November game', () => {
+  const ledger = page.indexOf('id="ledger"');
+  const supporters = page.indexOf('id="community-contributions"');
+  const play = page.indexOf('id="play"');
+  assert.ok(ledger > 0 && supporters > ledger && play > supporters);
+  const community = page.match(/<section id="community-contributions"[\s\S]*?<\/section>/)?.[0];
+  assert.match(community, /Kyler Blue<\/a> made a personal donation/);
+  assert.match(community, /Out of Tokens Studio<\/a>.*also made a separate donation/);
+  assert.match(community, /match.*estimated, so it isn.t counted as paid/);
+  assert.match(page, /new plays do not count towards the closed November fundraiser/);
+  assert.doesNotMatch(page, /donation details and confirmation still to come|final amount and donation confirmation will be recorded/);
+  const games = page.match(/<section id="play"[\s\S]*?<\/section>/)?.[0];
+  assert.deepEqual(
+    [...games.matchAll(/href="https:\/\/wavedash\.com\/games\/([^"]+)"/g)].map(([, slug]) => slug).sort(),
+    ['chrome-coalition', 'drink', 'dust-on-the-river', 'reef-sweep', 'spin-vector', 'the-last-guard', 'the-last-guard-2-hold-the-wall'],
+  );
+});
