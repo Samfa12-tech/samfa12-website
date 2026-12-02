@@ -700,7 +700,7 @@
       },
       {
         "heading": "Third in The Broken Road",
-        "text": "This is Book 3 of 3 in The Broken Road. At the 23 September 2026 check, Amazon Australia offered the Kindle edition for preorder with delivery scheduled for 1 December 2026. Check Amazon for current availability.",
+        "text": "This is Book 3 of 3 in The Broken Road. The Kindle edition was released on 1 December 2026.",
         "sources": [
           "https://www.amazon.com.au/dp/B0HC46KFJP"
         ]
@@ -717,8 +717,8 @@
         ]
       },
       {
-        "question": "When is the Kindle edition scheduled?",
-        "answer": "The Kindle edition was scheduled for 1 December 2026 when Amazon Australia was checked on 23 September. Check Amazon for current availability.",
+        "question": "Has the Kindle edition been released?",
+        "answer": "Yes. The Kindle edition was released on 1 December 2026. Follow the Read on Kindle link for the Amazon listing.",
         "sources": [
           "https://www.amazon.com.au/dp/B0HC46KFJP"
         ]
