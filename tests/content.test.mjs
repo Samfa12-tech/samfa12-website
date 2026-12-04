@@ -361,7 +361,7 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
 
 test("Spawn labels include the verified editions and Red Line", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-party-bus","game-possum-cafe","game-red-line","game-spin-vector","game-the-last-guard"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-spin-vector","game-the-last-guard"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
@@ -370,4 +370,19 @@ test("Spawn labels include the verified editions and Red Line", () => {
   assert.match(hero,/Play on Spawn/);
   assert.match(hero,/Earlier browser edition/);
   assert.match(hero,/Earlier Android edition/);
+});
+
+test("December homepage gives the new book the lead and keeps the game links visible without JS", () => {
+  const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  assert.match(home, /<h1[^>]*>What We Save<\/h1>/);
+  assert.match(home, /https:\/\/www\.amazon\.com\.au\/dp\/B0HC46KFJP/);
+  assert.ok(home.includes('href="/books/the-broken-road/"'));
+  assert.ok(home.includes('href="/reef-for-good/#ledger"'));
+  const spotlight = home.split("<!-- content:grid:start -->")[1].split("<!-- content:grid:end -->")[0];
+  assert.deepEqual([...spotlight.matchAll(/data-project-id="([^"]+)"/g)].map(match => match[1]), [
+    "game-reef-sweep", "game-the-horde", "game-dust-on-the-river", "game-possum-cafe", "app-pocket-chordsmith", "game-chrome-coalition",
+  ]);
+  for (const slug of ["dust-on-the-river", "night-shift-at-possum-s-cafe"]) {
+    assert.ok(spotlight.includes(`class="project-link project-link-primary" href="https://www.spawn.co/@samfa12/${slug}"`));
+  }
 });

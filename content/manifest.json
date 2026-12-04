@@ -15,7 +15,7 @@
         "https://www.spawn.co/@samfa12/dust-on-the-river"
       ],
       "notes": "Separate VideoGame entity from the book. Cross-link the adaptation; do not use the Amazon book as the game sameAs.",
-      "pageModified": "2026-11-27"
+      "pageModified": "2026-12-04"
     },
     {
       "id": "game-drink",
@@ -44,7 +44,7 @@
         "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
       ],
       "notes": "Resolve current display name against the same Google Play package and itch product; retain verified former/platform titles as aliases, not duplicate pages.",
-      "pageModified": "2026-11-29"
+      "pageModified": "2026-12-04"
     },
     {
       "id": "game-the-last-guard",

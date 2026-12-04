@@ -4,7 +4,7 @@
     "category": "Games",
     "type": "Game",
     "status": "Published",
-    "description": "Make a new life in an 1890s Victorian river town, with station work and a bushranger past. Play in your browser on Wavedash or on Android through Google Play.",
+    "description": "Step off the train under a borrowed name. Find stock work, earn your place in a river town and try to stay ahead of an old debt.",
     "tags": [
       "Game",
       "Adventure",
@@ -15,6 +15,10 @@
     "accent": "cyan",
     "imageFit": "contain",
     "links": [
+      {
+        "label": "Play Spawn edition",
+        "url": "https://www.spawn.co/@samfa12/dust-on-the-river"
+      },
       {
         "url": "https://samfa12.itch.io/dust-on-the-river",
         "label": "Play on itch.io"
@@ -33,6 +37,10 @@
       }
     ],
     "cardLinks": [
+      {
+        "label": "Play Spawn edition",
+        "url": "https://www.spawn.co/@samfa12/dust-on-the-river"
+      },
       {
         "url": "https://samfa12.itch.io/dust-on-the-river",
         "label": "Play on itch.io"
@@ -55,7 +63,9 @@
     "thumbnailAlt": "Cover image for Dust on the River",
     "id": "game-dust-on-the-river",
     "detailUrl": "/games/dust-on-the-river/",
-    "engine": "Three.js"
+    "engine": "Three.js",
+    "homepageRank": 3,
+    "homepageSize": "standard"
   },
   {
     "title": "Drink",
@@ -105,7 +115,7 @@
     "category": "Games",
     "type": "Game",
     "status": "Published",
-    "description": "Take the night shift as a possum barista. Serve drinks and treats to animal customers through quiet moments and café rushes. Available on Google Play.",
+    "description": "Run a late-night café as a possum barista. Learn your neighbours’ usual orders and find out what’s going on at Table Seven.",
     "tags": [
       "Game",
       "Arcade",
@@ -116,16 +126,16 @@
     "featured": true,
     "links": [
       {
+        "label": "Play Spawn edition",
+        "url": "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
+      },
+      {
         "label": "Play on itch.io",
         "url": "https://samfa12.itch.io/possum-cafe"
       },
       {
         "label": "View on Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.samsmall.possumcafe"
-      },
-      {
-        "label": "Play Spawn edition",
-        "url": "https://www.spawn.co/@samfa12/night-shift-at-possum-s-cafe"
       }
     ],
     "sortOrder": 2,
@@ -133,7 +143,9 @@
     "thumbnailAlt": "Cover image for Night Shift at Possum's Cafe",
     "id": "game-possum-cafe",
     "detailUrl": "/games/possum-cafe/",
-    "engine": "HTML5"
+    "engine": "HTML5",
+    "homepageRank": 4,
+    "homepageSize": "standard"
   },
   {
     "title": "The Last Guard",
@@ -223,7 +235,7 @@
       "Windows"
     ],
     "featured": true,
-    "homepageRank": 4,
+    "homepageRank": 2,
     "homepageSize": "standard",
     "accent": "spark",
     "imageFit": "contain",
@@ -827,9 +839,7 @@
     "thumbnail": "assets/thumbnails/no-wall-to-hold-amazon-cover.jpg",
     "thumbnailAlt": "Cover for No Wall to Hold, Book 2 of The Broken Road Trilogy",
     "id": "book-no-wall-to-hold",
-    "detailUrl": "/books/no-wall-to-hold/",
-    "homepageRank": 1,
-    "homepageSize": "hero"
+    "detailUrl": "/books/no-wall-to-hold/"
   },
   {
     "title": "What We Save",
@@ -1072,8 +1082,6 @@
       "Pocket Audio"
     ],
     "featured": true,
-    "homepageRank": 3,
-    "homepageSize": "standard",
     "links": [
       {
         "label": "Play on itch.io",
@@ -1315,8 +1323,6 @@
       "Samfa12"
     ],
     "featured": true,
-    "homepageRank": 2,
-    "homepageSize": "standard",
     "links": [
       {
         "label": "Play on Spawn",
@@ -1939,7 +1945,9 @@
         "width": 1280
       }
     ],
-    "engine": "Babylon.js"
+    "engine": "Babylon.js",
+    "homepageRank": 1,
+    "homepageSize": "standard"
   },
   {
     "id": "game-chrome-coalition",
@@ -1979,7 +1987,7 @@
       }
     ],
     "homepageRank": 6,
-    "homepageSize": "wide",
+    "homepageSize": "standard",
     "engine": "Three.js"
   },
   {
