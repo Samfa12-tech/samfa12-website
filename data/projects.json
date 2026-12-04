@@ -64,7 +64,7 @@
     "id": "game-dust-on-the-river",
     "detailUrl": "/games/dust-on-the-river/",
     "engine": "Three.js",
-    "homepageRank": 3,
+    "homepageRank": 4,
     "homepageSize": "standard"
   },
   {
@@ -144,7 +144,7 @@
     "id": "game-possum-cafe",
     "detailUrl": "/games/possum-cafe/",
     "engine": "HTML5",
-    "homepageRank": 4,
+    "homepageRank": 5,
     "homepageSize": "standard"
   },
   {
@@ -217,7 +217,9 @@
     ],
     "thumbnailAlt": "The Last Guard 2 cover showing a guard at a mounted gun, facing an orc army beneath a lightning storm",
     "id": "game-the-last-guard-2",
-    "detailUrl": "/games/the-last-guard-2/"
+    "detailUrl": "/games/the-last-guard-2/",
+    "homepageRank": 3,
+    "homepageSize": "standard"
   },
   {
     "title": "The Horde — Ray Tracing Tech Demo",
@@ -384,7 +386,7 @@
       "Source Available"
     ],
     "featured": false,
-    "homepageRank": 5,
+    "homepageRank": 6,
     "homepageSize": "standard",
     "accent": "green",
     "imageFit": "contain",
@@ -1919,6 +1921,10 @@
       {
         "label": "Watch the release trailer",
         "url": "https://youtu.be/T4-xGIkh2QA"
+      },
+      {
+        "label": "Reef for Good: November results and receipt",
+        "url": "/reef-for-good/#ledger"
       }
     ],
     "cardLinks": [
@@ -1986,8 +1992,6 @@
         "url": "https://www.spawn.co/@samfa12/samfa12-s-chrome-coalition-spawn-edition"
       }
     ],
-    "homepageRank": 6,
-    "homepageSize": "standard",
     "engine": "Three.js"
   },
   {

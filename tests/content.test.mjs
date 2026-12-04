@@ -377,11 +377,15 @@ test("December homepage gives the new book the lead and keeps the game links vis
   assert.match(home, /<h1[^>]*>What We Save<\/h1>/);
   assert.match(home, /https:\/\/www\.amazon\.com\.au\/dp\/B0HC46KFJP/);
   assert.ok(home.includes('href="/books/the-broken-road/"'));
-  assert.ok(home.includes('href="/reef-for-good/#ledger"'));
+  assert.ok(!home.includes('href="/reef-for-good/'));
+  const reef = fs.readFileSync(path.join(root, "games/reef-sweep/index.html"), "utf8");
+  assert.ok(reef.includes('href="/reef-for-good/#ledger"'));
+  assert.match(reef, /Reef for Good: November results and receipt/);
   const spotlight = home.split("<!-- content:grid:start -->")[1].split("<!-- content:grid:end -->")[0];
   assert.deepEqual([...spotlight.matchAll(/data-project-id="([^"]+)"/g)].map(match => match[1]), [
-    "game-reef-sweep", "game-the-horde", "game-dust-on-the-river", "game-possum-cafe", "app-pocket-chordsmith", "game-chrome-coalition",
+    "game-reef-sweep", "game-the-horde", "game-the-last-guard-2", "game-dust-on-the-river", "game-possum-cafe", "app-pocket-chordsmith",
   ]);
+  assert.ok(spotlight.includes('class="project-link project-link-primary" href="https://wavedash.com/games/the-last-guard-2-hold-the-wall"'));
   for (const slug of ["dust-on-the-river", "night-shift-at-possum-s-cafe"]) {
     assert.ok(spotlight.includes(`class="project-link project-link-primary" href="https://www.spawn.co/@samfa12/${slug}"`));
   }
