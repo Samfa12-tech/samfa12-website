@@ -1909,12 +1909,10 @@
       ],
       "inSitemap": true,
       "incoming": [
-        "/",
         "/games/",
         "/updates/"
       ],
       "incomingMain": [
-        "/",
         "/games/",
         "/updates/"
       ],
@@ -2603,10 +2601,12 @@
       ],
       "inSitemap": true,
       "incoming": [
+        "/",
         "/games/",
         "/updates/"
       ],
       "incomingMain": [
+        "/",
         "/games/",
         "/updates/"
       ],
@@ -3495,11 +3495,11 @@
       ],
       "inSitemap": true,
       "incoming": [
-        "/",
+        "/games/reef-sweep/",
         "/links/"
       ],
       "incomingMain": [
-        "/",
+        "/games/reef-sweep/",
         "/links/"
       ],
       "localAssetCount": 11,
