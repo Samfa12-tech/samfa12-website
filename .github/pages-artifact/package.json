@@ -1,0 +1,8 @@
+{
+  "name": "samfa12-pages-artifact-probe",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@actions/artifact": "2.1.8"
+  }
+}
