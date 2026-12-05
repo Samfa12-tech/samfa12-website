@@ -16,12 +16,13 @@ export function fpsEstimate(row) {
 // confirmed SM-S928B as Galaxy S24 Ultra. Unknown codes remain unchanged.
 // https://doc.samsungmobile.com/SM-S948B/037405260313/eng.html
 // https://doc.samsungmobile.com/SM-S948U/CCT/doc.html
-const PHONE_NAMES = new Map([['SM-S928B', 'Galaxy S24 Ultra'], ['SM-S948B', 'Galaxy S26 Ultra'], ['SM-S948U', 'Galaxy S26 Ultra']]);
+// https://www.samsung.com/au/support/model/SM-S918BZGAATS/
+const PHONE_NAMES = new Map([['SM-S918B', 'Galaxy S23 Ultra'], ['SM-S928B', 'Galaxy S24 Ultra'], ['SM-S948B', 'Galaxy S26 Ultra'], ['SM-S948U', 'Galaxy S26 Ultra']]);
 export function friendlyDeviceName(model) {
   if (!known(model)) return null;
   const text = model.trim();
   if (PHONE_NAMES.has(text.toUpperCase())) return PHONE_NAMES.get(text.toUpperCase());
-  const galaxy = /^(?:Samsung\s+)?Galaxy\s+S(24|26)\s+Ultra$/i.exec(text);
+  const galaxy = /^(?:Samsung\s+)?Galaxy\s+S(23|24|26)\s+Ultra$/i.exec(text);
   if (galaxy) return `Galaxy S${galaxy[1]} Ultra`;
   return text;
 }

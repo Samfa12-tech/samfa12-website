@@ -1,7 +1,7 @@
 import {loadPublicPage} from './horde-public-api.js?v=20261103-hardware-names';
-import {fpsEstimate, aggregateResults, friendlyDeviceName, gpuName, isPublicHardwareIdentified} from './horde-benchmark-summary.js?v=20261103-hardware-names';
-import {optionCatalog, matchesOptions, gameVersion} from './horde-benchmark-filters.js?v=20261103-hardware-names';
-export {fpsEstimate} from './horde-benchmark-summary.js?v=20261103-hardware-names';
+import {fpsEstimate, aggregateResults, friendlyDeviceName, gpuName, isPublicHardwareIdentified} from './horde-benchmark-summary.js?v=20261206-s23-ultra';
+import {optionCatalog, matchesOptions, gameVersion} from './horde-benchmark-filters.js?v=20261206-s23-ultra';
+export {fpsEstimate} from './horde-benchmark-summary.js?v=20261206-s23-ultra';
 
 const known = value => value && value !== 'Unknown';
 const titleCase = value => known(value) ? value.charAt(0).toUpperCase() + value.slice(1) : 'Not reported';

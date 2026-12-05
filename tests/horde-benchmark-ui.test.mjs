@@ -36,3 +36,12 @@ test('GPU choices come from reports, deduplicate and add newly reported models',
   assert.deepEqual(gpuChoices([{gpu: 'Adreno (TM) 840'}]), [{value: 'Adreno (TM) 840', label: 'Adreno 840'}]);
   assert.deepEqual(gpuChoices([]), []);
 });
+
+test('SM-S918B displays as Galaxy S23 Ultra and remains searchable by either label', () => {
+  const row = {model: 'SM-S918B', gpu: 'Adreno (TM) 740'};
+  assert.equal(hardwareName(row), 'Galaxy S23 Ultra');
+  assert.equal(matchesHardware(row, 'Galaxy S23 Ultra'), true);
+  assert.equal(matchesHardware(row, 'SM-S918B'), true);
+  assert.equal(matchesHardware(row, 'Galaxy S25 Ultra'), false);
+  assert.equal(row.model, 'SM-S918B');
+});
