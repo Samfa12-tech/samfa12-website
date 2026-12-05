@@ -45,3 +45,14 @@ test('SM-S918B displays as Galaxy S23 Ultra and remains searchable by either lab
   assert.equal(matchesHardware(row, 'Galaxy S25 Ultra'), false);
   assert.equal(row.model, 'SM-S918B');
 });
+
+test('all four public Galaxy Ultra codes show distinct device names', () => {
+  const models = [['SM-S918B', 'Galaxy S23 Ultra'], ['SM-S928B', 'Galaxy S24 Ultra'], ['SM-S938B', 'Galaxy S25 Ultra'], ['SM-S948B', 'Galaxy S26 Ultra']];
+  for (const [model, name] of models) {
+    const row = {model};
+    assert.equal(hardwareName(row), name);
+    assert.equal(hardwareName({model: 'Samsung ' + name}), name);
+    assert.equal(matchesHardware(row, name), true);
+    assert.equal(matchesHardware(row, model), true);
+  }
+});
