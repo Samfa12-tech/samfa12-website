@@ -1356,6 +1356,26 @@
         "reviewedAt": "2026-11-15",
         "basis": "Authorized Spawn source .spawn/engine.yaml pins Spawn engine 6.0.0; AGENTS.md identifies Three.js as the underlying rendering technology, not the game engine label."
       }
+    },
+    "book-the-bell-in-the-mist": {
+      "disposition": "create",
+      "landingPath": "/books/the-bell-in-the-mist/",
+      "sources": [
+        {
+          "url": "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.epub",
+          "identity": "The Bell in the Mist · EPUB",
+          "access": "read-author-approved-first-party-file",
+          "reviewedAt": "2026-12-06",
+          "notes": "Checked against the revised manuscript; this site publishes the same file."
+        },
+        {
+          "url": "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf",
+          "identity": "The Bell in the Mist · PDF",
+          "access": "read-author-approved-first-party-file",
+          "reviewedAt": "2026-12-06",
+          "notes": "Checked against the revised manuscript; this site publishes the same file."
+        }
+      ]
     }
   }
 }

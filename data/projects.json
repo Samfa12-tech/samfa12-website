@@ -253,6 +253,10 @@
       {
         "label": "How does it perform?",
         "url": "/games/the-horde/benchmark-stats/"
+      },
+      {
+        "label": "Get the free short story",
+        "url": "/books/the-bell-in-the-mist/"
       }
     ],
     "sortOrder": 2.2,
@@ -631,6 +635,49 @@
     "thumbnailAlt": "Pocket Pattern artwork with colourful sliding tiles and a 3×3 target cube",
     "id": "game-pocket-pattern",
     "detailUrl": "/games/pocket-pattern/"
+  },
+  {
+    "title": "The Bell in the Mist",
+    "category": "Books",
+    "type": "Short story · The Horde",
+    "status": "Free download",
+    "description": "Kit digs up a silver cup to pay for a mule. In Bellwether, the innkeeper knows exactly whose grave it came from.",
+    "tags": [
+      "Short Story",
+      "Fantasy",
+      "The Horde",
+      "Bellwether",
+      "Free"
+    ],
+    "featured": false,
+    "accent": "spark",
+    "links": [
+      {
+        "label": "Download EPUB",
+        "url": "/books/the-bell-in-the-mist/the-bell-in-the-mist.epub",
+        "download": true
+      },
+      {
+        "label": "Download PDF",
+        "url": "/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf",
+        "download": true
+      },
+      {
+        "label": "Explore The Horde",
+        "url": "/games/the-horde/"
+      }
+    ],
+    "sortOrder": 0,
+    "thumbnail": "assets/thumbnails/the-bell-in-the-mist-cover.webp",
+    "thumbnailAlt": "Cover of The Bell in the Mist: a traveller approaches a lamplit church, with a dented silver cup in the foreground.",
+    "id": "book-the-bell-in-the-mist",
+    "detailUrl": "/books/the-bell-in-the-mist/",
+    "cardLinks": [
+      {
+        "label": "Get the free story",
+        "url": "/books/the-bell-in-the-mist/"
+      }
+    ]
   },
   {
     "title": "Backwater",

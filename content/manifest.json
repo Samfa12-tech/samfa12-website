@@ -87,7 +87,7 @@
         "https://samfa12.itch.io/the-horde/devlog/1698261/the-horde-162-finishing-the-tomb"
       ],
       "notes": "Preserve experimental/tech-demo limitations and platform requirements. Do not market unverified hardware compatibility.",
-      "pageModified": "2026-11-11"
+      "pageModified": "2026-12-06"
     },
     {
       "id": "game-bug-swarm",
@@ -234,6 +234,19 @@
       ],
       "notes": "Owner confirmed Pocket Pattern as the display name after an initial Pocket Puzzle shorthand. Itch hosts the HTML5 game; this site links to it and does not copy the runtime.",
       "pageModified": "2026-10-23"
+    },
+    {
+      "id": "book-the-bell-in-the-mist",
+      "category": "Books",
+      "title": "The Bell in the Mist",
+      "path": "/books/the-bell-in-the-mist/",
+      "action": "create",
+      "officialSources": [
+        "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.epub",
+        "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf"
+      ],
+      "notes": "Author-approved short story, released as free first-party EPUB and PDF. No Amazon or game update.",
+      "pageModified": "2026-12-06"
     },
     {
       "id": "book-backwater",

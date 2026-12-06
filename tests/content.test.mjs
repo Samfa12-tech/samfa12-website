@@ -390,3 +390,20 @@ test("December homepage gives the new book the lead and keeps the game links vis
     assert.ok(spotlight.includes(`class="project-link project-link-primary" href="https://www.spawn.co/@samfa12/${slug}"`));
   }
 });
+
+test("The Bell in the Mist is a free first-party download linked to The Horde", () => {
+  const read = (rel) => fs.readFileSync(path.join(root,rel),"utf8");
+  const book = "books/the-bell-in-the-mist";
+  const page = read(book+"/index.html");
+  assert.match(read("books/index.html"), /href="\/books\/the-bell-in-the-mist\/"[^>]*>The Bell in the Mist/);
+  assert.match(read("games/the-horde/index.html"), /href="\/books\/the-bell-in-the-mist\/"[^>]*>Get the free short story/);
+  assert.match(page, /href="\/games\/the-horde\/"[^>]*>Explore The Horde/);
+  assert.match(page, /the-bell-in-the-mist\.epub" download>Download EPUB/);
+  assert.match(page, /the-bell-in-the-mist\.pdf" download>Download PDF/);
+  assert.doesNotMatch(page, /amazon\.(com|co\.uk)\/(dp|gp)\//i);
+  const epub = fs.readFileSync(path.join(root,book,"the-bell-in-the-mist.epub"));
+  assert.equal(epub.readUInt32LE(0),0x04034b50);
+  assert.equal(epub.subarray(30,58).toString(),"mimetypeapplication/epub+zip");
+  const pdf = fs.readFileSync(path.join(root,book,"the-bell-in-the-mist.pdf"));
+  assert.equal(pdf.subarray(0,5).toString(),"%PDF-");
+});
