@@ -764,6 +764,227 @@
         "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
         "hashtags": 2
       }
+    },
+    "bell-in-the-mist-cup-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Full standalone story published free on the author website on 6 December 2026, as EPUB and PDF.",
+      "sources": [
+        "https://samfa12.com/books/the-bell-in-the-mist/",
+        "https://github.com/Samfa12-tech/samfa12-website/pull/108"
+      ],
+      "rationale": "Introduces the grave mistake without spoiling the bell or the rescue.",
+      "media": {
+        "asset": "https://samfa12.com/assets/thumbnails/the-bell-in-the-mist-cover.webp",
+        "publishing": "Verified cover art; attach manually if wanted. Automated workflow is text-only."
+      },
+      "validation": {
+        "rawCharacters": 252,
+        "xWeightedCharacters": 228,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "reef-sweep-dinghy-prompt-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "The dinghy guidance and boarding fix was tested and published in Wavedash Build 33 on 4 December 2026. No claim about other storefronts.",
+      "sources": [
+        "https://wavedash.com/games/reef-sweep"
+      ],
+      "rationale": "Explains the difference between a direction hint and an action that works.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 254,
+        "xWeightedCharacters": 240,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "horde-galaxy-board-names-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Phone aliases live in the public benchmark board after website PRs 106 and 107. No performance gain or ranking claim.",
+      "sources": [
+        "https://samfa12.com/games/the-horde/benchmark-stats/",
+        "https://github.com/Samfa12-tech/samfa12-website/pull/106",
+        "https://github.com/Samfa12-tech/samfa12-website/pull/107"
+      ],
+      "rationale": "Specific example of a small presentation change that makes device comparisons easier.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 265,
+        "xWeightedCharacters": 236,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "chrome-canyon-detour-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Public Wavedash early browser build; destructible canyon verified from the first-party release page.",
+      "sources": [
+        "https://samfa12.com/games/chrome-coalition-warlords/"
+      ],
+      "rationale": "A route opened for one team is available to both; distinct from falling flags and Spawn maps.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 271,
+        "xWeightedCharacters": 242,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "good-home-jonah-caravan-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Evergreen premise from the author’s live first-party page for Book 1. No live stock or Amazon buy-button claim.",
+      "sources": [
+        "https://samfa12.com/books/free-to-a-good-home/"
+      ],
+      "rationale": "Leads with the first book’s concrete scene rather than the sequel or a generic series pitch.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 276,
+        "xWeightedCharacters": 253,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "backwater-water-carrier-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Evergreen novel premise from the first-party book page. No edition, price or availability announcement.",
+      "sources": [
+        "https://samfa12.com/books/backwater/"
+      ],
+      "rationale": "Distinguishes the carrier’s day-to-day work from the previous novel-to-game angle.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 272,
+        "xWeightedCharacters": 259,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "pattern-count-the-slides-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Released browser puzzle. First-party guide confirms grouped moves, per-tile counting and separate time/move personal bests.",
+      "sources": [
+        "https://samfa12.com/games/pocket-pattern/"
+      ],
+      "rationale": "Gives someone a reason to try the same puzzle two ways.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 272,
+        "xWeightedCharacters": 254,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "ducky-only-real-ducks-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Version 1.1 public browser release; the author’s page confirms fake clones do not count toward the goal.",
+      "sources": [
+        "https://samfa12.com/games/banana-banana-ducky/"
+      ],
+      "rationale": "Calls out a specific rule that explains why a round might not be over yet.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 271,
+        "xWeightedCharacters": 248,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "curse-cutter-beds-regrow-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Published browser prototype. Start screen confirms five beds and regrowth.",
+      "sources": [
+        "https://samfa12.com/games/cursed-cutter/",
+        "https://samfa12.itch.io/moon-mower"
+      ],
+      "rationale": "Makes regrowth, rather than the general wave structure, the source of pressure.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 253,
+        "xWeightedCharacters": 236,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "moon-mower-steer-only-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Public itch.io HTML5 game. The official listing confirms automatic mowing, boost and scoring.",
+      "sources": [
+        "https://samfa12.itch.io/moon-mower"
+      ],
+      "rationale": "Describes the actual controls instead of repeating the astronaut-and-mower premise.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 241,
+        "xWeightedCharacters": 230,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "bug-swarm-rare-parts-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Prototype playable on the author website. Its displayed rules confirm partial-loss rewards and win-only Rare Parts.",
+      "sources": [
+        "https://samfa12.com/games/bug-swarm/"
+      ],
+      "rationale": "Shows how failed runs still contribute to progress, separate from the old tower aesthetic post.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 257,
+        "xWeightedCharacters": 244,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 2
+      }
+    },
+    "lofi-chill-window-rain-1": {
+      "reviewedAt": "2026-12-07",
+      "status": "Published soundtrack page links to Spotify and verifies 26 tracks and these names. No claim that a named track plays in a particular scene.",
+      "sources": [
+        "https://samfa12.com/music/lofi-and-chill-pack-ost/",
+        "https://samfa12.com/games/lofi-and-chill-pack/"
+      ],
+      "rationale": "A concrete link from short game scenes to the standalone music catalogue.",
+      "media": {
+        "asset": null,
+        "publishing": "Text-only; no verified visual selected."
+      },
+      "validation": {
+        "rawCharacters": 279,
+        "xWeightedCharacters": 252,
+        "method": "ASCII-only copy; each URL counts as 23 characters",
+        "hashtags": 1
+      }
     }
   },
   "manualCandidates": {
