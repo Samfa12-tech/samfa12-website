@@ -38,10 +38,10 @@ function write(relative, text) {
   if (outputs.has(relative)) throw Error(`Duplicate output: ${relative}`);
   outputs.set(relative, text.replace(/\r\n/g, "\n"));
 }
-function link(label, url, className = "project-link") {
+function link(label, url, className = "project-link", download = false) {
   const href = safeUrl(url);
   const external = /^https?:/.test(href);
-  return `<a class="${html(className)}" href="${html(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}>${html(label)} <span class="link-arrow" aria-hidden="true">-&gt;</span></a>`;
+  return `<a class="${html(className)}" href="${html(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}${download && !external ? " download" : ""}>${html(label)} <span class="link-arrow" aria-hidden="true">-&gt;</span></a>`;
 }
 function responsiveImage(project, sizes) {
   if (!project.thumbnailVariants?.length) return "";
@@ -115,7 +115,7 @@ function productPage(plan, project, content) {
   const intro = content.intro || project.description;
   const description = content.metaDescription || intro;
   const image = content.heroScreenshot?.src || `/${project.thumbnail}`;
-  const actions = (project.links || []).map((l) => link(l.label, l.url, "project-link"+(l===project.links[0]?" project-link-primary":""))).join(" ");
+  const actions = (project.links || []).map((l) => link(l.label, l.url, "project-link"+(l===project.links[0]?" project-link-primary":""), l.download === true)).join(" ");
   const audioPreview = content.audioPreview ? `<section class="product-prose" data-theme-player><h2>${html(content.audioPreview.title)}</h2><audio id="product-theme-audio" controls preload="none" aria-label="${html(content.audioPreview.title)}" src="${html(safeUrl(content.audioPreview.src))}"><a href="${html(safeUrl(content.audioPreview.src))}">Listen to the island theme</a></audio><div hidden data-theme-controls><div class="product-actions"><button type="button" class="project-link" data-theme-toggle aria-controls="product-theme-audio" aria-pressed="false">${html(content.audioPreview.title)}</button></div></div><p data-theme-status role="status" aria-live="polite"></p><script src="/assets/reef-sweep-theme-player.js" defer></script></section>` : "";
   const prose = (item) => {
     const actions = (item.links || []).map(({ label, url }) => link(label, url)).join(" ");
@@ -131,7 +131,8 @@ function productPage(plan, project, content) {
   const related = (content.relatedIds || []).map((id)=>{const other = plansById.get(id); return other && other.path !== route && other.action !== "hold" ? `<li><a href="${html(other.path)}">${html(content.relatedLabels?.[id] || other.title)}</a></li>` : "";}).filter(Boolean);
   related.push(...hubs.filter((hub)=>hub.books.includes(plan.id)).map((hub)=>`<li><a href="${html(hub.route)}">${html(hub.title)} reading order</a></li>`));
   const relatedBlock = related.length ? `<section class="section section-tight"><div class="container product-narrow"><h2>Related projects</h2><ul class="product-related">${related.join("")}</ul></div></section>` : "";
-  const evidenceLinks = [...new Set([...(content.details || []).flatMap((d)=>d.sources || []),...(content.faqs || []).flatMap((f)=>f.sources || [])])].filter((s)=>/^https?:/.test(s) && !withdrawnPublicSources.has(s));
+  const publishedDownloads = new Set((project.links || []).filter((item)=>item.download === true && item.url.startsWith("/")).map((item)=>base+item.url));
+  const evidenceLinks = [...new Set([...(content.details || []).flatMap((d)=>d.sources || []),...(content.faqs || []).flatMap((f)=>f.sources || [])])].filter((s)=>/^https?:/.test(s) && !withdrawnPublicSources.has(s) && !publishedDownloads.has(s));
   const sources = evidenceLinks.length ? `<section class="section section-tight"><div class="container product-narrow"><h2>More about this project</h2><ul class="product-related">${evidenceLinks.map((s)=>`<li><a href="${html(safeUrl(s))}" target="_blank" rel="noopener noreferrer">${html(new URL(s).hostname)} · ${html(new URL(s).pathname.split("/").filter(Boolean).pop() || "profile")}</a></li>`).join("")}</ul></div></section>` : "";
   const [imageWidth, imageHeight] = imageDimensions[project.thumbnail] || [640, 540];
   const heroArt = content.heroScreenshot ? screenshotFigure(content.heroScreenshot, true) : `<img class="product-hero-art" src="${html(image)}"${responsiveImage(project, "(max-width: 760px) 90vw, 440px")} alt="${html(project.thumbnailAlt || `${project.title} artwork`)}" width="${imageWidth}" height="${imageHeight}">`;

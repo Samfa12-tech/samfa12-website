@@ -2,9 +2,9 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 82,
-    "indexableRoutes": 76,
-    "sitemapRoutes": 76,
+    "htmlPages": 83,
+    "indexableRoutes": 77,
+    "sitemapRoutes": 77,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
@@ -482,6 +482,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -550,6 +551,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -633,6 +635,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -721,6 +724,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -939,6 +943,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -1007,13 +1012,14 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
         "/books/toknight/",
         "/books/what-we-save/"
       ],
-      "localAssetCount": 21,
+      "localAssetCount": 22,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -1369,6 +1375,36 @@
       "advisories": []
     },
     {
+      "route": "/books/the-bell-in-the-mist/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/books/the-bell-in-the-mist/",
+      "title": "The Bell in the Mist | Samfa12",
+      "description": "Download The Bell in the Mist, a free fantasy short story by Samfa 12 set in Bellwether before The Horde. Available as an EPUB or PDF.",
+      "h1": [
+        "The Bell in the Mist"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/books/",
+        "/games/the-horde/"
+      ],
+      "incomingMain": [
+        "/books/",
+        "/games/the-horde/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Book",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
       "route": "/books/the-broken-road/",
       "kind": "reading-hub",
       "canonical": "https://samfa12.com/books/the-broken-road/",
@@ -1563,6 +1599,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -2570,11 +2607,13 @@
       "inSitemap": true,
       "incoming": [
         "/",
+        "/books/the-bell-in-the-mist/",
         "/games/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
+        "/books/the-bell-in-the-mist/",
         "/games/",
         "/updates/"
       ],
@@ -2743,6 +2782,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -2837,6 +2877,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -2933,6 +2974,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -3164,6 +3206,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -3416,6 +3459,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -3539,6 +3583,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",
@@ -3665,6 +3710,7 @@
         "/books/jason-proud/",
         "/books/no-wall-to-hold/",
         "/books/sober/",
+        "/books/the-bell-in-the-mist/",
         "/books/the-broken-road/",
         "/books/the-wall-that-lied/",
         "/books/toknight-2-the-fire-beneath/",

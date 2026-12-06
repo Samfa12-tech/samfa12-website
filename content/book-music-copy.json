@@ -730,5 +730,21 @@
       "book-no-wall-to-hold"
     ],
     "authorCredit": "Samfa 12"
+  },
+  "book-the-bell-in-the-mist": {
+    "intro": "Kit has until morning to find enough money for a mule. The silver cup he digs out of a grave should cover it, until the innkeeper in Bellwether recognises the dent. Then the church bell rings, and a boy calls out from the flooded millstream.",
+    "metaDescription": "Download The Bell in the Mist, a free fantasy short story by Samfa 12 set in Bellwether before The Horde. Available as an EPUB or PDF.",
+    "authorCredit": "Samfa 12",
+    "details": [
+      {
+        "heading": "Before The Horde",
+        "text": "A standalone prequel about Kit, the innkeeper and one wet night in Bellwether. It takes about 15 minutes to read, and you don’t need to have played the game. Both downloads contain the complete story and are free.",
+        "sources": [
+          "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.epub",
+          "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf"
+        ]
+      }
+    ],
+    "updates": []
   }
 }
