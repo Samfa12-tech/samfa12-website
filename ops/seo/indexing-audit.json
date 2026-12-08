@@ -9,7 +9,7 @@
     "routesWithFindings": 0,
     "siteFindings": 0,
     "oneContextualIncoming": 5,
-    "relationshipEdges": 84
+    "relationshipEdges": 85
   },
   "excluded": [
     {
@@ -207,6 +207,11 @@
     {
       "from": "/games/bug-maze-td/",
       "to": "/music/tower-defense-pack-ost/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/defend-the-keep/",
+      "to": "/games/briarhold/",
       "kind": "editorial-related"
     },
     {
@@ -1816,11 +1821,13 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/defend-the-keep/",
         "/games/the-last-guard/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/defend-the-keep/",
         "/games/the-last-guard/",
         "/updates/"
       ],
