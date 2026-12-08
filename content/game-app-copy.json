@@ -2503,5 +2503,42 @@
     "relatedIds": [
       "game-spin-vector"
     ]
+  },
+  "game-defend-the-keep": {
+    "intro": "The night starts when you shoot the green signal pyre. Defend a moonlit fortress in first person, alone or with up to three friends.",
+    "metaDescription": "Start the siege yourself in Defend the Keep, a free first-person co-op horde defence game for up to four players on Spawn.",
+    "details": [
+      {
+        "heading": "Three waves a night",
+        "text": "Goblins pour out of the trees and climb onto the wall walk. Hold them back with a gun, hammer or green blade.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/defend-the-keep"
+        ]
+      },
+      {
+        "heading": "Spend the gold at dawn",
+        "text": "Put your gold into better weapons or shore up the fort before you light the pyre again.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/defend-the-keep"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-the-last-guard-2"
+    ],
+    "updates": [
+      {
+        "id": "defend-the-keep-spawn-launch",
+        "kind": "release",
+        "date": "2026-12-01",
+        "dateMeaning": "Spawn public listing release date",
+        "title": "Defend the Keep on Spawn",
+        "summary": "The free first-person co-op defence game is playable in your browser.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/defend-the-keep"
+        ]
+      }
+    ]
   }
 }

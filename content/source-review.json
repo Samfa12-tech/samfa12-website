@@ -1087,6 +1087,13 @@
           "url": "https://open.spotify.com/embed/album/5VdeivtOdHyPniSFIBlTEE",
           "identity": "open.spotify.com /embed/album/5VdeivtOdHyPniSFIBlTEE",
           "access": "read-official-album-and-embed"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4",
+          "identity": "Billions of Years interactive music video by Samfa12 on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-08",
+          "notes": "Public listing confirms title-track interactive video, free browser access and release date. Does not replace the existing Spotify album."
         }
       ]
     },
@@ -1374,6 +1381,19 @@
           "access": "read-author-approved-first-party-file",
           "reviewedAt": "2026-12-06",
           "notes": "Checked against the revised manuscript; this site publishes the same file."
+        }
+      ]
+    },
+    "game-defend-the-keep": {
+      "disposition": "create",
+      "landingPath": "/games/defend-the-keep/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/defend-the-keep",
+          "identity": "Defend the Keep by Samfa12 on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-08",
+          "notes": "Public listing confirms release date, core loop and free browser play. Creator-supplied launch kit confirms four-player limit and provides share artwork; ZIP and other contents are not published."
         }
       ]
     }

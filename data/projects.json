@@ -222,6 +222,31 @@
     "homepageSize": "standard"
   },
   {
+    "title": "Defend the Keep",
+    "category": "Games",
+    "type": "Browser game",
+    "status": "Free on Spawn",
+    "description": "Shoot the green signal fire to summon the horde. Hold the keep solo or with friends, then spend your gold on better weapons or stronger walls.",
+    "tags": [
+      "Action",
+      "Co-op",
+      "Horde defence"
+    ],
+    "featured": false,
+    "imageFit": "contain",
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/defend-the-keep/play?c=1ov2rx7"
+      }
+    ],
+    "sortOrder": 2.3,
+    "thumbnail": "assets/thumbnails/defend-the-keep.webp",
+    "thumbnailAlt": "Defend the Keep artwork showing a goblin horde advancing on a fortress beneath a green signal fire",
+    "id": "game-defend-the-keep",
+    "detailUrl": "/games/defend-the-keep/"
+  },
+  {
     "title": "The Horde — Ray Tracing Tech Demo",
     "category": "Games",
     "type": "Tech demo",
@@ -1603,13 +1628,17 @@
     "category": "Music",
     "type": "Album",
     "status": "Published",
-    "description": "Listen to Billions of Years on Spotify.",
+    "description": "Follow the title track from a painted cave into the stars in an interactive music video, or stream the album on Spotify.",
     "tags": [
       "Music",
       "Album"
     ],
     "featured": false,
     "links": [
+      {
+        "label": "Play interactive music video",
+        "url": "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4"
+      },
       {
         "label": "Listen on Spotify",
         "url": "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE"

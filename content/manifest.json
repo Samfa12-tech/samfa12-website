@@ -73,6 +73,18 @@
       "pageModified": "2026-11-27"
     },
     {
+      "id": "game-defend-the-keep",
+      "category": "Games",
+      "title": "Defend the Keep",
+      "path": "/games/defend-the-keep/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/defend-the-keep"
+      ],
+      "notes": "Standalone Spawn co-op game, not a Last Guard or Horde edition. Artwork from the creator-supplied launch kit.",
+      "pageModified": "2026-12-08"
+    },
+    {
       "id": "game-the-horde",
       "category": "Games",
       "title": "The Horde — Ray Tracing Tech Demo",
@@ -607,10 +619,11 @@
       "path": "/music/billions-of-years/",
       "action": "create",
       "officialSources": [
-        "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE"
+        "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE",
+        "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4"
       ],
-      "notes": "Only enrich beyond the current minimal catalogue description when public album metadata supports it.",
-      "pageModified": "2026-10-23"
+      "notes": "The Spotify album and its title-track interactive video share this Music page. The interactive video opens on Spawn.",
+      "pageModified": "2026-12-08"
     },
     {
       "id": "music-tower-defense-pack-ost",
