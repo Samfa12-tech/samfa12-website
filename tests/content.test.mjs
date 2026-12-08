@@ -359,9 +359,9 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
   }
 });
 
-test("Spawn labels include the verified editions and Red Line", () => {
+test("Spawn labels include the verified catalogue links", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-spin-vector","game-the-last-guard"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-spin-vector","game-the-last-guard","music-billions-of-years"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
@@ -406,4 +406,20 @@ test("The Bell in the Mist is a free first-party download linked to The Horde", 
   assert.equal(epub.subarray(30,58).toString(),"mimetypeapplication/epub+zip");
   const pdf = fs.readFileSync(path.join(root,book,"the-bell-in-the-mist.pdf"));
   assert.equal(pdf.subarray(0,5).toString(),"%PDF-");
+});
+
+test("Defend the Keep and Billions of Years link to their Spawn experiences in static HTML", () => {
+  const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
+  const keepLink = "https://www.spawn.co/@samfa12/defend-the-keep/play?c=1ov2rx7";
+  const videoLink = "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4";
+  const spotify = "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE";
+  const keep = read("games/defend-the-keep/index.html");
+  const album = read("music/billions-of-years/index.html");
+  assert.ok(read("games/index.html").includes('href="/games/defend-the-keep/"'));
+  assert.ok(keep.includes('href="'+keepLink+'"'));
+  assert.ok(keep.includes('src="/assets/thumbnails/defend-the-keep.webp"'));
+  for (const page of [album, read("music/index.html")]) {
+    assert.ok(page.includes('href="'+videoLink+'"'));
+    assert.ok(page.includes('href="'+spotify+'"'));
+  }
 });

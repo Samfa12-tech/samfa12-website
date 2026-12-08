@@ -2,14 +2,14 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 83,
-    "indexableRoutes": 77,
-    "sitemapRoutes": 77,
+    "htmlPages": 84,
+    "indexableRoutes": 78,
+    "sitemapRoutes": 78,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
     "oneContextualIncoming": 5,
-    "relationshipEdges": 83
+    "relationshipEdges": 84
   },
   "excluded": [
     {
@@ -207,6 +207,11 @@
     {
       "from": "/games/bug-maze-td/",
       "to": "/music/tower-defense-pack-ost/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/defend-the-keep/",
+      "to": "/games/the-last-guard-2/",
       "kind": "editorial-related"
     },
     {
@@ -497,6 +502,7 @@
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -565,6 +571,7 @@
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -648,6 +655,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -738,6 +746,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -957,6 +966,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -1613,6 +1623,7 @@
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -1665,6 +1676,7 @@
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -1689,7 +1701,7 @@
         "/games/towtal-chaos/",
         "/games/wonky-vehicle-lab/"
       ],
-      "localAssetCount": 40,
+      "localAssetCount": 41,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -2014,6 +2026,36 @@
       "localAssetCount": 3,
       "jsonLdStatus": "not present",
       "jsonLdTypes": [],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/defend-the-keep/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/defend-the-keep/",
+      "title": "Defend the Keep | Samfa12",
+      "description": "Start the siege yourself in Defend the Keep, a free first-person co-op horde defence game for up to four players on Spawn.",
+      "h1": [
+        "Defend the Keep"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/updates/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
       "findings": [],
       "advisories": []
     },
@@ -2642,11 +2684,13 @@
       "incoming": [
         "/",
         "/games/",
+        "/games/defend-the-keep/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/games/",
+        "/games/defend-the-keep/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2796,6 +2840,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -2891,6 +2936,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -2988,6 +3034,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -3052,18 +3099,20 @@
       "kind": "product",
       "canonical": "https://samfa12.com/music/billions-of-years/",
       "title": "Billions of Years | Samfa12",
-      "description": "Billions of Years is my ten-track album, including “You Don&#39;t Hear Me,” “Macca&#39;s Chai at Midnight,” “Borrowed Home” and the title track. “You Don&#39;t Hear Me” is marked explicit on Spotify.",
+      "description": "Play the interactive music video for Billions of Years on Spawn, or listen to Samfa12’s ten-track album on Spotify.",
       "h1": [
         "Billions of Years"
       ],
       "inSitemap": true,
       "incoming": [
         "/music/",
-        "/music/drink-ost/"
+        "/music/drink-ost/",
+        "/updates/"
       ],
       "incomingMain": [
         "/music/",
-        "/music/drink-ost/"
+        "/music/drink-ost/",
+        "/updates/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -3220,6 +3269,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -3473,6 +3523,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -3597,6 +3648,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
@@ -3723,6 +3775,7 @@
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/cursed-cutter-guide/",
+        "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
         "/games/gremlin-grenade-pinball/",
