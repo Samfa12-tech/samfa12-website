@@ -766,6 +766,20 @@
         ]
       }
     ],
-    "updates": []
+    "updates": [
+      {
+        "id": "the-bell-in-the-mist-free-download",
+        "kind": "release",
+        "date": "2026-12-06",
+        "dateMeaning": "First-party download publication date (UTC)",
+        "title": "The Bell in the Mist is free to read",
+        "summary": "Kit digs up a silver cup to pay for a mule. Then a boy calls out from the flooded millstream. Read the standalone Horde prequel as a free EPUB or PDF; you don’t need to have played the game.",
+        "platform": "EPUB and PDF",
+        "sources": [
+          "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.epub",
+          "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf"
+        ]
+      }
+    ]
   }
 }

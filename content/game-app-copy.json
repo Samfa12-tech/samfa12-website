@@ -369,6 +369,18 @@
         "sources": [
           "https://wavedash.com/games/the-last-guard-2-hold-the-wall"
         ]
+      },
+      {
+        "id": "the-last-guard-2-early-refits-december-2026",
+        "kind": "release",
+        "date": "2026-12-08",
+        "dateMeaning": "Verified Wavedash publication observation date (UTC)",
+        "title": "Stronger upgrades between early waves",
+        "summary": "The workshop suggests an upgrade you can afford. Spend 30 supplies to cut rocket reloads from three seconds to two, or brace the wall to reduce damage. It shows the effect before you spend.",
+        "platform": "Wavedash WebGPU browser game",
+        "sources": [
+          "https://wavedash.com/games/the-last-guard-2-hold-the-wall"
+        ]
       }
     ]
   },
@@ -2536,6 +2548,18 @@
         "title": "Defend the Keep on Spawn",
         "summary": "The free first-person co-op defence game is playable in your browser.",
         "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/defend-the-keep"
+        ]
+      },
+      {
+        "id": "defend-the-keep-spawn-phone-aim",
+        "kind": "release",
+        "date": "2026-12-10",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Tap to aim on phones",
+        "summary": "A new AIM button raises or lowers the rifle sights with a tap. You don’t have to keep holding it while you fire.",
+        "platform": "Spawn browser game",
         "sources": [
           "https://www.spawn.co/@samfa12/defend-the-keep"
         ]

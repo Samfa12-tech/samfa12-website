@@ -1401,11 +1401,13 @@
       "inSitemap": true,
       "incoming": [
         "/books/",
-        "/games/the-horde/"
+        "/games/the-horde/",
+        "/updates/"
       ],
       "incomingMain": [
         "/books/",
-        "/games/the-horde/"
+        "/games/the-horde/",
+        "/updates/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
