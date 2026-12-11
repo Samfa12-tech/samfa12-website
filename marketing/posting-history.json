@@ -1174,6 +1174,96 @@
       "textSha256": "43045699acbeb90ee41f58ea16af03c543bd9d7b2b9d966702a384b58270f1bf",
       "scheduledAt": "2026-11-29T15:03:19.169Z",
       "dueAt": "2026-12-05T21:15:00.000Z"
+    },
+    {
+      "id": "bell-in-the-mist-cup-1",
+      "project": "The Bell in the Mist",
+      "category": "Books",
+      "date": "2026-12-08",
+      "status": "published",
+      "bufferPostId": "6b1696c55579d2d8d5ed7c52",
+      "textSha256": "f713cd28cbb60fabed55fbb8801708e84cad824ce717292e059d8b1f21b99e18",
+      "dueAt": "2026-12-07T21:15:00.000Z"
+    },
+    {
+      "id": "pattern-count-the-slides-1",
+      "project": "Pocket Pattern",
+      "category": "Games",
+      "date": "2026-12-08",
+      "status": "published",
+      "bufferPostId": "6b1696d74c72aef3910230fb",
+      "textSha256": "3b633021883f44a8ad51fadbc09fc26fd2ce57e17241e1995041d902f754ed24",
+      "dueAt": "2026-12-08T06:15:00.000Z"
+    },
+    {
+      "id": "lofi-chill-window-rain-1",
+      "project": "Samfa12 Lofi and Chill Pack OST",
+      "category": "Music",
+      "date": "2026-12-09",
+      "status": "published",
+      "bufferPostId": "6b1696df5b3dc9a139405b3a",
+      "textSha256": "9c2989d7b24f7475d2dc1415b3e53a0533ad6a086811e7d256d3f514f6cfb739",
+      "dueAt": "2026-12-08T21:15:00.000Z"
+    },
+    {
+      "id": "good-home-jonah-caravan-1",
+      "project": "The Good Home novels",
+      "category": "Books",
+      "date": "2026-12-10",
+      "status": "published",
+      "bufferPostId": "6b1696eec9ec9ac3be9d9c75",
+      "textSha256": "e08d807fc962e7680a2f5b7cebcfafda335c148f25058673527e18825cee6484",
+      "dueAt": "2026-12-09T21:15:00.000Z"
+    },
+    {
+      "id": "curse-cutter-beds-regrow-1",
+      "project": "Cursed Cutter",
+      "category": "Games",
+      "date": "2026-12-10",
+      "status": "published",
+      "bufferPostId": "6b169709c9ec9ac3be9da696",
+      "textSha256": "d42b0ecb02d420081a6e471c04cc5e9630069abb531a22d9e72e9865d48713b4",
+      "dueAt": "2026-12-10T06:15:00.000Z"
+    },
+    {
+      "id": "backwater-water-carrier-1",
+      "project": "Backwater",
+      "category": "Books",
+      "date": "2026-12-11",
+      "status": "published",
+      "bufferPostId": "6b16971a4c72aef391024b4f",
+      "textSha256": "854397957a414496698b42345fa22c1d366268901ebbf2b8607cc63c14776255",
+      "dueAt": "2026-12-10T21:15:00.000Z"
+    },
+    {
+      "id": "bug-swarm-rare-parts-1",
+      "project": "Bug Swarm",
+      "category": "Games",
+      "date": "2026-12-12",
+      "status": "scheduled",
+      "bufferPostId": "6b16972ab7c70d1dadfb1c12",
+      "textSha256": "1408524cf150be835ae63ea472b858dc84090f8a18e8ae05a49cfdb31a92aaaa",
+      "dueAt": "2026-12-11T21:15:00.000Z"
+    },
+    {
+      "id": "horde-galaxy-board-names-1",
+      "project": "The Horde",
+      "category": "Games",
+      "date": "2026-12-12",
+      "status": "scheduled",
+      "bufferPostId": "6b16973bdb499f0b5139e879",
+      "textSha256": "7fea6347b48c0b8068731d4de6cbe7925ed78e3258d2d4bb4adb8c56d76ee32b",
+      "dueAt": "2026-12-12T06:15:00.000Z"
+    },
+    {
+      "id": "moon-mower-steer-only-1",
+      "project": "Moon Mower",
+      "category": "Games",
+      "date": "2026-12-13",
+      "status": "scheduled",
+      "bufferPostId": "6b16974cfd5d84a1b05b737b",
+      "textSha256": "d2e9505b475edd63d038427a0be25c1eade3a19ec61adf7223c4e4e113c2c832",
+      "dueAt": "2026-12-12T21:15:00.000Z"
     }
   ]
 }
