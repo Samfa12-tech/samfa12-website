@@ -5,11 +5,11 @@
   "hostname": "samfa12.com",
   "path": "/games/briarhold/play/",
   "metric": "game-page-requests",
-  "count": 11,
-  "updatedAt": "2026-12-10T15:23:29.311Z",
+  "count": 20,
+  "updatedAt": "2026-12-11T16:24:41.232Z",
   "period": {
-    "start": "2026-12-03T00:00:00.000Z",
-    "end": "2026-12-10T00:00:00.000Z",
+    "start": "2026-12-04T00:00:00.000Z",
+    "end": "2026-12-11T00:00:00.000Z",
     "timeZone": "UTC"
   }
 }
