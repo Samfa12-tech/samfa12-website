@@ -473,7 +473,7 @@
       "title": "Samfa12 | Games, stories, music, and Pocket Audio",
       "description": "Samfa12 is a creative lab for playable worlds, strange stories, music, Pocket Audio tools, and experiments.",
       "h1": [
-        "What We Save"
+        "Indie games, books & music"
       ],
       "inSitemap": true,
       "incoming": [
@@ -611,7 +611,7 @@
         "/stats/",
         "/tools/what-would-win/"
       ],
-      "localAssetCount": 15,
+      "localAssetCount": 20,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -2518,7 +2518,7 @@
       "route": "/games/reef-sweep/",
       "kind": "product",
       "canonical": "https://samfa12.com/games/reef-sweep/",
-      "title": "Reef Sweep · Full campaign on Wavedash | Samfa12",
+      "title": "Reef Sweep · Free browser diving game | Samfa12",
       "description": "Dive for lionfish, help restore the reef and find a home in Lantern Bay. Play Reef Sweep free in your browser on Wavedash.",
       "h1": [
         "Reef Sweep"
@@ -2527,11 +2527,13 @@
       "incoming": [
         "/",
         "/games/",
+        "/music/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/games/",
+        "/music/",
         "/updates/"
       ],
       "localAssetCount": 16,
@@ -3092,7 +3094,7 @@
         "/music/lofi-and-chill-pack-ost/",
         "/music/tower-defense-pack-ost/"
       ],
-      "localAssetCount": 14,
+      "localAssetCount": 15,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",

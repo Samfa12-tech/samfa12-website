@@ -1,5 +1,5 @@
 (() => {
-  const DATA_VERSION = "20261208-1";
+  const DATA_VERSION = "20261212-1";
   const PAGE_DATA_VERSION = new URL(document.currentScript.src).searchParams.get("data-version") || DATA_VERSION;
   const DATA_URL = `/data/projects.json?v=${PAGE_DATA_VERSION}`;
   const ANALYTICS_STORAGE_KEY = "samfa12:analytics-consent";
@@ -307,7 +307,7 @@
     const previouslyLoaded = Boolean(document.querySelector("script[data-samfa12-clarity]"));
     const message = createElement("p", {
       className: "analytics-choice-copy",
-      text: "Optional analytics help Samfa12 find broken or confusing parts of the site. They stay off unless you allow them.",
+      text: "Allow optional analytics to help improve Samfa12?",
     });
     const privacyLink = createElement("a", { className: "analytics-choice-link", href: "/privacy/", text: "Privacy details" });
     const allowButton = createElement("button", {
@@ -327,7 +327,6 @@
       dataset: { analyticsChoice: "" },
     }, [
       createElement("div", { className: "analytics-choice-text" }, [
-        createElement("p", { className: "eyebrow", text: "Privacy signal" }),
         message,
         privacyLink,
       ]),
@@ -345,6 +344,7 @@
       if (previouslyLoaded) window.location.reload();
     });
     document.body.append(choice);
+    if (previouslyLoaded || readAnalyticsConsent() !== "unset") privacyLink.focus();
   }
 
   function initializeAnalyticsPreferences() {
@@ -413,7 +413,7 @@
 
     // A local detail or benchmark page is not evidence of a browser build.
     const hasLocalPlayLink = links.some((link) => isLocalGameRoute(link.url) && /^play\b/i.test(link.label || ""));
-    if (type.includes("browser") || hasLocalPlayLink) {
+    if (project.browserPlayable === true || type.includes("browser") || hasLocalPlayLink) {
       pushUniqueLabel(labels, "Browser");
     }
 
@@ -746,7 +746,7 @@
     return false;
   }
 
-  function createMiniLabCard() {
+  function createMiniLabCard(heading = "h3") {
     const pads = [
       ["LOFI", "lofi"],
       ["CHIP", "chip"],
@@ -755,7 +755,7 @@
     ];
     const card = createElement("article", { className: "mini-lab-card", dataset: { pocketMiniLab: "", reveal: "" } }, [
       createElement("p", { className: "project-label", text: "Pocket Audio // Mini lab" }),
-      createElement("h3", { text: "Tap a style to loop four bars." }),
+      createElement(heading, { text: "Tap a style to loop four bars." }),
       createElement("div", { className: "mini-wave", "aria-hidden": "true" }),
     ]);
 
@@ -836,7 +836,7 @@
     let selectedProjects = selectHomeProjects(projects);
 
     if (gridHasUsefulCards(grid)) {
-      if (!grid.querySelector(".mini-lab-card")) grid.querySelector(".project-card")?.after(createMiniLabCard());
+      if (!document.getElementById("studio-sound") && !grid.querySelector(".mini-lab-card")) grid.querySelector(".project-card")?.after(createMiniLabCard());
       initializeMiniLabs();
       return;
     }
@@ -879,7 +879,7 @@
     const sortText = sortValue === "curated" ? "Curated" : sortValue === "title" ? "Title A-Z" : config.sortLabel;
     const noun = String(category || "records").toLowerCase();
     const sourceNote = loaded ? "" : loading
-      ? " Saved catalogue data is in use while live data loads."
+      ? ""
       : " Saved catalogue data is in use because live data could not be loaded.";
 
     if (visibleCount === 0) {
@@ -948,11 +948,17 @@
       createElement("div", { className: "catalogue-search-row" }, [searchInput, clearButton]),
     ]);
     const filterRow = createElement("div", { className: "filter-row", role: "group", "aria-label": `${config.filterLabel} filters` }, buttons);
+    const compact = createElement("select", {
+      className: "catalogue-select compact-filter", "aria-label": config.filterLabel, "aria-controls": "project-grid",
+    }, ["All", ...filterOptions].map(value => createElement("option", {
+      value, text: value === "All" ? "All " + config.filterLabelPlural : value,
+    })));
+    compact.addEventListener("change", () => onFilterChange(compact.value));
     const panel = createElement("div", { className: "catalogue-controls-panel" }, [
       searchGroup,
       createElement("div", { className: "catalogue-control-group" }, [
         createElement("p", { className: "catalogue-control-label", text: config.filterLabel }),
-        filterRow,
+        filterRow, compact,
       ]),
       createElement("label", { className: "catalogue-control-group catalogue-control-group-sort", htmlFor: "catalogue-sort" }, [
         createElement("span", { className: "catalogue-control-label", text: "Sort" }),
@@ -970,6 +976,7 @@
           button.classList.toggle("active", active);
           button.setAttribute("aria-pressed", active ? "true" : "false");
         });
+        compact.value = nextState.filter;
         sortSelect.value = nextState.sort;
         clearButton.hidden = !nextState.query;
       },
@@ -985,7 +992,7 @@
             url: safeUrl(link.getAttribute("href")),
             label: link.dataset.linkLabel || link.textContent.trim(),
           })).filter((link) => link.url);
-        const project = { category, type: card.querySelector(".project-label")?.textContent || "" };
+        const project = { category, browserPlayable: card.dataset.browserPlayable === "true", type: card.querySelector(".project-label")?.textContent || "" };
         return {
           card,
           title: card.querySelector("h3")?.textContent.trim() || "",
@@ -1996,13 +2003,13 @@
 
   function initializeReveals(root = document) {
     const elements = root.querySelectorAll(".section, .page-hero, .project-card, .mini-lab-card, .nav-tile, .workflow-card, .link-group, [data-reveal]");
-    elements.forEach((element) => {
-      if (!element.hasAttribute("data-reveal")) element.setAttribute("data-reveal", "");
+    // Read layout once before setting any attributes that change rendering.
+    const visible = Array.from(elements).filter(element => {
       const rect = element.getBoundingClientRect();
-      if (rect.top < window.innerHeight * 0.96 && rect.bottom > 0) {
-        element.classList.add("is-visible");
-      }
+      return rect.top < window.innerHeight * 0.96 && rect.bottom > 0;
     });
+    elements.forEach(element => element.setAttribute("data-reveal", ""));
+    visible.forEach(element => element.classList.add("is-visible"));
     document.documentElement.classList.add("reveal-ready");
 
     if (reducedMotion.matches || typeof window.IntersectionObserver !== "function") {
@@ -2019,7 +2026,7 @@
             revealObserver.unobserve(entry.target);
           });
         },
-        { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+        { rootMargin: "0px 0px -8% 0px", threshold: 0 }
       );
     }
 
@@ -2187,6 +2194,53 @@
     });
   }
 
+  function initializeFinder(projects) {
+    const finder = document.querySelector(".finder");
+    if (!finder) return;
+    const input = finder.querySelector("input");
+    const results = finder.querySelector("#studio-results");
+    const entries = projects.filter(p => p.detailUrl.startsWith("/") && !p.detailUrl.startsWith("//"));
+    if (!entries.length) {
+      finder.remove();
+      return;
+    }
+    finder.hidden = false;
+    const close = () => { results.hidden = true; };
+    const update = () => {
+      const query = input.value.trim().toLowerCase();
+      if (!query) return close();
+      const terms = query.split(/\s+/);
+      const hits = entries.filter(p => {
+        const text = [p.title, p.category, p.description, ...p.tags].join(" ").toLowerCase();
+        return terms.every(term => text.includes(term));
+      }).sort((a, b) => Number(b.title.toLowerCase().includes(query)) - Number(a.title.toLowerCase().includes(query)));
+      results.replaceChildren(...hits.map(p => createElement("a", { href: p.detailUrl }, [
+        createElement("strong", { text: p.title }), createElement("span", { text: p.category }),
+      ])));
+      if (!hits.length) results.append(createElement("p", { text: "No projects found. Try a shorter search." }));
+      results.hidden = false;
+      results.scrollTop = 0;
+    };
+    input.addEventListener("input", update);
+    input.addEventListener("focus", update);
+    input.addEventListener("click", update);
+    finder.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        input.focus();
+        close();
+      } else if (event.target === input && !results.hidden) {
+        if (event.key === "ArrowDown") {
+          event.preventDefault();
+          results.querySelector("a")?.focus();
+        }
+        if (event.key === "Enter") results.querySelector("a")?.click();
+      }
+    });
+    finder.addEventListener("focusout", event => {
+      if (!finder.contains(event.relatedTarget)) close();
+    });
+  }
+
   async function initialize() {
     document.documentElement.classList.add("js-enhanced");
     setCurrentYear();
@@ -2195,6 +2249,17 @@
     initializeAnalyticsPreferences();
     initializeGameOverlay();
     initializeShareTools();
+    const sound = document.getElementById("studio-sound");
+    if (sound) {
+      const lab = createMiniLabCard("h2");
+      if (document.body.dataset.page === "pocket-audio") {
+        const action = lab.querySelector("a");
+        action.href = "/apps/pocket-chordsmith/";
+        action.textContent = "Open Pocket Chordsmith";
+      }
+      sound.replaceChildren(lab);
+      initializeMiniLabs();
+    }
     initializeReveals();
     renderLoadingState();
 
@@ -2210,6 +2275,7 @@
       if (loaded || !hasSavedCards || document.body.dataset.page === "catalogue") renderPage(projects, { loaded });
     }
     if (primaryGrid) initializeReveals(primaryGrid);
+    initializeFinder(projects);
     initializeSurprise(projects, loaded);
     initializeMiniLabs();
     initializePointerGlow();

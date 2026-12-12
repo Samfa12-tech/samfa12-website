@@ -32,7 +32,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Inter:wght@400;600;700;800;900&family=Space+Grotesk:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css?v=20261208-1" />
+    <link rel="stylesheet" href="/styles.css?v=20261212-1" />
       <!-- content:schema:start -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://samfa12.com/#organization","name":"Samfa12","url":"https://samfa12.com/","logo":"https://samfa12.com/assets/favicon.png"},{"@type":"WebSite","@id":"https://samfa12.com/#website","url":"https://samfa12.com/","name":"Samfa12","publisher":{"@id":"https://samfa12.com/#organization"}},{"@type":"CollectionPage","@id":"https://samfa12.com/pocket-audio/#webpage","url":"https://samfa12.com/pocket-audio/","name":"Pocket Audio","description":"Compose, perform and transfer Pocket Audio songs.","isPartOf":{"@id":"https://samfa12.com/#website"},"mainEntity":{"@id":"https://samfa12.com/pocket-audio/#list"}},{"@type":"ItemList","@id":"https://samfa12.com/pocket-audio/#list","itemListElement":[{"@type":"ListItem","position":1,"name":"Pocket Chordsmith","url":"https://samfa12.com/pocket-audio/pocket-chordsmith/"},{"@type":"ListItem","position":2,"name":"Pocket Audio Handoff","url":"https://samfa12.com/apps/pocket-audio-handoff/"},{"@type":"ListItem","position":3,"name":"Pocket DJ","url":"https://samfa12.com/pocket-audio/pocket-dj/"},{"@type":"ListItem","position":4,"name":"Pocket Chordsmith Godot addon","url":"https://samfa12.com/pocket-audio/godot-addon/"},{"@type":"ListItem","position":5,"name":"Pocket DAW","url":"https://samfa12.com/pocket-audio/pocket-daw/"}]}]}</script>
 <!-- content:schema:end -->
@@ -43,7 +43,7 @@
       <div class="container header-inner">
         <a class="brand" href="/" aria-label="Samfa12 home">
           <span class="brand-orb" aria-hidden="true">
-            <img class="brand-mark" src="/assets/samfa12-character.jpg" alt="" width="40" height="40" />
+            <img class="brand-mark" src="/assets/samfa12-character.jpg" srcset="/assets/thumbnails/studio-avatar.webp 120w" sizes="40px" alt="" width="40" height="40" />
           </span>
           <span>Samfa12</span>
         </a>
@@ -73,22 +73,13 @@
         <div class="container hero-inner">
           <p class="eyebrow">Pocket Audio // signal chain</p>
           <h1>Pocket Audio</h1>
-          <p class="lead">A browser-first music workflow: compose, remix or perform, then export and use ideas in games.</p>
+          <p class="lead">Try a four-bar loop, write a chord progression or mix a track in your browser.</p>
           <div class="hero-actions">
-            <a class="button" href="/apps/pocket-chordsmith/">Use Pocket Chordsmith</a>
-            <a class="button button-ghost" href="/apps/pocket-dj/">Use Pocket DJ</a>
+            <a class="button" href="/apps/pocket-chordsmith/">Write with Pocket Chordsmith</a>
+            <a class="button button-ghost" href="/apps/pocket-dj/">Mix with Pocket DJ</a>
             <a class="button button-ghost" href="https://samfa12.itch.io/pocket-daw" target="_blank" rel="noopener noreferrer">Get Pocket DAW</a>
-            <a class="button button-subtle" href="https://github.com/Samfa12-tech/Pocket-Chordsmith" target="_blank" rel="noopener noreferrer">Source repo</a>
           </div>
-          <div class="share-tools" data-share-tools role="group" aria-labelledby="share-tools-title">
-            <p class="share-tools-label" id="share-tools-title">Share this page</p>
-            <div class="share-tools-actions">
-              <button class="share-action" type="button" data-share-action="native"><span class="share-icon" data-share-icon="share" aria-hidden="true"></span><span>Share</span></button>
-              <a class="share-action" href="https://x.com/intent/tweet" target="_blank" rel="noopener noreferrer" data-share-action="x"><span class="share-icon" data-share-icon="x" aria-hidden="true"></span><span>Share to X</span></a>
-              <a class="share-action" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer" data-share-action="facebook"><span class="share-icon" data-share-icon="facebook" aria-hidden="true"></span><span>Share to Facebook</span></a>
-            </div>
-            <p class="share-tools-status" data-share-status role="status" aria-live="polite"></p>
-          </div>
+          <div id="studio-sound"></div>
         </div>
       </section>
 
@@ -135,7 +126,7 @@
           <p id="data-status" class="status" role="status" aria-live="polite" hidden></p>
           <div id="project-grid" class="catalogue-grid" aria-live="polite">
             <!-- content:grid:start -->
-<article class="project-card project-card-catalogue card-size-standard" data-accent="green" data-project-id="app-pocket-chordsmith"><div class="project-media"><img class="project-image" src="/assets/thumbnails/pocket-chordsmith-0f81a2.png" alt="Cover image for Pocket Chordsmith" loading="lazy" width="347" height="347"></div><p class="project-label">Web app</p><h3><a class="project-card-title-link" href="/pocket-audio/pocket-chordsmith/" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="View project page">Pocket Chordsmith</a></h3><p class="card-description">Sketch chord progressions, beats, melodies and guitar parts in your browser, then export your idea or take it into Pocket DAW.</p><p class="project-meta"><span class="pill status-published">Published</span></p><div class="project-actions" role="group" aria-label="Pocket Chordsmith links"><a class="project-link project-link-primary" href="/apps/pocket-chordsmith/" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="Use on Samfa12.com">Use on Samfa12.com <span class="link-arrow" aria-hidden="true">-&gt;</span></a>
+<article class="project-card project-card-catalogue card-size-standard" data-accent="green" data-project-id="app-pocket-chordsmith"><div class="project-media"><img class="project-image" src="/assets/thumbnails/pocket-chordsmith-0f81a2.png" alt="Cover image for Pocket Chordsmith" loading="lazy" srcset="/assets/thumbnails/app-pocket-chordsmith-347.webp 347w" sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 360px" width="347" height="347"></div><p class="project-label">Web app</p><h3><a class="project-card-title-link" href="/pocket-audio/pocket-chordsmith/" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="View project page">Pocket Chordsmith</a></h3><p class="card-description">Sketch chord progressions, beats, melodies and guitar parts in your browser, then export your idea or take it into Pocket DAW.</p><p class="project-meta"><span class="pill status-published">Published</span></p><div class="project-actions" role="group" aria-label="Pocket Chordsmith links"><a class="project-link project-link-primary" href="/apps/pocket-chordsmith/" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="Use on Samfa12.com">Use on Samfa12.com <span class="link-arrow" aria-hidden="true">-&gt;</span></a>
 <a class="project-link" href="https://samfa12.itch.io/pocket-chordsmith" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="itch.io" target="_blank" rel="noopener noreferrer">itch.io <span class="link-arrow" aria-hidden="true">-&gt;</span></a>
 <a class="project-link" href="https://github.com/Samfa12-tech/Pocket-Chordsmith" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="Source on GitHub" target="_blank" rel="noopener noreferrer">Source on GitHub <span class="link-arrow" aria-hidden="true">-&gt;</span></a>
 <a class="project-link" href="https://www.spawn.co/@samfa12/samfa12-s-pocket-chordsmith-make-music-in-spawn" data-project-title="Pocket Chordsmith" data-project-category="Apps &amp; Tools" data-link-label="Play Spawn edition" target="_blank" rel="noopener noreferrer">Play Spawn edition <span class="link-arrow" aria-hidden="true">-&gt;</span></a></div></article>
@@ -156,6 +147,18 @@
           </div>
         </div>
       </section>
+      <div class="container">
+            <a class="button button-subtle" href="https://github.com/Samfa12-tech/Pocket-Chordsmith" target="_blank" rel="noopener noreferrer">Source repo</a>
+          <div class="share-tools" data-share-tools role="group" aria-labelledby="share-tools-title">
+            <p class="share-tools-label" id="share-tools-title">Share this page</p>
+            <div class="share-tools-actions">
+              <button class="share-action" type="button" data-share-action="native"><span class="share-icon" data-share-icon="share" aria-hidden="true"></span><span>Share</span></button>
+              <a class="share-action" href="https://x.com/intent/tweet" target="_blank" rel="noopener noreferrer" data-share-action="x"><span class="share-icon" data-share-icon="x" aria-hidden="true"></span><span>Share to X</span></a>
+              <a class="share-action" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer" data-share-action="facebook"><span class="share-icon" data-share-icon="facebook" aria-hidden="true"></span><span>Share to Facebook</span></a>
+            </div>
+            <p class="share-tools-status" data-share-status role="status" aria-live="polite"></p>
+          </div>
+      </div>
     </main>
 
     <footer class="site-footer">
@@ -164,7 +167,7 @@
           <div>
             <a class="footer-brand" href="/" aria-label="Samfa12 home">
               <span class="brand-orb" aria-hidden="true">
-                <img class="brand-mark" src="/assets/samfa12-character.jpg" alt="" width="40" height="40" />
+                <img class="brand-mark" src="/assets/samfa12-character.jpg" srcset="/assets/thumbnails/studio-avatar.webp 120w" sizes="40px" alt="" width="40" height="40" />
               </span>
               <span>Samfa12</span>
             </a>
@@ -198,6 +201,6 @@
         <p class="footer-meta">&copy; <span data-current-year>2026</span> Samfa12</p>
       </div>
     </footer>
-    <script src="/script.js?v=20261208-1" defer></script>
+    <script src="/script.js?v=20261212-1" defer></script>
   </body>
 </html>

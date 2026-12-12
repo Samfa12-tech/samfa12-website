@@ -2087,8 +2087,8 @@
       "title": "Listen to the island theme",
       "src": "/assets/audio/reef-sweep-island-theme.wav"
     },
-    "seoTitle": "Reef Sweep · Full campaign on Wavedash",
-    "intro": "Take your skiff out from Lantern Bay and dive beneath the waves. Hunt invasive lionfish, help the reef recover, then bring your catch home to prepare. Between dives, get to know the people who call the bay home. Play free in your browser on Wavedash.",
+    "seoTitle": "Reef Sweep · Free browser diving game",
+    "intro": "Dive for lionfish, restore the reef and meet the people of Lantern Bay. Play the full campaign free in your browser on Wavedash.",
     "details": [
       {
         "heading": "Dive into the reef",
@@ -2289,7 +2289,6 @@
       "stacked": "/assets/reef-sweep-title/reef-sweep-stacked-on-dark-wave.svg"
     },
     "secondaryInfo": false,
-    "demoNotice": "Play the full game free in your browser on Wavedash.",
     "metaDescription": "Dive for lionfish, help restore the reef and find a home in Lantern Bay. Play Reef Sweep free in your browser on Wavedash.",
     "technicalDetails": [
       {

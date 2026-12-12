@@ -65,7 +65,14 @@
     "detailUrl": "/games/dust-on-the-river/",
     "engine": "Three.js",
     "homepageRank": 4,
-    "homepageSize": "standard"
+    "homepageSize": "standard",
+    "browserPlayable": true,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-dust-on-the-river-347.webp",
+        "width": 347
+      }
+    ]
   },
   {
     "title": "Drink",
@@ -108,7 +115,22 @@
     "thumbnailAlt": "Cover image for Drink",
     "id": "game-drink",
     "detailUrl": "/games/drink/",
-    "engine": "Godot"
+    "engine": "Godot",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-drink-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/game-drink-704.webp",
+        "width": 704
+      },
+      {
+        "path": "assets/thumbnails/drink-2ad44b.webp",
+        "width": 960
+      }
+    ],
+    "browserPlayable": true
   },
   {
     "title": "Night Shift at Possum's Cafe",
@@ -145,7 +167,21 @@
     "detailUrl": "/games/possum-cafe/",
     "engine": "HTML5",
     "homepageRank": 5,
-    "homepageSize": "standard"
+    "homepageSize": "standard",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-possum-cafe-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/game-possum-cafe-704.webp",
+        "width": 704
+      },
+      {
+        "path": "assets/thumbnails/night-shift-at-possums-cafe-81ee5c.jpg",
+        "width": 960
+      }
+    ]
   },
   {
     "title": "The Last Guard",
@@ -181,7 +217,22 @@
     "thumbnailAlt": "The Last Guard key art showing a lone fortress gun facing a vast orc army",
     "id": "game-the-last-guard",
     "detailUrl": "/games/the-last-guard/",
-    "engine": "Babylon.js"
+    "engine": "Babylon.js",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-the-last-guard-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/game-the-last-guard-704.webp",
+        "width": 704
+      },
+      {
+        "path": "assets/thumbnails/the-last-guard.webp",
+        "width": 1400
+      }
+    ],
+    "browserPlayable": true
   },
   {
     "title": "The Last Guard 2: Hold the Wall",
@@ -207,8 +258,12 @@
     "thumbnail": "assets/thumbnails/the-last-guard-2.webp",
     "thumbnailVariants": [
       {
-        "path": "assets/thumbnails/the-last-guard-2-640.webp",
-        "width": 640
+        "path": "assets/thumbnails/game-the-last-guard-2-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/game-the-last-guard-2-704.webp",
+        "width": 704
       },
       {
         "path": "assets/thumbnails/the-last-guard-2.webp",
@@ -299,7 +354,21 @@
         "url": "https://github.com/Samfa12-tech/The-Horde-RT-demo"
       }
     ],
-    "engine": "Custom C++ / Vulkan"
+    "engine": "Custom C++ / Vulkan",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-the-horde-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/game-the-horde-704.webp",
+        "width": 704
+      },
+      {
+        "path": "assets/thumbnails/the-horde-ray-tracing-tech-demo.webp",
+        "width": 1254
+      }
+    ]
   },
   {
     "title": "Bug Swarm",
@@ -441,7 +510,13 @@
     "thumbnail": "assets/thumbnails/pocket-chordsmith-0f81a2.png",
     "thumbnailAlt": "Cover image for Pocket Chordsmith",
     "id": "app-pocket-chordsmith",
-    "detailUrl": "/pocket-audio/pocket-chordsmith/"
+    "detailUrl": "/pocket-audio/pocket-chordsmith/",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/app-pocket-chordsmith-347.webp",
+        "width": 347
+      }
+    ]
   },
   {
     "title": "Pocket Chordsmith Godot addon",
@@ -941,7 +1016,17 @@
     "thumbnail": "assets/thumbnails/what-we-save-front-cover.webp",
     "thumbnailAlt": "Cover for What We Save, Book 3 of The Broken Road Trilogy",
     "id": "book-what-we-save",
-    "detailUrl": "/books/what-we-save/"
+    "detailUrl": "/books/what-we-save/",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/book-what-we-save-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/what-we-save-front-cover.webp",
+        "width": 770
+      }
+    ]
   },
   {
     "title": "Article 18",
@@ -1179,7 +1264,8 @@
     "thumbnailAlt": "Cover image for Spin Vector",
     "id": "game-spin-vector",
     "detailUrl": "/games/spin-vector/",
-    "engine": "JavaScript / Canvas 2D"
+    "engine": "JavaScript / Canvas 2D",
+    "browserPlayable": true
   },
   {
     "title": "Pocket DJ",
@@ -1648,7 +1734,21 @@
     "thumbnailAlt": "Cover image for Billions of Years",
     "sortOrder": 32,
     "id": "music-billions-of-years",
-    "detailUrl": "/music/billions-of-years/"
+    "detailUrl": "/music/billions-of-years/",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/music-billions-of-years-384.webp",
+        "width": 384
+      },
+      {
+        "path": "assets/thumbnails/music-billions-of-years-704.webp",
+        "width": 704
+      },
+      {
+        "path": "assets/thumbnails/billions-of-years-1f8c2a.webp",
+        "width": 960
+      }
+    ]
   },
   {
     "title": "Samfa12's Tower Defense Pack OST",
@@ -2029,7 +2129,8 @@
     ],
     "engine": "Babylon.js",
     "homepageRank": 1,
-    "homepageSize": "standard"
+    "homepageSize": "standard",
+    "browserPlayable": true
   },
   {
     "id": "game-chrome-coalition",

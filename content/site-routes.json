@@ -1,11 +1,11 @@
 [
   {
     "route": "/",
-    "pageModified": "2026-12-04"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/games/",
-    "pageModified": "2026-12-08"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/games/chrome-coalition-warlords/",
@@ -29,11 +29,11 @@
   },
   {
     "route": "/books/",
-    "pageModified": "2026-12-06"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/pocket-audio/",
-    "pageModified": "2026-11-14"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/apps/",
@@ -49,7 +49,7 @@
   },
   {
     "route": "/music/",
-    "pageModified": "2026-12-08"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/links/",
@@ -57,7 +57,7 @@
   },
   {
     "route": "/join/",
-    "pageModified": "2026-07-11"
+    "pageModified": "2026-12-12"
   },
   {
     "route": "/privacy/",

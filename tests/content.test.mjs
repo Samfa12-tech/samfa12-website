@@ -259,7 +259,7 @@ test("local Play actions and declared browser games keep the Browser filter", ()
 
 test("Drink lists all four storefronts and an itch-only game retains its label", () => {
   const drink = catalogue.find((project) => project.id === "game-drink");
-  assert.deepEqual(gameLabels(drink), ["itch.io", "Google Play", "Steam", "Wavedash"]);
+  assert.deepEqual(gameLabels(drink), ["Browser", "itch.io", "Google Play", "Steam", "Wavedash"]);
   assert.deepEqual(gameLabels({ type: "Game", links: [
     { label: "Play on itch.io", url: "https://samfa12.itch.io/example" },
   ] }), ["itch.io"]);
@@ -272,8 +272,9 @@ vm.runInContext([
   scriptSection("function getSavedCatalogueCards(", "function renderCatalogue("),
 ].join("\n"), catalogueContext);
 
-function savedCardFixture(type, title, links) {
+function savedCardFixture(type, title, links, dataset = {}) {
   return {
+    dataset,
     querySelector(selector) {
       if (selector === ".project-label") return { textContent: type };
       if (selector === "h3") return { textContent: title };
@@ -297,16 +298,16 @@ function savedCardLabels(cards) {
 
 test("saved generated cards retain Play action labels and exclude Horde information links", () => {
   const gamesHtml = fs.readFileSync(path.join(root, "games/index.html"), "utf8");
-  const cards = ["game-the-horde", "game-bug-swarm", "game-briarhold"].map((id) => {
+  const cards = ["game-the-horde", "game-bug-swarm", "game-briarhold", "game-reef-sweep"].map((id) => {
     const card = Array.from(gamesHtml.matchAll(/<article\b[^>]*data-project-id="([^"]+)"[\s\S]*?<\/article>/g)).find((match) => match[1] === id)?.[0];
     assert.ok(card, id);
     const type = card.match(/<p class="project-label">([^<]*)<\/p>/)?.[1] || "";
     const actions = card.split('<div class="project-actions"')[1];
     const links = Array.from(actions.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*data-link-label="([^"]+)"/g), (match) => ({ url: match[1], label: match[2], text: `${match[2]} ->` }));
     assert.ok(links.length, id);
-    return savedCardFixture(type, id, links);
+    return savedCardFixture(type, id, links, { browserPlayable: card.match(/data-browser-playable="(true)"/)?.[1] });
   });
-  assert.deepEqual(savedCardLabels(cards), [["itch.io"], ["Browser"], ["Browser", "Spawn.co"]]);
+  assert.deepEqual(savedCardLabels(cards), [["itch.io"], ["Browser"], ["Browser", "Spawn.co"], ["Browser", "Wavedash"]]);
 });
 
 test("saved-card adapter uses visible Play text when metadata is absent, not arbitrary local routes", () => {
@@ -372,9 +373,13 @@ test("Spawn labels include the verified catalogue links", () => {
   assert.match(hero,/Earlier Android edition/);
 });
 
-test("December homepage gives the new book the lead and keeps the game links visible without JS", () => {
+test("Studio homepage exposes the main destinations and keeps the release links visible without JS", () => {
   const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
-  assert.match(home, /<h1[^>]*>What We Save<\/h1>/);
+  assert.match(home, /<h2>What We Save<\/h2>/);
+  const studio = home.split('id="signal-lab"')[0];
+  for (const route of ["/games/", "/books/", "/music/", "/pocket-audio/", "https://wavedash.com/games/reef-sweep"]) {
+    assert.ok(studio.includes('href="' + route + '"'));
+  }
   assert.match(home, /https:\/\/www\.amazon\.com\.au\/dp\/B0HC46KFJP/);
   assert.ok(home.includes('href="/books/the-broken-road/"'));
   assert.ok(!home.includes('href="/reef-for-good/'));
