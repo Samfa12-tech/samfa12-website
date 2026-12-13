@@ -65,6 +65,13 @@
           "url": "https://wavedash.com/games/drink",
           "identity": "wavedash.com /games/drink",
           "access": "read-public-source"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/sober",
+          "identity": "Sober by Samfa12, published Spawn game listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14",
+          "notes": "Public listing verifies twelve chapters, adaptation of Sober, sequel to Drink, and the local release date."
         }
       ],
       "engineReview": {
@@ -1055,6 +1062,13 @@
           "url": "https://www.amazon.com.au/dp/B0GSQQMS4M",
           "identity": "www.amazon.com.au /dp/B0GSQQMS4M",
           "access": "attempted-inaccessible"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/sober",
+          "identity": "Sober by Samfa12, published Spawn game listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14",
+          "notes": "Public listing verifies twelve chapters, adaptation of Sober, sequel to Drink, and the local release date."
         }
       ]
     },
@@ -1401,6 +1415,37 @@
           "access": "read-public-source",
           "reviewedAt": "2026-12-08",
           "notes": "Public listing confirms release date, core loop and free browser play. Creator-supplied launch kit confirms four-player limit and provides share artwork; ZIP and other contents are not published."
+        }
+      ]
+    },
+    "game-sober": {
+      "disposition": "create",
+      "landingPath": "/games/sober/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/sober",
+          "identity": "Sober by Samfa12, published Spawn game listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14",
+          "notes": "Public listing verifies twelve chapters, adaptation of Sober, sequel to Drink, and the local release date."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/sober/play",
+          "identity": "Sober direct Spawn play page",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14"
+        },
+        {
+          "url": "https://spawnfile.io/dev/character-assets/1797194406611-og-image-01dc7e26-73d3-41b4-a577-7ee6866a24e6-1797194406611.webp",
+          "identity": "Official Sober landscape artwork from its Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14"
+        },
+        {
+          "url": "https://spawnfile.io/dev/spawn-clips/v1/6c16377e-1be1-4e49-b36d-f3627dd5926b/trailer/chosen-1797194464808-thumb.webp",
+          "identity": "Official Sober trailer still from its Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14"
         }
       ]
     }

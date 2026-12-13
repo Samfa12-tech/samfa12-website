@@ -358,5 +358,13 @@
   "assets/thumbnails/the-bell-in-the-mist-cover.webp": [
     800,
     1280
+  ],
+  "assets/thumbnails/game-sober-960.webp": [
+    960,
+    640
+  ],
+  "assets/thumbnails/game-sober-480.webp": [
+    480,
+    320
   ]
 }

@@ -133,6 +133,43 @@
     "browserPlayable": true
   },
   {
+    "title": "Sober",
+    "category": "Games",
+    "type": "Narrative adventure",
+    "status": "Published",
+    "description": "One midnight call, two perspectives. Play the twelve-chapter sequel to Drink, adapted from the novel Sober.",
+    "tags": [
+      "Narrative",
+      "Adventure",
+      "Spawn",
+      "Drink"
+    ],
+    "featured": false,
+    "sortOrder": 0.5,
+    "thumbnail": "assets/thumbnails/game-sober-960.webp",
+    "thumbnailAlt": "Sober game artwork showing a figure outside a pharmacy at night",
+    "id": "game-sober",
+    "detailUrl": "/games/sober/",
+    "browserPlayable": true,
+    "imageFit": "cover",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-sober-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/game-sober-960.webp",
+        "width": 960
+      }
+    ],
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/sober/play"
+      }
+    ]
+  },
+  {
     "title": "Night Shift at Possum's Cafe",
     "category": "Games",
     "type": "Game",

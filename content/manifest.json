@@ -30,7 +30,20 @@
         "https://wavedash.com/games/drink"
       ],
       "notes": "Separate from the sequel novel Sober and the Drink OST. Verify which features belong to each platform.",
-      "pageModified": "2026-11-28"
+      "pageModified": "2026-12-14"
+    },
+    {
+      "id": "game-sober",
+      "category": "Games",
+      "title": "Sober",
+      "path": "/games/sober/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/sober",
+        "https://www.spawn.co/@samfa12/sober/play"
+      ],
+      "notes": "Spawn game adaptation of the separately catalogued Sober novel; sequel to Drink.",
+      "pageModified": "2026-12-14"
     },
     {
       "id": "game-possum-cafe",
@@ -595,10 +608,11 @@
       "path": "/books/sober/",
       "action": "create",
       "officialSources": [
-        "https://www.amazon.com.au/dp/B0GSQQMS4M"
+        "https://www.amazon.com.au/dp/B0GSQQMS4M",
+        "https://www.spawn.co/@samfa12/sober"
       ],
       "notes": "Catalogue describes sequel novel to Drink. Verify and make that relationship explicit, not sameAs.",
-      "pageModified": "2026-10-23"
+      "pageModified": "2026-12-14"
     },
     {
       "id": "music-drink-ost",
