@@ -362,7 +362,7 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
 
 test("Spawn labels include the verified catalogue links", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-spin-vector","game-the-last-guard","music-billions-of-years"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-last-guard","music-billions-of-years"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
@@ -430,4 +430,19 @@ test("Defend the Keep and Billions of Years link to their Spawn experiences in s
     assert.ok(page.includes("Play Permission to Fall"));
     assert.ok(page.includes('href="'+spotify+'"'));
   }
+});
+
+test("Sober launches as a distinct Spawn game with its own art and book links", () => {
+  const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
+  const game = read("games/sober/index.html");
+  const book = read("books/sober/index.html");
+  const home = read("index.html");
+  const play = 'href="https://www.spawn.co/@samfa12/sober/play"';
+  assert.ok(game.includes(play) && home.includes(play) && read("games/index.html").includes(play));
+  assert.ok(home.includes('id="sober-launch"') && home.includes('href="/games/sober/"'));
+  assert.ok(game.includes('href="/books/sober/"') && game.includes('href="/games/drink/"'));
+  assert.ok(book.includes('href="/games/sober/"') && book.includes("B0GSQQMS4M"));
+  assert.ok(game.includes('src="/assets/thumbnails/game-sober-960.webp"'));
+  assert.ok(game.includes('src="/assets/thumbnails/sober-trailer-still-1280.webp"'));
+  assert.ok(read("updates/index.html").includes("Sober is out on Spawn"));
 });

@@ -2,14 +2,14 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 84,
-    "indexableRoutes": 78,
-    "sitemapRoutes": 78,
+    "htmlPages": 85,
+    "indexableRoutes": 79,
+    "sitemapRoutes": 79,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
     "oneContextualIncoming": 5,
-    "relationshipEdges": 85
+    "relationshipEdges": 89
   },
   "excluded": [
     {
@@ -112,6 +112,11 @@
     {
       "from": "/books/sober/",
       "to": "/games/drink/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/books/sober/",
+      "to": "/games/sober/",
       "kind": "editorial-related"
     },
     {
@@ -226,6 +231,11 @@
     },
     {
       "from": "/games/drink/",
+      "to": "/games/sober/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/drink/",
       "to": "/music/drink-ost/",
       "kind": "editorial-related"
     },
@@ -317,6 +327,16 @@
     {
       "from": "/games/ship-blockade/",
       "to": "/music/tower-defense-pack-ost/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/sober/",
+      "to": "/books/sober/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/sober/",
+      "to": "/games/drink/",
       "kind": "editorial-related"
     },
     {
@@ -524,6 +544,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -593,6 +614,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -611,7 +633,7 @@
         "/stats/",
         "/tools/what-would-win/"
       ],
-      "localAssetCount": 20,
+      "localAssetCount": 21,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -677,6 +699,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -768,6 +791,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -988,6 +1012,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -1368,12 +1393,14 @@
       "incoming": [
         "/books/",
         "/games/drink/",
+        "/games/sober/",
         "/music/drink-ost/",
         "/updates/"
       ],
       "incomingMain": [
         "/books/",
         "/games/drink/",
+        "/games/sober/",
         "/music/drink-ost/",
         "/updates/"
       ],
@@ -1647,6 +1674,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -1700,6 +1728,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -1708,7 +1737,7 @@
         "/games/towtal-chaos/",
         "/games/wonky-vehicle-lab/"
       ],
-      "localAssetCount": 41,
+      "localAssetCount": 42,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -2081,12 +2110,14 @@
       "incoming": [
         "/books/sober/",
         "/games/",
+        "/games/sober/",
         "/music/drink-ost/",
         "/updates/"
       ],
       "incomingMain": [
         "/books/sober/",
         "/games/",
+        "/games/sober/",
         "/music/drink-ost/",
         "/updates/"
       ],
@@ -2581,6 +2612,42 @@
       "advisories": []
     },
     {
+      "route": "/games/sober/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/sober/",
+      "title": "Sober game on Spawn | Samfa12",
+      "description": "Play Sober on Spawn, a free browser narrative adventure told from two perspectives. Adapted from the novel Sober and a sequel to Drink.",
+      "h1": [
+        "Sober"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/",
+        "/books/sober/",
+        "/games/",
+        "/games/drink/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/",
+        "/books/sober/",
+        "/games/",
+        "/games/drink/",
+        "/updates/"
+      ],
+      "localAssetCount": 10,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
       "route": "/games/spin-vector/",
       "kind": "product",
       "canonical": "https://samfa12.com/games/spin-vector/",
@@ -2868,6 +2935,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -2964,6 +3032,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -3062,6 +3131,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -3297,6 +3367,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -3551,6 +3622,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -3676,6 +3748,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",
@@ -3803,6 +3876,7 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
         "/games/the-horde/",

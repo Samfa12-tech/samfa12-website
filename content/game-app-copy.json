@@ -84,6 +84,65 @@
       "book-dust-on-the-river": "Read the separate Dust on the River novel"
     }
   },
+  "game-sober": {
+    "seoTitle": "Sober game on Spawn",
+    "intro": "Lincoln makes a call at midnight. The woman who answers once stood beside him at the registry office. In Sober, you play both sides of their story across twelve chapters, as they reckon with addiction, recovery and memories they don’t share.",
+    "metaDescription": "Play Sober on Spawn, a free browser narrative adventure told from two perspectives. Adapted from the novel Sober and a sequel to Drink.",
+    "details": [
+      {
+        "heading": "Two sides of the story",
+        "text": "Walk Harrow Street from the pharmacy to the pub and see how the same relationship looks from opposite sides. Along the way, you can collect keepsakes and earn trophies.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sober"
+        ]
+      },
+      {
+        "heading": "From the book to the game",
+        "text": "Sober adapts the novel of the same name and continues the story after Drink. The book and the Spawn game are separate ways to experience Sober.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sober"
+        ]
+      }
+    ],
+    "gallery": {
+      "title": "A look at Sober",
+      "intro": "A still from the game’s official Spawn trailer.",
+      "images": [
+        {
+          "src": "/assets/thumbnails/sober-trailer-still-1280.webp",
+          "small": "/assets/thumbnails/sober-trailer-still-640.webp",
+          "width": 1280,
+          "height": 720,
+          "label": "Trailer still",
+          "caption": "Two characters sit beneath a tree in the trailer.",
+          "alt": "Two characters sitting under a tree in the Sober trailer"
+        }
+      ]
+    },
+    "relatedIds": [
+      "book-sober",
+      "game-drink"
+    ],
+    "relatedLabels": {
+      "book-sober": "Read the Sober novel",
+      "game-drink": "Play Drink, the earlier game"
+    },
+    "updates": [
+      {
+        "id": "sober-spawn-game-launch",
+        "kind": "release",
+        "date": "2026-12-13",
+        "dateMeaning": "Spawn listing release date (UTC; 14 December in Australia/Sydney)",
+        "title": "Sober is out on Spawn",
+        "summary": "Play both sides of a twelve-chapter story about addiction, recovery and memory. The browser game adapts the novel and follows Drink.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sober",
+          "https://www.spawn.co/@samfa12/sober/play"
+        ]
+      }
+    ]
+  },
   "game-drink": {
     "seoTitle": "Drink top-down narrative game",
     "intro": "Drink is a short, top-down narrative game about alcohol dependence, avoidance and the beginning of accountability. Its fixed story follows a person through a small town where drinking brings short-term relief and consequences accumulate.",
@@ -97,8 +156,9 @@
       },
       {
         "heading": "The game and its related works",
-        "text": "The story continues in Sober, a separate novel set after the game. You can also listen to Drink (Original Soundtrack) as its own album.",
+        "text": "The story continues in Sober, available as a novel and as a narrative adventure on Spawn. You can also listen to Drink (Original Soundtrack) separately.",
         "sources": [
+          "https://www.spawn.co/@samfa12/sober",
           "https://samfa12.itch.io/drink",
           "https://open.spotify.com/album/42zZtz4npdYAkaFBa8fZtg"
         ]
@@ -150,10 +210,12 @@
       }
     ],
     "relatedIds": [
+      "game-sober",
       "book-sober",
       "music-drink-ost"
     ],
     "relatedLabels": {
+      "game-sober": "Play Sober, the sequel on Spawn",
       "book-sober": "Read Sober, the later novel",
       "music-drink-ost": "Listen to the Drink original soundtrack"
     }

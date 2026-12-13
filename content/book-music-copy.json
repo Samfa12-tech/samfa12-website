@@ -367,6 +367,12 @@
     "intro": "Sober is a novel that continues the narrative world of the game Drink six months after its ending. Told through alternating perspectives, it follows Drink and Sober as they live separate, structured lives in the same city while memories of the past surface in ordinary moments.",
     "details": [
       {
+        "heading": "Play the game adaptation",
+        "text": "Sober is also a twelve-chapter narrative adventure on Spawn. Play both perspectives in the game adaptation of the novel.",
+        "links": [{ "label": "Explore the Sober game", "url": "/games/sober/" }],
+        "sources": ["https://www.spawn.co/@samfa12/sober"]
+      },
+      {
         "heading": "Two lives moving forward",
         "text": "Drink lives in a rented room and works a routine job; Sober works long shifts in a pharmacy. Their lives unfold through small observations and sparse dialogue, with the past returning in ordinary moments.",
         "sources": [
@@ -414,10 +420,11 @@
       }
     ],
     "relatedIds": [
+      "game-sober",
       "game-drink",
       "music-drink-ost"
     ],
-    "relatedLabels": {"game-drink": "Play Drink, the earlier game", "music-drink-ost": "Listen to the Drink original soundtrack"},
+    "relatedLabels": {"game-sober": "Play the Sober game adaptation", "game-drink": "Play Drink, the earlier game", "music-drink-ost": "Listen to the Drink original soundtrack"},
     "authorCredit": "Samfa12"
   },
   "music-drink-ost": {
