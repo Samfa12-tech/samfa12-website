@@ -1714,7 +1714,7 @@
     "category": "Music",
     "type": "Album",
     "status": "Published",
-    "description": "Follow the title track from a painted cave into the stars in an interactive music video, or stream the album on Spotify.",
+    "description": "Play interactive music videos for Billions of Years and Permission to Fall on Spawn, or stream the album on Spotify.",
     "tags": [
       "Music",
       "Album"
@@ -1722,8 +1722,12 @@
     "featured": false,
     "links": [
       {
-        "label": "Play interactive music video",
+        "label": "Play Billions of Years",
         "url": "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4"
+      },
+      {
+        "label": "Play Permission to Fall",
+        "url": "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play"
       },
       {
         "label": "Listen on Spotify",
