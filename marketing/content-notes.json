@@ -985,6 +985,150 @@
         "method": "ASCII-only copy; each URL counts as 23 characters",
         "hashtags": 1
       }
+    },
+    "defend-keep-phone-aim-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-10",
+      "status": "Released Spawn Aim on Phone update dated 10 December 2026. The public changelog says AIM toggles sights on and off on phones, freeing the thumb to fire. No claim for other editions or controller inputs.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/defend-the-keep",
+        "https://samfa12.com/updates/"
+      ],
+      "rationale": "Explains a specific mobile input improvement rather than another co-op launch announcement.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 239,
+        "xWeightedCharacters": 217,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "tlg2-affordable-refits-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-08",
+      "status": "The public first-party release roundup records verified Wavedash publication on 8 December UTC. Workshop recommendations, pre-spend effects and the three-to-two-second rocket reload upgrade are documented. This is an in-game upgrade effect, not a renderer-performance claim. No direct hosted-build playtest claimed.",
+      "sources": [
+        "https://samfa12.com/updates/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/content/game-app-copy.json",
+        "https://wavedash.com/games/the-last-guard-2-hold-the-wall"
+      ],
+      "rationale": "Makes an early upgrade choice understandable and distinguishes it from the unused general Arsenal carryover post.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 271,
+        "xWeightedCharacters": 251,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "billions-interactive-wisps-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-07",
+      "status": "Released interactive title-track video on Spawn, public listing dated 7 December. Wisps, black holes and the cave-to-space journey are described by the official listing and site. This is a new video destination, not a newly released album.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video",
+        "https://samfa12.com/music/billions-of-years/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/content/book-music-copy.json"
+      ],
+      "rationale": "A specific way to interact with the song, distinct from the recent Lofi and Chill soundtrack track-list post.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 277,
+        "xWeightedCharacters": 256,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "site-four-starting-points-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-12",
+      "status": "Website redesign committed 12 December UTC; current live homepage rechecked 13 December. It visibly presents the four stated destinations. No measured speed, conversion or search-ranking claim.",
+      "sources": [
+        "https://samfa12.com/",
+        "https://github.com/Samfa12-tech/samfa12-website/commit/767dff2e97",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/index.html"
+      ],
+      "rationale": "Explains the navigation decision in terms of a visitor choosing an activity before a project. Distinct from earlier static-site, source metadata and filter-fallback posts.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 233,
+        "xWeightedCharacters": 236,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "sober-alternating-perspectives-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-13",
+      "status": "Existing novel premise in the current public catalogue. Alternating Drink/Sober perspectives, separate lives in one city and ordinary moments recalling the past are documented. No new edition, revision, availability or price claim; direct Amazon author-page read was unavailable.",
+      "sources": [
+        "https://samfa12.com/books/sober/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/content/book-music-copy.json"
+      ],
+      "rationale": "Focuses on the structure of the reading experience, rather than repeating the older six-month sequel and game-adaptation overview.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 247,
+        "xWeightedCharacters": 238,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "toknight-dragon-emotions-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-13",
+      "status": "Existing middle-grade novel premise in the public catalogue: the dragon feeds on fear, anger, shame and pain, and Jason receives spectral armour and weapons. No new release or availability claim.",
+      "sources": [
+        "https://samfa12.com/books/toknight/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/content/book-music-copy.json"
+      ],
+      "rationale": "Highlights a concrete kind of threat in the first book, separate from the old generic series introduction and Book 2's wounded-dragon post.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 263,
+        "xWeightedCharacters": 251,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "defend-keep-signal-pyre-1": {
+      "reviewedAt": "2026-12-13",
+      "evidenceDate": "2026-12-13",
+      "status": "Existing public Spawn Banners and keys changelog dated 1 December confirms only a shot on the signal pyre starts the night; gold can improve guns or the fort between nights. Newly relevant through the current catalogue and 10 December update, not described as a new feature.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/defend-the-keep",
+        "https://samfa12.com/games/defend-the-keep/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/d6fc8793cb29d26da73f69bca2e9b53f69ba4a27/content/game-app-copy.json"
+      ],
+      "rationale": "Explains who controls the transition from preparation to the next siege, a different player decision from the phone-aim post.",
+      "media": {
+        "asset": null,
+        "publishing": "Current publisher verified as text-only. Copy stands alone; no matching attachment is proposed."
+      },
+      "validation": {
+        "rawCharacters": 245,
+        "xWeightedCharacters": 223,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
     }
   },
   "manualCandidates": {
@@ -1020,24 +1164,24 @@
       "approval": "Manual suggestion only. Check recent manual X posts and Buffer queue for overlap with the new bank release post; use as an alternative, not an extra automatic post."
     },
     "reef-sweep-hermit-staged-clip-1": {
-      "reviewedAt": "2026-11-15",
+      "reviewedAt": "2026-12-13",
       "evidenceDate": "2026-11-05",
-      "status": "Shell Key, the hermit and his pelican were publicly observed on Wavedash 5 November 2026 (UTC). Historical Build 22 game-renderer footage, staged career and cinematic camera; no claim about player progression.",
+      "status": "Historical published Build 22 game-renderer footage with staged careers and a cinematic camera. Rechecked the supplied provenance receipt and sampled frames on 13 December. The clip shows daylight shelter/fishing and a night campfire. Not evidence of ordinary player progression or current-build visual parity.",
       "sources": [
         "https://samfa12.com/games/reef-sweep/",
         "https://wavedash.com/games/reef-sweep"
       ],
       "media": {
         "asset": null,
-        "publishing": "Verified 20-second owner-supplied game-renderer footage. No public asset URL; manual upload only."
+        "publishing": "Existing owner-supplied 20-second 1280x720 H.264/AAC clip, SHA-256 ecefe3146234e7816e4c21b88c464f6f2454a7543790a607f4257c2020434096. No public asset locator stored. The text-only publisher cannot attach it; manual upload only."
       },
-      "rationale": "The pelican gives the island detour a small detail to look for; the footage shows the resident, coastline and shelter.",
-      "approval": "Manual suggestion only. Check recent manual X posts and the live Buffer queue before publishing.",
-      "caption": "There's a pelican hanging around the hermit's shelter on Shell Key. It's the sort of little thing you find if you get off the boat between dives. Reef Sweep, filmed in-game with a cinematic camera: https://wavedash.com/games/reef-sweep #ReefSweep #IndieGames",
+      "rationale": "Alternative day-to-night caption for the existing clip, replacing the earlier pelican-focused suggestion. This is not a new asset or release announcement.",
+      "approval": "Manual suggestion only. Check actual X posts and the live Buffer queue before reusing the existing clip; their complete contents were not accessible. No extra post, reply or thread is scheduled.",
+      "caption": "Shell Key changes after dark. This Reef Sweep clip goes from the hermit's daylight fishing spot to his campfire at night. Historical game-renderer footage, staged with a cinematic camera. https://wavedash.com/games/reef-sweep #ReefSweep #GameDev",
       "validation": {
-        "rawCharacters": 258,
-        "xWeightedCharacters": 244,
-        "method": "ASCII-only text; each URL counts as 23 characters",
+        "rawCharacters": 245,
+        "xWeightedCharacters": 231,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
         "hashtags": 2
       }
     },
@@ -1128,6 +1272,10 @@
     "pack-reuse-review-20261129": {
       "reviewedAt": "2026-11-29",
       "reason": "Both completed owner-supplied Chrome Coalition and Reef Sweep packs were inspected and every manifest asset hash matched. Historical Chrome prototype footage has directed bots and capture-pause edits; Reef resident footage uses staged careers and cinematic cameras. No fresh, unmatched angle in those older media was selected for automatic scheduling. Existing manual suggestions remain alternatives, not extra posting runs."
+    },
+    "pack-reuse-review-20261213": {
+      "reviewedAt": "2026-12-13",
+      "reason": "Both completed owner-supplied packs were inspected; all 7 Reef Sweep and 14 Chrome Coalition manifest asset hashes matched. No media from these dated packs proves this week's phone-aim, workshop or website updates. Chrome's directed prototype footage with edited capture pauses is not presented as current gameplay or performance evidence. Existing Reef media remains manual-only with staged-capture disclosure."
     }
   }
 }
