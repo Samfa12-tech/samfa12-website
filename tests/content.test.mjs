@@ -417,6 +417,7 @@ test("Defend the Keep and Billions of Years link to their Spawn experiences in s
   const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
   const keepLink = "https://www.spawn.co/@samfa12/defend-the-keep/play?c=1ov2rx7";
   const videoLink = "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4";
+  const permissionVideo = "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play";
   const spotify = "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE";
   const keep = read("games/defend-the-keep/index.html");
   const album = read("music/billions-of-years/index.html");
@@ -425,6 +426,8 @@ test("Defend the Keep and Billions of Years link to their Spawn experiences in s
   assert.ok(keep.includes('src="/assets/thumbnails/defend-the-keep.webp"'));
   for (const page of [album, read("music/index.html")]) {
     assert.ok(page.includes('href="'+videoLink+'"'));
+    assert.ok(page.includes('href="'+permissionVideo+'"'));
+    assert.ok(page.includes("Play Permission to Fall"));
     assert.ok(page.includes('href="'+spotify+'"'));
   }
 });

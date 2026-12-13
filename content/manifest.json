@@ -620,10 +620,11 @@
       "action": "create",
       "officialSources": [
         "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE",
-        "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4"
+        "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4",
+        "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play"
       ],
-      "notes": "The Spotify album and its title-track interactive video share this Music page. The interactive video opens on Spawn.",
-      "pageModified": "2026-12-08"
+      "notes": "The Spotify album and the interactive videos for its title track and Permission to Fall share this Music page.",
+      "pageModified": "2026-12-14"
     },
     {
       "id": "music-tower-defense-pack-ost",

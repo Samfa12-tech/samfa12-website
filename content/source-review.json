@@ -1094,6 +1094,13 @@
           "access": "read-public-source",
           "reviewedAt": "2026-12-08",
           "notes": "Public listing confirms title-track interactive video, free browser access and release date. Does not replace the existing Spotify album."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play",
+          "identity": "Permission to Fall interactive music video by Samfa12 on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-14",
+          "notes": "Creator supplied the play URL. The public play page title confirms the interactive music video; no release date or gameplay details inferred."
         }
       ]
     },

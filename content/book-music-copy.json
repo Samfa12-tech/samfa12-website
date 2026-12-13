@@ -464,10 +464,23 @@
     "intro": "Billions of Years is my ten-track album, including “You Don't Hear Me,” “Macca's Chai at Midnight,” “Borrowed Home” and the title track. “You Don't Hear Me” is marked explicit on Spotify.",
     "details": [
       {
-        "heading": "Play the interactive music video",
+        "heading": "Billions of Years interactive music video",
         "text": "Wake by a fire in a painted cave and follow the stars into space. Release wisps and open black holes to the beat of the title track. The video plays free in your browser on Spawn.",
         "sources": [
           "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4"
+        ]
+      },
+      {
+        "heading": "Permission to Fall interactive music video",
+        "text": "Play the interactive music video for “Permission to Fall”, the seventh track on Billions of Years, on Spawn.",
+        "links": [
+          {
+            "label": "Play Permission to Fall",
+            "url": "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play"
         ]
       },
       {
@@ -509,7 +522,7 @@
       }
     ],
     "relatedIds": [],
-    "metaDescription": "Play the interactive music video for Billions of Years on Spawn, or listen to Samfa12’s ten-track album on Spotify."
+    "metaDescription": "Play the Billions of Years and Permission to Fall interactive music videos on Spawn, or listen to Samfa12’s ten-track album on Spotify."
   },
   "music-tower-defense-pack-ost": {
     "intro": "Samfa12's Tower Defense Pack brings together 19 tracks, including music named for Ship Blockade, Bug Maze TD, Coop Guard TD and Library Lockdown TD, plus the pack's menu track.",
