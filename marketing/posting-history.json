@@ -1264,6 +1264,116 @@
       "bufferPostId": "6b16974cfd5d84a1b05b737b",
       "textSha256": "d2e9505b475edd63d038427a0be25c1eade3a19ec61adf7223c4e4e113c2c832",
       "dueAt": "2026-12-12T21:15:00.000Z"
+    },
+    {
+      "id": "toknight-dragon-emotions-1",
+      "project": "ToKnight",
+      "category": "Books",
+      "date": "2026-12-14",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0601409ff9579891a2fa",
+      "textSha256": "903a9a61e8560953227eaff658ec4328535053b05bdc32d7791d43a67820aec8",
+      "scheduledAt": "2026-12-13T20:54:25.526Z",
+      "dueAt": "2026-12-13T21:15:00.000Z"
+    },
+    {
+      "id": "defend-keep-phone-aim-1",
+      "project": "Defend the Keep",
+      "category": "Games",
+      "date": "2026-12-15",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0601bee0e9daae02737c",
+      "textSha256": "bee279d291dbbd802b4f08d7d2fbc677491cc04060ddb87c9a67bd1567522f70",
+      "scheduledAt": "2026-12-13T20:54:25.779Z",
+      "dueAt": "2026-12-14T21:15:00.000Z"
+    },
+    {
+      "id": "billions-interactive-wisps-1",
+      "project": "Billions of Years",
+      "category": "Web development",
+      "date": "2026-12-15",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0601cc218f1d97c98a27",
+      "textSha256": "f45e95d6514a0fa3ccc5a7e60ba1f4f1e4af048d11dfad4f0c3ab2f0c65dd1cb",
+      "scheduledAt": "2026-12-13T20:54:26.005Z",
+      "dueAt": "2026-12-15T06:15:00.000Z"
+    },
+    {
+      "id": "chrome-canyon-detour-1",
+      "project": "Chrome Coalition",
+      "category": "Games",
+      "date": "2026-12-16",
+      "status": "scheduled",
+      "bufferPostId": "6b1f06024e5641fbcce54739",
+      "textSha256": "2e02d5277a4aa76c2c6a8d1cc3bc2c05aefb0b47c35bdd67dc7ad60828357022",
+      "scheduledAt": "2026-12-13T20:54:26.253Z",
+      "dueAt": "2026-12-15T21:15:00.000Z"
+    },
+    {
+      "id": "sober-alternating-perspectives-1",
+      "project": "Sober / Drink",
+      "category": "Books",
+      "date": "2026-12-17",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0602409ff9579891a30d",
+      "textSha256": "5f6060360e4e077179992ccd7ecd0d2f2c12e8675a5e31023cc5bc6038638050",
+      "scheduledAt": "2026-12-13T20:54:26.485Z",
+      "dueAt": "2026-12-16T21:15:00.000Z"
+    },
+    {
+      "id": "tlg2-affordable-refits-1",
+      "project": "The Last Guard 2",
+      "category": "Games",
+      "date": "2026-12-17",
+      "status": "scheduled",
+      "bufferPostId": "6b1f06024e5641fbcce5473a",
+      "textSha256": "4b8cb23b0a729eaf7074621bd31eb4ca5e4e002dcf3501b79084294f32dcd4bb",
+      "scheduledAt": "2026-12-13T20:54:26.710Z",
+      "dueAt": "2026-12-17T06:15:00.000Z"
+    },
+    {
+      "id": "site-four-starting-points-1",
+      "project": "Samfa12.com",
+      "category": "Web development",
+      "date": "2026-12-18",
+      "status": "scheduled",
+      "bufferPostId": "6b1f06025f81751efe2c384a",
+      "textSha256": "6a214717a463cfda9b2db3d960d02aa03a186a7909a4990c7e38dee6de9626a1",
+      "scheduledAt": "2026-12-13T20:54:26.979Z",
+      "dueAt": "2026-12-17T21:15:00.000Z"
+    },
+    {
+      "id": "defend-keep-signal-pyre-1",
+      "project": "Defend the Keep",
+      "category": "Games",
+      "date": "2026-12-19",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0603bee0e9daae027391",
+      "textSha256": "15f8da2285ba1609da868f0a44e8ffa3c97aa265c667e70502557e450fd4bcfa",
+      "scheduledAt": "2026-12-13T20:54:27.220Z",
+      "dueAt": "2026-12-18T21:15:00.000Z"
+    },
+    {
+      "id": "reef-sweep-dinghy-prompt-1",
+      "project": "Reef Sweep",
+      "category": "Games",
+      "date": "2026-12-19",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0603cc218f1d97c98a39",
+      "textSha256": "1baf7e1d77384d32f5efe2a0948ffa9d19a21293f157bc34fca03733723ed263",
+      "scheduledAt": "2026-12-13T20:54:27.438Z",
+      "dueAt": "2026-12-19T06:15:00.000Z"
+    },
+    {
+      "id": "ducky-only-real-ducks-1",
+      "project": "Banana Banana Ducky!",
+      "category": "Games",
+      "date": "2026-12-20",
+      "status": "scheduled",
+      "bufferPostId": "6b1f0603409ff9579891a30e",
+      "textSha256": "334e84fa176cca2c0f34f3ef1478f4f7b634cc56ff74398a5cf915cee44a9a8f",
+      "scheduledAt": "2026-12-13T20:54:27.655Z",
+      "dueAt": "2026-12-19T21:15:00.000Z"
     }
   ]
 }
