@@ -1,0 +1,42 @@
+[
+  {
+    "appId": "0d62202a-8fea-415d-9176-29c61aa05958",
+    "title": "The Last Guard: Spawn Edition",
+    "slug": "samfa12-s-the-last-guard-spawn-edition"
+  },
+  {
+    "appId": "897a32b9-03c4-48f3-bb85-bdab75c8fe3d",
+    "title": "Chrome Coalition: Spawn Edition",
+    "slug": "samfa12-s-chrome-coalition-spawn-edition"
+  },
+  {
+    "appId": "9ed586e2-8d65-42f8-8a7d-a5d44a835297",
+    "title": "Briarhold: Fortress Defence",
+    "slug": "samfa12-s-briarhold-fortress-defence"
+  },
+  {
+    "appId": "460aa904-7820-4cc4-8e18-00dd1161b9bd",
+    "title": "Pocket Chordsmith: Spawn Edition",
+    "slug": "samfa12-s-pocket-chordsmith-make-music-in-spawn"
+  },
+  {
+    "appId": "a6b1f574-034a-44e7-9311-67d60169450f",
+    "title": "Spin Vector: Spawn Edition",
+    "slug": "samfa12-s-spin-vector-spawn-edition"
+  },
+  {
+    "appId": "8706054d-b0cb-474e-ac69-ed9cf2a220ad",
+    "title": "Red Line: Parkour and Surf",
+    "slug": "red-line-parkour-and-surf"
+  },
+  {
+    "appId": "62e39ad9-0f05-4993-a429-9fa158494b53",
+    "title": "Sober",
+    "slug": "sober"
+  },
+  {
+    "appId": "bca9f2ce-1a7c-486b-9c57-a3b122eb1dae",
+    "title": "Dust on the River: Spawn Edition",
+    "slug": "dust-on-the-river"
+  }
+]

@@ -3,14 +3,24 @@ import { homedir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const games = {
- '0d62202a-8fea-415d-9176-29c61aa05958': ['The Last Guard: Spawn Edition', 'samfa12-s-the-last-guard-spawn-edition'],
- '897a32b9-03c4-48f3-bb85-bdab75c8fe3d': ['Chrome Coalition: Spawn Edition', 'samfa12-s-chrome-coalition-spawn-edition'],
- '9ed586e2-8d65-42f8-8a7d-a5d44a835297': ['Briarhold: Fortress Defence', 'samfa12-s-briarhold-fortress-defence'],
- '460aa904-7820-4cc4-8e18-00dd1161b9bd': ['Pocket Chordsmith: Spawn Edition', 'samfa12-s-pocket-chordsmith-make-music-in-spawn'],
- 'a6b1f574-034a-44e7-9311-67d60169450f': ['Spin Vector: Spawn Edition', 'samfa12-s-spin-vector-spawn-edition'],
- '8706054d-b0cb-474e-ac69-ed9cf2a220ad': ['Red Line: Parkour and Surf', 'red-line-parkour-and-surf'],
-};
+export function buildSpawnAllowlist(entries) {
+ if (!Array.isArray(entries) || !entries.length) throw new Error('Invalid Spawn catalogue.');
+ const ids = new Set();
+ const slugs = new Set();
+ const result = Object.create(null);
+ for (const { appId, title, slug } of entries) {
+  if (typeof appId !== 'string' || !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(appId) ||
+      typeof title !== 'string' || !title.trim() || typeof slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+   throw new Error('Invalid Spawn catalogue entry.');
+  }
+  if (ids.has(appId) || slugs.has(slug)) throw new Error('Duplicate Spawn catalogue entry.');
+  ids.add(appId);
+  slugs.add(slug);
+  result[appId] = Object.freeze([title, slug]);
+ }
+ return Object.freeze(result);
+}
+export const games = buildSpawnAllowlist(JSON.parse(await readFile(new URL('./spawn-stats-catalogue.json', import.meta.url), 'utf8')));
 const integer = value => {
  if (!Number.isSafeInteger(value) || value < 0) throw new Error('Invalid aggregate metric; previous snapshot retained.');
  return value;
@@ -19,7 +29,7 @@ export function sanitiseNumbers(raw, capturedAt = new Date().toISOString()) {
  const data = raw?.data;
  if (raw?.ok !== true || !Array.isArray(data?.games) || !/^\d{4}-\d{2}-\d{2}$/.test(data.asOf || '')) throw new Error('Invalid Spawn response.');
  const seen = new Set();
- const projects = data.games.filter(game => game.seatOwner === 'samfa12' && games[game.appId]).map(game => {
+ const projects = data.games.filter(game => game?.seatOwner === 'samfa12' && Object.hasOwn(games, game.appId)).map(game => {
   if (seen.has(game.appId)) throw new Error('Duplicate game.');
   seen.add(game.appId);
   const [title] = games[game.appId];
@@ -31,7 +41,7 @@ export function sanitiseNumbers(raw, capturedAt = new Date().toISOString()) {
 export async function collectSpawn({ fetchImpl = fetch, token, capturedAt } = {}) {
  if (!token) throw new Error('Existing Spawn credential unavailable.');
  let response;
- try { response = await fetchImpl('https://www.spawn.co/api/agent/v1/me/numbers', { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30000) }); }
+ try { response = await fetchImpl('https://www.spawn.co/api/agent/v1/me/numbers', { headers: { Authorization: `Bearer ${token}` }, redirect: 'error', signal: AbortSignal.timeout(30000) }); }
  catch { throw new Error('Spawn request failed; previous snapshot retained.'); }
  if (!response.ok) throw new Error(`Spawn HTTP ${response.status}; previous snapshot retained.`);
  let raw;

@@ -23,4 +23,6 @@ test('Spawn covers never substitute another edition artwork', () => {
  assert.match(statsArtwork('Chrome Coalition: Spawn Edition','Spawn',catalogue).src, /game-chrome-coalition-spawn-stats/);
  assert.notEqual(statsArtwork('Chrome Coalition: Spawn Edition','Spawn',catalogue).src,statsArtwork('Chrome Coalition','Wavedash',catalogue).src);
  assert.equal(statsArtwork('Reef Sweep','Spawn',catalogue),null);
+ assert.deepEqual(statsArtwork('Sober','Spawn',catalogue), {src:'/assets/thumbnails/game-sober-960.webp',projectId:'game-sober'});
+ assert.equal(statsArtwork('Dust on the River: Spawn Edition','Spawn',catalogue),null);
 });

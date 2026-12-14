@@ -38,5 +38,13 @@
     "asset": "assets/thumbnails/game-chrome-coalition-spawn-stats.jpg",
     "reviewedAt": "2026-11-15",
     "purpose": "Official Spawn edition cover art, not gameplay capture"
+  },
+  {
+    "projectId": "game-sober",
+    "page": "https://www.spawn.co/@samfa12/sober/play",
+    "imageSource": "https://samfa12.com/games/sober/",
+    "asset": "assets/thumbnails/game-sober-960.webp",
+    "reviewedAt": "2026-12-14",
+    "purpose": "Official Sober game cover art, not the novel cover"
   }
 ]
