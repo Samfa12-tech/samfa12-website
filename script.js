@@ -1411,6 +1411,8 @@
     }
     const browserSummary = document.querySelector("[data-browser-platform-summary]");
     if (browserSummary) overviewCards.push(...browserSummary.content.cloneNode(true).children);
+    const spawnCard = document.querySelector("[data-spawn-summary]");
+    if (spawnCard) overviewCards.push(spawnCard);
     marketplaceDashboardOverview.replaceChildren(...overviewCards);
     marketplaceDashboardUpdated.textContent = `Last refreshed ${formatMarketplaceDate(data.generatedAt)}`;
     marketplaceTrend.replaceChildren(...createMarketplaceTrend(history));

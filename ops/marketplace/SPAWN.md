@@ -40,4 +40,6 @@ On 15 December 2026 AEDT, Sober and Dust on the River matched. These other publi
 - Clay & Target: Competition Shooting Simulator (`clay-target-competition-shooting-simulator`)
 - Shovel Kid Tycoon (`shovel-kid-tycoon`)
 
+The public total uses only the complete eight-edition API snapshot. The owner dashboard includes other published games, but Sober's all-time report and summary omit likes. Do not combine owner readings with API rows or treat an omitted metric as zero. The public capture date is the UTC date of the successful API capture. Reconsider owner coverage only if all twenty reviewed editions have explicit lifetime plays, players and likes in one capture.
+
 Scope is published games plus the previously tracked Pocket Chordsmith. The bookshop, interactive music videos, benchmark and emulator remain out of scope; no unpublished projects or aliases get auto-enrolled. The original Last Guard Spawn edition remains distinct from its Spawn 7 release.
