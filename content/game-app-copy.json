@@ -523,6 +523,18 @@
     ],
     "updates": [
       {
+        "id": "spawn-playable-teaser-december-2026",
+        "kind": "release",
+        "date": "2026-12-15",
+        "dateMeaning": "Spawn listing release date",
+        "title": "The Horde playable teaser is out on Spawn",
+        "summary": "Explore the tomb, face the Keeper and make your way towards Bellwether in the first playable part of The Horde on Spawn. The browser teaser is in active development. Work on the separate native Vulkan demo is paused, but it is still available to download.",
+        "platform": "Browser (Spawn)",
+        "sources": [
+          "https://www.spawn.co/@samfa12/the-horde-playable-teaser"
+        ]
+      },
+      {
         "id": "showcase-alpha-1-7-0-november-2026",
         "kind": "release",
         "date": "2026-11-03",
