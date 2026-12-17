@@ -207,6 +207,11 @@
           "url": "https://samfa12.com/games/the-horde/benchmark-stats/",
           "identity": "First-party community benchmark board; unverified and unranked results",
           "access": "read-repository-source"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play",
+          "identity": "spawn.co /@samfa12/the-horde-playable-teaser/play",
+          "access": "read-public-source"
         }
       ],
       "reviewedAt": "2026-11-03",

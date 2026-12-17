@@ -228,7 +228,12 @@ function gameLabels(project) {
 test("Horde benchmark information never marks the native demo as Browser", () => {
   const horde = catalogue.find((project) => project.id === "game-the-horde");
   assert.ok(horde.links.some((link) => link.url === "/games/the-horde/benchmark-stats/"));
-  assert.deepEqual(gameLabels(horde), ["itch.io"]);
+  assert.deepEqual(gameLabels(horde), ["itch.io", "Spawn.co"]);
+  const teaser = "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play";
+  assert.ok(horde.links.some((link) => link.url === teaser));
+  const page = fs.readFileSync(path.join(root, "games/the-horde/index.html"), "utf8");
+  assert.ok(page.includes(`href="${teaser}"`));
+  assert.match(page, /separate playable teaser runs in your browser on Spawn/);
   assert.equal([horde].filter((project) => gameLabels(project).includes("Browser")).length, 0);
 });
 
@@ -362,7 +367,7 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
 
 test("Spawn labels include the verified catalogue links", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-last-guard","music-billions-of-years"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-horde","game-the-last-guard","music-billions-of-years"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
