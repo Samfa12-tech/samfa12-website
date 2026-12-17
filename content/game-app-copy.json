@@ -481,7 +481,7 @@
       },
       {
         "heading": "Hardware requirements and testing limits",
-        "text": "Windows and Android builds require genuine Vulkan hardware ray tracing. There is no raster, browser, baked, screen-space or software-rendering fallback. Compatibility depends on the exact device and driver. Performance varies by scene and graphics settings, with no sustained mobile frame-rate guarantee.",
+        "text": "Windows and Android builds require genuine Vulkan hardware ray tracing. The native demo has no raster, browser, baked, screen-space or software-rendering fallback. Compatibility depends on the exact device and driver. Performance varies by scene and graphics settings, with no sustained mobile frame-rate guarantee.",
         "sources": [
           "https://github.com/Samfa12-tech/The-Horde-RT-demo/releases/tag/v1.7.0"
         ]
@@ -490,8 +490,9 @@
     "faqs": [
       {
         "question": "Can I play this in a browser?",
-        "answer": "No. The Horde is a native Windows and Android demo requiring Vulkan hardware ray tracing.",
+        "answer": "Yes. The separate playable teaser runs in your browser on Spawn. The downloadable 1.7 tech demo still requires Vulkan hardware ray tracing on Windows or Android.",
         "sources": [
+          "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play",
           "https://samfa12.itch.io/the-horde",
           "https://github.com/Samfa12-tech/The-Horde-RT-demo/releases/tag/v1.7.0"
         ]
@@ -2519,7 +2520,9 @@
       {
         "heading": "Built on Spawn 6",
         "text": "Red Line runs on the Spawn 6 game engine, with Three.js providing the underlying 3D rendering technology.",
-        "sources": ["https://www.spawn.co/@samfa12/red-line-parkour-and-surf"]
+        "sources": [
+          "https://www.spawn.co/@samfa12/red-line-parkour-and-surf"
+        ]
       },
       {
         "heading": "From rooftops to surf ramps",
