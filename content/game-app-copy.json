@@ -447,7 +447,7 @@
     ]
   },
   "game-the-horde": {
-    "intro": "The Horde 1.7 is a short native Vulkan hardware-ray-tracing action showcase for Windows and compatible Android phones. Carry a torch and lantern through a gothic ruin, confront its skeletons and Lich, and follow Kit into a denser forest toward Bellwether.",
+    "intro": "Play The Horde’s browser teaser on Spawn, where development is active. The separate 1.7 native Vulkan ray-tracing demo is paused but remains available for Windows and compatible Android phones. In the native demo, carry a torch and lantern through a gothic ruin and follow Kit toward Bellwether.",
     "details": [
       {
         "heading": "A fuller journey through the ruin and forest",
@@ -490,7 +490,7 @@
     "faqs": [
       {
         "question": "Can I play this in a browser?",
-        "answer": "Yes. The separate playable teaser runs in your browser on Spawn. The downloadable 1.7 tech demo still requires Vulkan hardware ray tracing on Windows or Android.",
+        "answer": "Yes. The separate playable teaser runs in your browser on Spawn and is in active development. The paused 1.7 native demo remains available and still requires Vulkan hardware ray tracing on Windows or Android.",
         "sources": [
           "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play",
           "https://samfa12.itch.io/the-horde",
