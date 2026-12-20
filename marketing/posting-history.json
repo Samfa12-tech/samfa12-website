@@ -1374,6 +1374,116 @@
       "textSha256": "334e84fa176cca2c0f34f3ef1478f4f7b634cc56ff74398a5cf915cee44a9a8f",
       "scheduledAt": "2026-12-13T20:54:27.655Z",
       "dueAt": "2026-12-19T21:15:00.000Z"
+    },
+    {
+      "id": "drink-ost-town-tracklist-1",
+      "project": "Drink OST",
+      "category": "Music",
+      "date": "2026-12-21",
+      "status": "scheduled",
+      "bufferPostId": "6b27be26544619e16003d656",
+      "textSha256": "3d7192c3a13a410735782d79c32d664b9934896084016edbcb6355ffe6ebd4b1",
+      "scheduledAt": "2026-12-20T11:38:15.118Z",
+      "dueAt": "2026-12-20T21:15:00.000Z"
+    },
+    {
+      "id": "concubine-aion-infrastructure-1",
+      "project": "Concubine",
+      "category": "Books",
+      "date": "2026-12-22",
+      "status": "scheduled",
+      "bufferPostId": "6b27be27ba690c34a13fbcfa",
+      "textSha256": "7ecd0e1bad215f243015cdb2b63f8cce5fdc31f1a985d7dda9c4b52be3d8c2a4",
+      "scheduledAt": "2026-12-20T11:38:15.264Z",
+      "dueAt": "2026-12-21T21:15:00.000Z"
+    },
+    {
+      "id": "permission-to-fall-wipers-1",
+      "project": "Permission to Fall",
+      "category": "Web development",
+      "date": "2026-12-22",
+      "status": "scheduled",
+      "bufferPostId": "6b27be278853afb10b2a5e27",
+      "textSha256": "c4359741e56a45dbc7f827a3e8e4ed70c1067daf1e69254e24d65bdd0c95d360",
+      "scheduledAt": "2026-12-20T11:38:15.434Z",
+      "dueAt": "2026-12-22T06:15:00.000Z"
+    },
+    {
+      "id": "gremlin-spawn-controller-buttons-1",
+      "project": "Gremlin Grenade Pinball",
+      "category": "Games",
+      "date": "2026-12-23",
+      "status": "scheduled",
+      "bufferPostId": "6b27be27425e7504c49f7ff9",
+      "textSha256": "06247349bec3be4fc0d3acbafcd34614957386b20a69df65c134281dd069e3da",
+      "scheduledAt": "2026-12-20T11:38:15.626Z",
+      "dueAt": "2026-12-22T21:15:00.000Z"
+    },
+    {
+      "id": "chordsmith-hear-this-bit-1",
+      "project": "Pocket Chordsmith",
+      "category": "Web development",
+      "date": "2026-12-24",
+      "status": "scheduled",
+      "bufferPostId": "6b27be278853afb10b2a5e28",
+      "textSha256": "aacef8d43e5fcf334b8b2100f76d3e57999276966508d60c30caa6f4e80ea98f",
+      "scheduledAt": "2026-12-20T11:38:15.801Z",
+      "dueAt": "2026-12-23T21:15:00.000Z"
+    },
+    {
+      "id": "red-line-room-ghost-1",
+      "project": "Red Line: Parkour and Surf",
+      "category": "Games",
+      "date": "2026-12-24",
+      "status": "scheduled",
+      "bufferPostId": "6b27be27425e7504c49f7ffa",
+      "textSha256": "b4164a1abb809420197e8c3c6c3b8c4ebab08b42a52b50d925c38de0aa99f223",
+      "scheduledAt": "2026-12-20T11:38:16.034Z",
+      "dueAt": "2026-12-24T06:15:00.000Z"
+    },
+    {
+      "id": "handoff-pcs1-short-code-1",
+      "project": "Pocket Audio Handoff",
+      "category": "Web development",
+      "date": "2026-12-25",
+      "status": "scheduled",
+      "bufferPostId": "6b27be288853afb10b2a5e29",
+      "textSha256": "6d0f2db4b2eb0340a7617b529b6f89886a71c0dbd44b113760395e8193c49998",
+      "scheduledAt": "2026-12-20T11:38:16.234Z",
+      "dueAt": "2026-12-24T21:15:00.000Z"
+    },
+    {
+      "id": "bug-maze-save-continue-1",
+      "project": "Bug Maze TD",
+      "category": "Games",
+      "date": "2026-12-26",
+      "status": "scheduled",
+      "bufferPostId": "6b27be28425e7504c49f7ffc",
+      "textSha256": "12a433b703b4ddd1d74c0df73de1a90abef3dbc9ec3105af030c2127122dcf97",
+      "scheduledAt": "2026-12-20T11:38:16.397Z",
+      "dueAt": "2026-12-25T21:15:00.000Z"
+    },
+    {
+      "id": "site-spawn-snapshot-date-1",
+      "project": "Samfa12.com",
+      "category": "Web development",
+      "date": "2026-12-26",
+      "status": "scheduled",
+      "bufferPostId": "6b27be28544619e16003d8ba",
+      "textSha256": "7b451eb896a982e76079c76a8593c9ec1d662f3a85e618faa21e4200ecfbd23b",
+      "scheduledAt": "2026-12-20T11:38:16.569Z",
+      "dueAt": "2026-12-26T06:15:00.000Z"
+    },
+    {
+      "id": "horde-spawn-bellwether-workers-1",
+      "project": "The Horde",
+      "category": "Games",
+      "date": "2026-12-27",
+      "status": "scheduled",
+      "bufferPostId": "6b27be28425e7504c49f7ffd",
+      "textSha256": "a6c529563a83b982e199090ed1a89a5bb62a1edae186c71e8e5a68d84f9f7c71",
+      "scheduledAt": "2026-12-20T11:38:16.727Z",
+      "dueAt": "2026-12-26T21:15:00.000Z"
     }
   ]
 }
