@@ -724,7 +724,7 @@
       }
     },
     "tlg2-arsenal-carryover-1": {
-      "reviewedAt": "2026-11-29",
+      "reviewedAt": "2026-12-20",
       "evidenceDate": "2026-11-29",
       "status": "Released single-player WebGPU game. The deployed public website says Arsenal upgrades carry into later runs; its exact generated page at the reviewed repository head was checked. No unverified reset, account-sync or performance claim.",
       "sources": [
@@ -740,8 +740,13 @@
       "validation": {
         "rawCharacters": 252,
         "xWeightedCharacters": 232,
-        "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
         "hashtags": 2
+      },
+      "primaryPlatform": "Wavedash",
+      "eligibility": {
+        "notBefore": "2027-01-04",
+        "reason": "Defer this unused bank entry under the two-week story rule: the related Last Guard 2 workshop/upgrade angle was recorded for 17 December. This bank-only gate changes no live Buffer queue entry."
       }
     },
     "reef-sweep-good-boy-charm-1": {
@@ -1129,6 +1134,215 @@
         "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
         "hashtags": 2
       }
+    },
+    "horde-spawn-bellwether-workers-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-17",
+      "status": "Released Spawn Hands of Bellwether update dated 17 December. Public listing confirms Mair spinning red wool, Bess hammering a horseshoe and new furnished buildings. The Spawn teaser is actively developing; separate native Vulkan work is paused. No performance or native-update claim.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/the-horde-playable-teaser",
+        "https://samfa12.com/updates/"
+      ],
+      "rationale": "A material new browser-teaser development, separate from the 12 December native benchmark-label post. Focuses on observable character work rather than another launch or graphics claim.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 263,
+        "xWeightedCharacters": 231,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "gremlin-spawn-controller-buttons-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing public Spawn Trophies From the Table update dated 26 November; binding details rechecked 20 December. No new-controller-update or complete-five-board claim. The original itch prototype is separate.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/gremlin-grenade-pinball"
+      ],
+      "rationale": "A practical control guide, different from the 3 December achievement-trophy post and outside the two-week story window.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 264,
+        "xWeightedCharacters": 234,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "permission-to-fall-wipers-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-13",
+      "status": "Released Spawn interactive video dated 13 December; official listing rechecked 20 December confirms hold/release gestures and wiper/phone interactions. Separate work from Billions of Years. No real-family anecdote, new album, or Spotify-release claim.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video",
+        "https://samfa12.com/music/billions-of-years/"
+      ],
+      "rationale": "A materially different newly released interactive film with small car-scene gestures, not a rewording of last week's cosmic-wisps video promotion.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 270,
+        "xWeightedCharacters": 221,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 1
+      }
+    },
+    "red-line-room-ghost-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing released Spawn game. Public listing and first-party copy confirm room-record ghost and checkpoint return. No new update, device-speed or performance claim.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/red-line-parkour-and-surf",
+        "https://samfa12.com/games/red-line/"
+      ],
+      "rationale": "Gives solo players a concrete practice target. Different from the reduced-motion post last recorded on 28 November.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 280,
+        "xWeightedCharacters": 248,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "concubine-aion-infrastructure-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Signed-out Amazon Australia product page was read live: title Concubine, Samfa 12 byline, Kindle and paperback options. Its public description explicitly states Aion's control of gateways, terraforming systems and survival models. No price, revised-edition or sales claim.",
+      "sources": [
+        "https://www.amazon.com.au/dp/B0H1LG55MZ",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/9af273cab0c93cc428430171c21e627aa4a8d6f9/content/book-music-copy.json"
+      ],
+      "rationale": "A specific worldbuilding mechanism, different from the 30 November ritual-resistance post and outside the prior two weeks.",
+      "primaryPlatform": "Amazon",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 268,
+        "xWeightedCharacters": 252,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "drink-ost-town-tracklist-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Signed-out Spotify album page read live: Drink (Original Soundtrack), Samfa12, nine songs. Named tracks match the visible list. Existing March 2026 album, not a new release. No invented listening description, arrangement or attributed-click claim.",
+      "sources": [
+        "https://open.spotify.com/album/42zZtz4npdYAkaFBa8fZtg",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/9af273cab0c93cc428430171c21e627aa4a8d6f9/content/book-music-copy.json"
+      ],
+      "rationale": "Connects track names to story locations and offers the soundtrack apart from the game. Different project from the Lofi album post on 9 December; no URL-only relabelling of that promotion.",
+      "primaryPlatform": "Spotify",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 270,
+        "xWeightedCharacters": 240,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "handoff-pcs1-short-code-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing standalone browser helper. Public page confirms PCS1 song data, short relay codes and copy/file fallbacks between phone and desktop tools. It does not claim a recording or audio file is transferred, and no privacy/security guarantee is made.",
+      "sources": [
+        "https://samfa12.com/apps/pocket-audio-handoff/"
+      ],
+      "rationale": "Explains what the handoff carries and why a composer can continue editing. The primary CTA is the standalone helper, not the Spawn Chordsmith edition.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 242,
+        "xWeightedCharacters": 219,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "bug-maze-save-continue-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing browser release; public itch page explicitly lists Save Run and Continue in the browser. No automatic cloud save, account sync or new-release claim.",
+      "sources": [
+        "https://samfa12.itch.io/bug-maze-td",
+        "https://samfa12.com/games/bug-maze-td/"
+      ],
+      "rationale": "A concrete way to stop and resume a run. Different from the ground/flying pathing angle last recorded in November.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 220,
+        "xWeightedCharacters": 208,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "site-spawn-snapshot-date-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-14",
+      "status": "Public site change dated 14 December UTC; current public Spawn summary rechecked 20 December. It labels a lifetime snapshot across tracked editions with its capture date. No count, private analytics, storefront revenue or live-counter claim is stored in this post.",
+      "sources": [
+        "https://samfa12.com/stats/",
+        "https://github.com/Samfa12-tech/samfa12-website/commit/f460415dd7",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/9af273cab0c93cc428430171c21e627aa4a8d6f9/stats/index.html"
+      ],
+      "rationale": "A specific data-presentation decision, separate from the homepage navigation post recorded on 18 December. It is a Samfa12.com web-development observation, with no game-play CTA.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 245,
+        "xWeightedCharacters": 242,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
+    },
+    "chordsmith-hear-this-bit-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing v70 standalone browser feature. Public website describes Hear this bit, performance comparison, Apply and Discard. Not a new update or a Spawn-edition feature claim.",
+      "sources": [
+        "https://samfa12.com/pocket-audio/pocket-chordsmith/",
+        "https://github.com/Samfa12-tech/samfa12-website/blob/9af273cab0c93cc428430171c21e627aa4a8d6f9/content/game-app-copy.json"
+      ],
+      "rationale": "A small, bounded audition before committing an edit. Different from the old guitar voicing controls and the Spawn A/B/C import overview.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "Verified current publisher is text-only. This copy stands alone and implies no attachment."
+      },
+      "validation": {
+        "rawCharacters": 255,
+        "xWeightedCharacters": 227,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
     }
   },
   "manualCandidates": {
@@ -1250,6 +1464,28 @@
         "method": "ASCII-only copy with URLs counted as 23 characters. No installed compatible twitter-text validator available.",
         "hashtags": 2
       }
+    },
+    "horde-spawn-portrait-hud-1": {
+      "reviewedAt": "2026-12-20",
+      "evidenceDate": "2026-12-17",
+      "sources": [
+        "https://www.spawn.co/@samfa12/the-horde-playable-teaser"
+      ],
+      "status": "Official public Spawn listing identifies this as a maker-play screenshot from 17 December. Downloaded and visually inspected 20 December: portrait touch controls, Kit in the tavern and an explicit WORK IN PROGRESS label. Actual renderer screenshot; no performance, device-qualification or natural-progression claim.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/de8ace89-1fc0-401a-a3b6-2a9a36a7ee21/seo-preview/seo-thumbnail/value.14946c7436e5baa6d5e101d01d61842713c0018dc00fdd77d0c68e7655fbb3e1.jpg",
+        "publishing": "Existing 591x1280 public JPEG. Manual upload only; publisher cannot attach it. Prominent touch HUD makes it appropriate for an interface post, rather than a clean scenery or combat trailer."
+      },
+      "rationale": "An existing current visual can show the portrait interaction controls. It does not pretend to show Mair's work routine.",
+      "approval": "Manual alternative for the same Spawn/Horde slot as horde-spawn-bellwether-workers-1, not an additional post or reply. Check live Buffer and actual manual X posts before use; their complete contents were unavailable for this review.",
+      "caption": "Talk, Lift, Guard, Dodge: The Horde's Spawn teaser puts these actions on its portrait touch HUD. An actual in-game screenshot from Bellwether; this is still a work in progress. https://www.spawn.co/@samfa12/the-horde-playable-teaser #GameUI #MobileGaming",
+      "validation": {
+        "rawCharacters": 254,
+        "xWeightedCharacters": 222,
+        "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
+        "hashtags": 2
+      }
     }
   },
   "withheld": {
@@ -1276,6 +1512,54 @@
     "pack-reuse-review-20261213": {
       "reviewedAt": "2026-12-13",
       "reason": "Both completed owner-supplied packs were inspected; all 7 Reef Sweep and 14 Chrome Coalition manifest asset hashes matched. No media from these dated packs proves this week's phone-aim, workshop or website updates. Chrome's directed prototype footage with edited capture pauses is not presented as current gameplay or performance evidence. Existing Reef media remains manual-only with staged-capture disclosure."
+    },
+    "sober-spawn-opening-review-20261220": {
+      "reviewedAt": "2026-12-20",
+      "primaryPlatform": "Spawn",
+      "sources": [
+        "https://www.spawn.co/@samfa12/sober"
+      ],
+      "reason": "A real released adaptation, but held from this cycle to avoid crowding the Sober novel's alternating-perspectives promotion recorded for 17 December. A new URL alone is insufficient separation.",
+      "proposedPost": {
+        "id": "sober-spawn-midnight-call-1",
+        "text": "At midnight, Lincoln calls the woman he once married. She knows who's calling before she picks up. That's where Sober's twelve-chapter Spawn adaptation begins: a familiar voice with a lot left unsaid. https://www.spawn.co/@samfa12/sober #NarrativeGames #InteractiveFiction"
+      },
+      "media": {
+        "asset": null,
+        "publishing": "None proposed; not in the publishable bank."
+      },
+      "evidenceDate": "2026-12-13",
+      "status": "Released Spawn adaptation, held from automatic scheduling for this cycle.",
+      "validation": {
+        "rawCharacters": 272,
+        "xWeightedCharacters": 260,
+        "hashtags": 2,
+        "method": "ASCII-only with 23-character URLs."
+      }
+    },
+    "mix-review-20261220": {
+      "reviewedAt": "2026-12-20",
+      "cycle": "2026-12-21 through 2026-12-27 Australia/Sydney",
+      "softTarget": {
+        "Spawn": 4,
+        "Wavedash": 1,
+        "Amazon": 1,
+        "Spotify": 1,
+        "Flexible": 3
+      },
+      "candidateMix": {
+        "Spawn": 4,
+        "Wavedash": 0,
+        "Amazon": 1,
+        "Spotify": 1,
+        "Flexible": 4
+      },
+      "reason": "No additional verified Wavedash angle selected without crowding recent stories. Use a fourth flexible item this cycle. Counts follow the primary project/CTA, not just the URL; the Permission to Fall film counts only as Spawn. The current scheduler does not enforce platform or topic quotas.",
+      "visibility": "Bank and recorded history reviewed across week boundaries. Complete live queue and manual X timeline were unavailable. Per-post X analytics were unavailable, not zero. Actual queue mix and complete topic deduplication cannot be guaranteed."
+    },
+    "pack-reuse-review-20261220": {
+      "reviewedAt": "2026-12-20",
+      "reason": "Both completed owner-supplied packs were inspected: all 7 Reef Sweep and 14 Chrome Coalition manifest asset hashes matched. Their historical media does not verify the new Spawn updates or serve as fresh Wavedash promotion. No additional automated or manual Wavedash post is proposed from them this cycle."
     }
   }
 }
