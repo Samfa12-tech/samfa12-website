@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:18:50.220Z",
+  "generatedAt": "2026-12-21T00:07:56.410Z",
   "totals": {
     "itch": {
-      "views": 7540,
-      "downloads": 259,
+      "views": 7769,
+      "downloads": 274,
       "purchases": 2
     },
     "steam": {
@@ -28,8 +28,8 @@
   "change": {
     "sincePreviousSnapshot": {
       "itch": {
-        "views": 297,
-        "downloads": 9,
+        "views": 229,
+        "downloads": 15,
         "purchases": 0
       },
       "steam": {
@@ -61,7 +61,7 @@
         "id": "4587772",
         "title": "Article 18",
         "url": "https://samfa12.itch.io/article-18",
-        "views": 23,
+        "views": 25,
         "downloads": 9,
         "purchases": 0
       },
@@ -77,7 +77,7 @@
         "id": "4466459",
         "title": "Breakfast Beat",
         "url": "https://samfa12.itch.io/breakfast-beat",
-        "views": 129,
+        "views": 135,
         "downloads": 0,
         "purchases": 1
       },
@@ -85,7 +85,7 @@
         "id": "4484691",
         "title": "Bug Maze TD",
         "url": "https://samfa12.itch.io/bug-maze-td",
-        "views": 155,
+        "views": 157,
         "downloads": 0,
         "purchases": 0
       },
@@ -111,7 +111,7 @@
         "id": "4230275",
         "title": "Drink",
         "url": "https://samfa12.itch.io/drink",
-        "views": 1026,
+        "views": 1048,
         "downloads": 9,
         "purchases": 0
       },
@@ -119,7 +119,7 @@
         "id": "4616838",
         "title": "Dust on the River",
         "url": "https://samfa12.itch.io/dust-on-the-river",
-        "views": 284,
+        "views": 285,
         "downloads": 2,
         "purchases": 0
       },
@@ -136,7 +136,7 @@
         "id": "4586971",
         "title": "Gremlin Grenade Pinball",
         "url": "https://samfa12.itch.io/gremlin-grenade-pinball",
-        "views": 71,
+        "views": 74,
         "downloads": 0,
         "purchases": 0
       },
@@ -144,7 +144,7 @@
         "id": "4469088",
         "title": "Hop Bunny",
         "url": "https://samfa12.itch.io/hop-bunny",
-        "views": 139,
+        "views": 141,
         "downloads": 4,
         "purchases": 1
       },
@@ -152,7 +152,7 @@
         "id": "4603629",
         "title": "Mandible Wars",
         "url": "https://samfa12.itch.io/mandible-wars",
-        "views": 209,
+        "views": 215,
         "downloads": 5,
         "purchases": 0
       },
@@ -160,7 +160,7 @@
         "id": "4636769",
         "title": "Moon Mower",
         "url": "https://samfa12.itch.io/moon-mower",
-        "views": 172,
+        "views": 175,
         "downloads": 2,
         "purchases": 0
       },
@@ -168,7 +168,7 @@
         "id": "4497195",
         "title": "Night Shift at Possum's Cafe",
         "url": "https://samfa12.itch.io/possum-cafe",
-        "views": 548,
+        "views": 561,
         "downloads": 6,
         "purchases": 0
       },
@@ -184,7 +184,7 @@
         "id": "4632588",
         "title": "Pocket Ant Farm",
         "url": "https://samfa12.itch.io/ant-farm",
-        "views": 272,
+        "views": 283,
         "downloads": 0,
         "purchases": 0
       },
@@ -192,7 +192,7 @@
         "id": "4477883",
         "title": "Pocket Chordsmith Godot addon",
         "url": "https://samfa12.itch.io/pocket-chordsmith",
-        "views": 664,
+        "views": 668,
         "downloads": 27,
         "purchases": 0
       },
@@ -200,8 +200,8 @@
         "id": "4657904",
         "title": "Pocket DAW",
         "url": "https://samfa12.itch.io/pocket-daw",
-        "views": 394,
-        "downloads": 29,
+        "views": 406,
+        "downloads": 30,
         "purchases": 0
       },
       {
@@ -216,7 +216,7 @@
         "id": "4617627",
         "title": "Pocket Fish Tank",
         "url": "https://samfa12.itch.io/fish-tank",
-        "views": 276,
+        "views": 284,
         "downloads": 9,
         "purchases": 0
       },
@@ -232,7 +232,7 @@
         "id": "4503097",
         "title": "Reckless Dentist",
         "url": "https://samfa12.itch.io/reckless-dentist",
-        "views": 244,
+        "views": 249,
         "downloads": 8,
         "purchases": 0
       },
@@ -240,7 +240,7 @@
         "id": "4463386",
         "title": "Ship Blockade",
         "url": "https://samfa12.itch.io/ship-blockade",
-        "views": 135,
+        "views": 139,
         "downloads": 0,
         "purchases": 0
       },
@@ -248,7 +248,7 @@
         "id": "4378168",
         "title": "Sober: A novel set in the world of Drink (Amazon)",
         "url": "https://samfa12.itch.io/sober",
-        "views": 45,
+        "views": 46,
         "downloads": 0,
         "purchases": 0
       },
@@ -256,7 +256,7 @@
         "id": "4509981",
         "title": "Spin Vector",
         "url": "https://samfa12.itch.io/spin-vector",
-        "views": 337,
+        "views": 344,
         "downloads": 0,
         "purchases": 0
       },
@@ -264,15 +264,15 @@
         "id": "4779911",
         "title": "The Horde — Ray Tracing Tech Demo",
         "url": "https://samfa12.itch.io/the-horde",
-        "views": 807,
-        "downloads": 140,
+        "views": 851,
+        "downloads": 154,
         "purchases": 0
       },
       {
         "id": "4776930",
         "title": "The Last Guard",
         "url": "https://samfa12.itch.io/the-last-guard",
-        "views": 726,
+        "views": 779,
         "downloads": 2,
         "purchases": 0
       },
@@ -298,7 +298,7 @@
         "id": "5147541",
         "title": "Towtal Chaos",
         "url": "https://samfa12.itch.io/towtal-chaos",
-        "views": 177,
+        "views": 191,
         "downloads": 0,
         "purchases": 0
       },
@@ -306,7 +306,7 @@
         "id": "4567222",
         "title": "Wonky Vehicle Lab",
         "url": "https://samfa12.itch.io/wonky-vehicle-lab",
-        "views": 243,
+        "views": 249,
         "downloads": 0,
         "purchases": 0
       }
