@@ -51,3 +51,7 @@ Pocket Pattern and Mandible Wars remain unlabeled pending verification. Do not i
 ## Long Noon: Desert Surfer (2026-12-24)
 
 The public Spawn page confirms the released game, free browser play, and the November 30 release date. The owner-supplied long-noon-desert-surfer-launch-kit.zip confirms fragile parcels, 24 relics, and the gameplay footage. Two stills from the supplied landscape clips at 3 and 9 seconds are published as WebP variants; the cover is the official Spawn share artwork. No physical-device performance claim or hosted copy is made.
+
+## 1942 (2026-12-24)
+
+The public Spawn listing confirms the released game, free browser play and 2026-12-19 release date. The owner supplied 1942-launch-kit.zip, including the cover, banner and gameplay clips. Two stills from the supplied landscape clips at 4 seconds are published as WebP variants. No real-device performance claim or separately hosted game is made.

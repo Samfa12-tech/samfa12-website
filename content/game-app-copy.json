@@ -2720,5 +2720,84 @@
         }
       ]
     }
+  },
+  "game-1942": {
+    "seoTitle": "1942 multiplayer browser game on Spawn",
+    "intro": "Take to the air, land or sea in a 24v24 multiplayer action game set on Pacific islands. Fight for five capture points, join friends or play with bots filling both teams.",
+    "metaDescription": "Play Samfa12’s 1942 free on Spawn: 24v24 island battles with vehicles, two maps, five capture points and bots filling the ranks.",
+    "details": [
+      {
+        "heading": "Two island battlefields",
+        "text": "Choose Black Beach or Wake Island, or switch between maps after each round using Rotation. Quick Game looks for other players, while bots fill the ranks.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942"
+        ]
+      },
+      {
+        "heading": "Land, sea and air",
+        "text": "Play on foot or take control of aircraft, tanks and boats. Choose a carrier launch or a ride ashore and compete for five flags.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942"
+        ]
+      },
+      {
+        "heading": "Play with your squad",
+        "text": "Squad medics heal and engineers repair vehicles. Choose simplified or classic flying controls, and see your capture and defence results on the final scorecard.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942"
+        ]
+      },
+      {
+        "heading": "Free browser play",
+        "text": "1942 is free to play on Spawn with no separate game download.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942",
+          "https://www.spawn.co/@samfa12/1942/play"
+        ]
+      }
+    ],
+    "gallery": {
+      "title": "A look at 1942",
+      "intro": "Gameplay stills from the official launch kit.",
+      "images": [
+        {
+          "src": "/assets/thumbnails/1942-carrier-1280.webp",
+          "small": "/assets/thumbnails/1942-carrier-640.webp",
+          "width": 1280,
+          "height": 720,
+          "label": "Carrier deck",
+          "caption": "Approaching an aircraft on the carrier deck.",
+          "alt": "1942 in-game first-person view of an aircraft on a carrier deck"
+        },
+        {
+          "src": "/assets/thumbnails/1942-flight-1280.webp",
+          "small": "/assets/thumbnails/1942-flight-640.webp",
+          "width": 1280,
+          "height": 720,
+          "label": "Island flight",
+          "caption": "Flying above Black Beach.",
+          "alt": "1942 third-person gameplay view of an aircraft over an island"
+        }
+      ]
+    },
+    "relatedIds": [
+      "game-chrome-coalition",
+      "game-the-last-guard-2"
+    ],
+    "updates": [
+      {
+        "id": "1942-spawn-release",
+        "kind": "release",
+        "date": "2026-12-19",
+        "dateMeaning": "Public Spawn listing release date",
+        "title": "1942 is out on Spawn",
+        "summary": "Play 24v24 battles across Black Beach and Wake Island, with five capture points, vehicles and bots to fill the teams.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942",
+          "https://www.spawn.co/@samfa12/1942/play"
+        ]
+      }
+    ]
   }
 }

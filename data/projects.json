@@ -2283,5 +2283,43 @@
         "url": "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play"
       }
     ]
+  },
+  {
+    "id": "game-1942",
+    "title": "1942",
+    "category": "Games",
+    "type": "Multiplayer action game",
+    "status": "Published",
+    "description": "Fight for five flags in 24v24 Pacific island battles. Fly from a carrier, drive vehicles or join your squad on foot. Bots fill the ranks until friends join.",
+    "tags": [
+      "Action",
+      "Shooter",
+      "Multiplayer",
+      "Vehicles",
+      "Spawn"
+    ],
+    "featured": false,
+    "sortOrder": 4.5,
+    "thumbnail": "assets/thumbnails/game-1942-960.webp",
+    "thumbnailAlt": "1942 game cover in red, black and cream with aircraft and island silhouettes",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-1942-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/game-1942-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/1942/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/1942/play"
+      }
+    ]
   }
 ]
