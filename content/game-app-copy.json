@@ -41,6 +41,18 @@
     ],
     "updates": [
       {
+        "id": "dust-on-the-river-spawn-longer-stride",
+        "kind": "release",
+        "date": "2026-12-24",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "A longer stride through Crossing",
+        "summary": "Caleb has revised walking, sprinting and jumping animations adapted from @archparch’s Undead Nightmare mod. See farther across the grass and hear a new chime when skills level up.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/dust-on-the-river"
+        ]
+      },
+      {
         "id": "dust-on-the-river-spawn-remake-november-2026",
         "kind": "release",
         "date": "2026-11-25",
@@ -522,6 +534,18 @@
       }
     ],
     "updates": [
+      {
+        "id": "horde-spawn-foundry-and-skills-december-2026",
+        "kind": "release",
+        "date": "2026-12-22",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "From Bellwether to the Ashen Foundry",
+        "summary": "The browser teaser has grown beyond the tomb. Explore the foundry and its ten chambers, then mix six skills across Magic, Tech and Constitution. Return to Bellwether to hear new voiced conversations.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/the-horde-playable-teaser"
+        ]
+      },
       {
         "id": "spawn-playable-teaser-december-2026",
         "kind": "release",
@@ -1438,6 +1462,18 @@
       }
     ],
     "updates": [
+      {
+        "id": "spin-vector-spawn-nine-arenas",
+        "kind": "release",
+        "date": "2026-12-22",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Nine arenas and thirteen voices",
+        "summary": "Choose any of the first nine arenas before unlocking Arena 10 and Gauntlet. The Spawn edition also adds voiced Adventure characters, clearer hazards and easier co-op invites.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/samfa12-s-spin-vector-spawn-edition"
+        ]
+      },
       {
         "id": "spin-vector-online-coop-build18-november-2026",
         "kind": "release",
@@ -2617,6 +2653,18 @@
     ],
     "updates": [
       {
+        "id": "defend-the-keep-crown-frenzy",
+        "kind": "release",
+        "date": "2026-12-22",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Crown Frenzy",
+        "summary": "Look for the crowned goblin. Bringing it down rewards the team with a brief frenzy. Chain kills and discover new trophies.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/defend-the-keep"
+        ]
+      },
+      {
         "id": "defend-the-keep-spawn-launch",
         "kind": "release",
         "date": "2026-12-01",
@@ -2682,6 +2730,18 @@
       "game-dust-on-the-river"
     ],
     "updates": [
+      {
+        "id": "long-noon-bawks-at-every-stop",
+        "kind": "release",
+        "date": "2026-12-24",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Bawks at every stop",
+        "summary": "Visit the bawks in eight settlement pens as you travel the delivery routes. Settlement interiors now keep windblown sand outside, and desktop players have shortcuts for the journal and relics.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer"
+        ]
+      },
       {
         "id": "long-noon-spawn-release",
         "kind": "release",
@@ -2785,6 +2845,18 @@
       "game-the-last-guard-2"
     ],
     "updates": [
+      {
+        "id": "1942-spawn-smarter-squads",
+        "kind": "release",
+        "date": "2026-12-20",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Smarter squads",
+        "summary": "See which squadmates are supporting you, call for cover and request a medic, repairs or transport on either island. Bot behaviour has also been refined.",
+        "platform": "Spawn browser game",
+        "sources": [
+          "https://www.spawn.co/@samfa12/1942"
+        ]
+      },
       {
         "id": "1942-spawn-release",
         "kind": "release",
