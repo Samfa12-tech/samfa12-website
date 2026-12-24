@@ -472,7 +472,7 @@ test("1942 has its own playable listing and official gameplay artwork", () => {
  assert.equal(p.links[0].url,"https://www.spawn.co/@samfa12/1942/play");
  const page=fs.readFileSync(path.join(root,"games/1942/index.html"),"utf8");
  assert.ok(page.includes(p.links[0].url));
- assert.ok(page.includes("1942-carrier-1280.webp"));
- assert.ok(page.includes("1942-flight-1280.webp"));
+ assert.ok(page.includes("1942-carrier-1280-v2.webp"));
+ assert.ok(page.includes("1942-flight-1280-v2.webp"));
  assert.ok(fs.readFileSync(path.join(root,"games/index.html"),"utf8").includes(p.detailUrl));
 });
