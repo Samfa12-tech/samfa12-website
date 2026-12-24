@@ -752,6 +752,19 @@
       ],
       "notes": "Free browser adventure on Spawn. Public release date 2026-11-30; official Spawn landscape cover.",
       "pageModified": "2026-12-24"
+    },
+    {
+      "id": "game-1942",
+      "category": "Games",
+      "title": "1942",
+      "path": "/games/1942/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/1942",
+        "https://www.spawn.co/@samfa12/1942/play"
+      ],
+      "notes": "Standalone Samfa12 Spawn browser game. Official public listing released 2026-12-19. Artwork and gameplay stills from creator-provided launch kit.",
+      "pageModified": "2026-12-24"
     }
   ],
   "directories": [

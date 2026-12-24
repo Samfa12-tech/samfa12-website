@@ -2,14 +2,14 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 86,
-    "indexableRoutes": 80,
-    "sitemapRoutes": 80,
+    "htmlPages": 87,
+    "indexableRoutes": 81,
+    "sitemapRoutes": 81,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
     "oneContextualIncoming": 5,
-    "relationshipEdges": 91
+    "relationshipEdges": 93
   },
   "excluded": [
     {
@@ -167,6 +167,16 @@
     {
       "from": "/books/what-we-save/",
       "to": "/books/the-wall-that-lied/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/1942/",
+      "to": "/games/chrome-coalition-warlords/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/1942/",
+      "to": "/games/the-last-guard-2/",
       "kind": "editorial-related"
     },
     {
@@ -529,6 +539,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -600,6 +611,7 @@
         "/books/toknight-2-the-fire-beneath/",
         "/books/toknight/",
         "/books/what-we-save/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -688,6 +700,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -780,6 +793,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -1002,6 +1016,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -1664,6 +1679,7 @@
         "/books/toknight-2-the-fire-beneath/",
         "/books/toknight/",
         "/books/what-we-save/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -1719,6 +1735,7 @@
       "incomingMain": [
         "/",
         "/about/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -1754,13 +1771,43 @@
         "/games/towtal-chaos/",
         "/games/wonky-vehicle-lab/"
       ],
-      "localAssetCount": 43,
+      "localAssetCount": 44,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
         "WebSite",
         "CollectionPage",
         "ItemList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/1942/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/1942/",
+      "title": "1942 multiplayer browser game on Spawn | Samfa12",
+      "description": "Play Samfa12’s 1942 free on Spawn: 24v24 island battles with vehicles, two maps, five capture points and bots filling the ranks.",
+      "h1": [
+        "1942"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/updates/"
+      ],
+      "localAssetCount": 11,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
       ],
       "findings": [],
       "advisories": []
@@ -2014,10 +2061,12 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/1942/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/1942/",
         "/updates/"
       ],
       "localAssetCount": 6,
@@ -2813,12 +2862,14 @@
       "incoming": [
         "/",
         "/games/",
+        "/games/1942/",
         "/games/defend-the-keep/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/games/",
+        "/games/1942/",
         "/games/defend-the-keep/",
         "/updates/"
       ],
@@ -2962,6 +3013,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3060,6 +3112,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3160,6 +3213,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3397,6 +3451,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3653,6 +3708,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3780,6 +3836,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
@@ -3910,6 +3967,7 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/",
+        "/games/1942/",
         "/games/banana-banana-ducky/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",

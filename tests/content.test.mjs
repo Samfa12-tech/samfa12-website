@@ -367,7 +367,7 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
 
 test("Spawn labels include the verified catalogue links", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-long-noon","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-horde","game-the-last-guard","music-billions-of-years"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","game-1942","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-long-noon","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-horde","game-the-last-guard","music-billions-of-years"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
@@ -463,4 +463,16 @@ test("Long Noon has its own playable listing and genuine launch artwork", () => 
   assert.ok(page.includes("long-noon-surf-1280.webp"));
   assert.ok(page.includes("long-noon-relic-1280.webp"));
   assert.ok(fs.readFileSync(path.join(root,"games/index.html"),"utf8").includes(p.detailUrl));
+});
+
+test("1942 has its own playable listing and official gameplay artwork", () => {
+ const p=catalogue.find(p=>p.id==="game-1942");
+ assert.equal(p.detailUrl,"/games/1942/");
+ assert.equal(p.browserPlayable,true);
+ assert.equal(p.links[0].url,"https://www.spawn.co/@samfa12/1942/play");
+ const page=fs.readFileSync(path.join(root,"games/1942/index.html"),"utf8");
+ assert.ok(page.includes(p.links[0].url));
+ assert.ok(page.includes("1942-carrier-1280.webp"));
+ assert.ok(page.includes("1942-flight-1280.webp"));
+ assert.ok(fs.readFileSync(path.join(root,"games/index.html"),"utf8").includes(p.detailUrl));
 });

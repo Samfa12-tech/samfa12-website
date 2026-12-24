@@ -1478,6 +1478,25 @@
           "reviewedAt": "2026-12-24"
         }
       ]
+    },
+    "game-1942": {
+      "disposition": "create",
+      "landingPath": "/games/1942/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/1942",
+          "identity": "1942 by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-24",
+          "notes": "Confirms 24v24, five flags, maps, vehicles, bots, free browser play and release date."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/1942/play",
+          "identity": "Direct Spawn play page",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-24"
+        }
+      ]
     }
   }
 }
