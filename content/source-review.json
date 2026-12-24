@@ -1453,6 +1453,31 @@
           "reviewedAt": "2026-12-14"
         }
       ]
+    },
+    "game-long-noon": {
+      "disposition": "create",
+      "landingPath": "/games/long-noon/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/long-noon-desert-surfer",
+          "identity": "Long Noon: Desert Surfer by @samfa12, official published Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-24",
+          "notes": "Listing confirms Adventure/Sandbox, parcel deliveries, desert relics, free browser play, released 2026-11-30."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play",
+          "identity": "Direct Spawn play route",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-24"
+        },
+        {
+          "url": "https://spawnfile.io/dev/character-assets/1796035595927-og-image-f8d070cd-93d2-43fd-a487-32d5f999f41d-1796035595927.webp",
+          "identity": "Official Long Noon landscape cover artwork",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-24"
+        }
+      ]
     }
   }
 }

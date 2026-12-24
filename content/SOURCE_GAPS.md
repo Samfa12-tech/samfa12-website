@@ -47,3 +47,7 @@ Verified or owner-confirmed labels now cover 27 of the 29 game catalogue records
 Pocket Pattern and Mandible Wars remain unlabeled pending verification. Do not infer their technology from other games. Backwater’s published demo is owner-confirmed Godot but has no catalogue record to update. The Last Guard 2 is Babylon.js but is not yet in the public catalogue. Per-product evidence is recorded in source-review.json.
 
 - 12 November 2026: Sam reported that the itch pages for ToKnight, ToKnight 2, Free to a Good Home, A Place of His Own, Colossal and Concubine were removed. Their previously reviewed source records remain historical evidence and are marked not to render as public links. Existing exact-book Amazon catalogue links remain; current Amazon availability was not independently verified in this review. Sober, Article 18, Backwater and Dust on the River itch destinations remain per Sam.
+
+## Long Noon: Desert Surfer (2026-12-24)
+
+The public Spawn page confirms the released game, free browser play, and the November 30 release date. The owner-supplied long-noon-desert-surfer-launch-kit.zip confirms fragile parcels, 24 relics, and the gameplay footage. Two stills from the supplied landscape clips at 3 and 9 seconds are published as WebP variants; the cover is the official Spawn share artwork. No physical-device performance claim or hosted copy is made.

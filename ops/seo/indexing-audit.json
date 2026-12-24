@@ -2,14 +2,14 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 85,
-    "indexableRoutes": 79,
-    "sitemapRoutes": 79,
+    "htmlPages": 86,
+    "indexableRoutes": 80,
+    "sitemapRoutes": 80,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
     "oneContextualIncoming": 5,
-    "relationshipEdges": 89
+    "relationshipEdges": 91
   },
   "excluded": [
     {
@@ -262,6 +262,16 @@
     {
       "from": "/games/lofi-and-chill-pack/",
       "to": "/music/lofi-and-chill-pack-ost/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/long-noon/",
+      "to": "/games/dust-on-the-river/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/long-noon/",
+      "to": "/games/red-line/",
       "kind": "editorial-related"
     },
     {
@@ -533,6 +543,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -603,6 +614,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -688,6 +700,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -780,6 +793,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -1001,6 +1015,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -1663,6 +1678,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -1717,6 +1733,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -1737,7 +1754,7 @@
         "/games/towtal-chaos/",
         "/games/wonky-vehicle-lab/"
       ],
-      "localAssetCount": 42,
+      "localAssetCount": 43,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -2147,12 +2164,14 @@
         "/",
         "/books/dust-on-the-river/",
         "/games/",
+        "/games/long-noon/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/books/dust-on-the-river/",
         "/games/",
+        "/games/long-noon/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2260,6 +2279,36 @@
         "WebSite",
         "WebPage",
         "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/long-noon/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/long-noon/",
+      "title": "Long Noon: Desert Surfer on Spawn | Samfa12",
+      "description": "Play Long Noon: Desert Surfer free on Spawn. Surf pink dunes, deliver parcels between oasis towns and uncover relics of a lost world.",
+      "h1": [
+        "Long Noon: Desert Surfer"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/updates/"
+      ],
+      "localAssetCount": 11,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
         "BreadcrumbList"
       ],
       "findings": [],
@@ -2527,10 +2576,12 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/long-noon/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/long-noon/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2924,6 +2975,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3021,6 +3073,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3120,6 +3173,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3356,6 +3410,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3611,6 +3666,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3737,6 +3793,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",
@@ -3865,6 +3922,7 @@
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
         "/games/lofi-and-chill-pack/",
+        "/games/long-noon/",
         "/games/mandible-wars/",
         "/games/moon-mower/",
         "/games/party-bus/",

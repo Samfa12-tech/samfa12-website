@@ -2245,5 +2245,43 @@
     "thumbnailAlt": "Red Line: Parkour and Surf cover artwork from Spawn",
     "detailUrl": "/games/red-line/",
     "engine": "Spawn 6"
+  },
+  {
+    "id": "game-long-noon",
+    "title": "Long Noon: Desert Surfer",
+    "category": "Games",
+    "type": "Browser adventure",
+    "status": "Published",
+    "description": "Surf pink dunes on a kite-sailboard, pull tricks, deliver parcels between oasis towns and uncover relics of a lost world.",
+    "tags": [
+      "Adventure",
+      "Sandbox",
+      "Surf",
+      "Exploration",
+      "Spawn"
+    ],
+    "featured": false,
+    "sortOrder": 17.1,
+    "thumbnail": "assets/thumbnails/game-long-noon-960.webp",
+    "thumbnailAlt": "Long Noon: Desert Surfer official artwork with a sailboard rider overlooking a pink desert",
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/game-long-noon-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/game-long-noon-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/long-noon/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play"
+      }
+    ]
   }
 ]

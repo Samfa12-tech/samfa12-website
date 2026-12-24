@@ -739,6 +739,19 @@
       ],
       "notes": "Spawn-native parkour and surf game. Public listing and published changelog verified; not a Wavedash release.",
       "pageModified": "2026-11-20"
+    },
+    {
+      "id": "game-long-noon",
+      "category": "Games",
+      "title": "Long Noon: Desert Surfer",
+      "path": "/games/long-noon/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/long-noon-desert-surfer",
+        "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play"
+      ],
+      "notes": "Free browser adventure on Spawn. Public release date 2026-11-30; official Spawn landscape cover.",
+      "pageModified": "2026-12-24"
     }
   ],
   "directories": [
