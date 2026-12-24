@@ -2641,5 +2641,84 @@
         ]
       }
     ]
+  },
+  "game-long-noon": {
+    "seoTitle": "Long Noon: Desert Surfer on Spawn",
+    "intro": "Ride a kite-sailboard across a vast pink desert in the aftermath of the Long Noon. Deliver parcels between oasis towns, pull tricks along the way and meet the people who still call this place home.",
+    "metaDescription": "Play Long Noon: Desert Surfer free on Spawn. Surf pink dunes, deliver parcels between oasis towns and uncover relics of a lost world.",
+    "details": [
+      {
+        "heading": "Handle with flair",
+        "text": "Tack into the wind, build momentum and pull stunts as you travel. The parcels are fragile, so landing gently matters almost as much as getting there.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer"
+        ]
+      },
+      {
+        "heading": "Explore the desert",
+        "text": "Visit settlements, meet their residents and search for scrap and 24 relics. Each surviving object is a clue to what happened before the Long Noon.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer"
+        ]
+      },
+      {
+        "heading": "Take the high route",
+        "text": "Switch from carving dunes to taking flight with the paramotor rig. Use the thermals to climb and release the throttle to descend.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer"
+        ]
+      },
+      {
+        "heading": "Free to play in your browser",
+        "text": "Long Noon is available on Spawn without a separate game download.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer",
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-red-line",
+      "game-dust-on-the-river"
+    ],
+    "updates": [
+      {
+        "id": "long-noon-spawn-release",
+        "kind": "release",
+        "date": "2026-11-30",
+        "dateMeaning": "Public Spawn listing release date",
+        "title": "Long Noon: Desert Surfer is out on Spawn",
+        "summary": "Surf a pink desert on a kite-sailboard, carry parcels between oasis towns and uncover the relics of a lost world.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer",
+          "https://www.spawn.co/@samfa12/long-noon-desert-surfer/play"
+        ]
+      }
+    ],
+    "gallery": {
+      "title": "Across the pink dunes",
+      "intro": "Two gameplay stills from the official Long Noon launch kit.",
+      "images": [
+        {
+          "src": "/assets/thumbnails/long-noon-surf-1280.webp",
+          "small": "/assets/thumbnails/long-noon-surf-640.webp",
+          "width": 1280,
+          "height": 720,
+          "label": "Desert surfing",
+          "caption": "Catch the wind and build speed across the dunes.",
+          "alt": "A sailboard speeding across pink sand towards distant ruins"
+        },
+        {
+          "src": "/assets/thumbnails/long-noon-relic-1280.webp",
+          "small": "/assets/thumbnails/long-noon-relic-640.webp",
+          "width": 1280,
+          "height": 720,
+          "label": "Relic discovery",
+          "caption": "A light-up sneaker is one of the 24 relics of the old world.",
+          "alt": "Long Noon gameplay showing an unearthed light-up sneaker"
+        }
+      ]
+    }
   }
 }
