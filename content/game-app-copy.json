@@ -2761,8 +2761,8 @@
       "intro": "Gameplay stills from the official launch kit.",
       "images": [
         {
-          "src": "/assets/thumbnails/1942-carrier-1280.webp",
-          "small": "/assets/thumbnails/1942-carrier-640.webp",
+          "src": "/assets/thumbnails/1942-carrier-1280-v2.webp",
+          "small": "/assets/thumbnails/1942-carrier-640-v2.webp",
           "width": 1280,
           "height": 720,
           "label": "Carrier deck",
@@ -2770,8 +2770,8 @@
           "alt": "1942 in-game first-person view of an aircraft on a carrier deck"
         },
         {
-          "src": "/assets/thumbnails/1942-flight-1280.webp",
-          "small": "/assets/thumbnails/1942-flight-640.webp",
+          "src": "/assets/thumbnails/1942-flight-1280-v2.webp",
+          "small": "/assets/thumbnails/1942-flight-640-v2.webp",
           "width": 1280,
           "height": 720,
           "label": "Island flight",
