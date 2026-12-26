@@ -6,10 +6,10 @@
   "path": "/games/briarhold/play/",
   "metric": "game-page-requests",
   "count": 46,
-  "updatedAt": "2026-12-25T07:40:17.408Z",
+  "updatedAt": "2026-12-26T07:17:04.998Z",
   "period": {
-    "start": "2026-12-18T00:00:00.000Z",
-    "end": "2026-12-25T00:00:00.000Z",
+    "start": "2026-12-19T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z",
     "timeZone": "UTC"
   }
 }
