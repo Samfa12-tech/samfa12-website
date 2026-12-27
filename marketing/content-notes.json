@@ -1343,6 +1343,259 @@
         "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
         "hashtags": 2
       }
+    },
+    "1942-squad-cover-diamonds-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-20",
+      "status": "Released Spawn Smarter Squads update dated 20 December. Public changelog confirms V then 7 calls cover and gold diamonds identify supporting squadmates; no bot-performance or full-session test claim.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/1942",
+        "content/game-app-copy.json#game-1942"
+      ],
+      "rationale": "Makes squad support legible to a player. Separate from the 19 December launch and island-selection description; no matching topic found in accessible bank/history, but complete manual timeline and Buffer queue are unavailable.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/81e9f48f-2e59-4665-a1ca-206faa6c76ca/seo-preview/seo-thumbnail/value.8674d1fbf2133e3650b8607c06ec9b74124c683bbf4ae8d4611f93059f0c76d6.jpg",
+        "provenance": "Visually inspected public maker-play screenshot dated 20 December: actual battle-selection UI, 1000x570. It does not show the cover command or gold diamonds; use the separate map-choice caption if posting this still.",
+        "publishing": "Current scripts/social-post.mjs createBufferPost is text-only; manual attachment only. Bank text stands alone and implies no media."
+      },
+      "validation": {
+        "rawCharacters": 240,
+        "xWeightedCharacters": 229,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "spinvector-spawn-open-nine-arenas-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-22",
+      "status": "Released Spawn Nine Arenas, Thirteen Voices update dated 22 December. Nine arenas initially selectable; all nine clear Arena 10, then 10 opens Gauntlet. No claim about Android, itch.io or Wavedash progression.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/samfa12-s-spin-vector-spawn-edition",
+        "content/game-app-copy.json#game-spin-vector"
+      ],
+      "rationale": "Shows how arena access gives a stuck player another place to try. No repeat of the older adaptive-music or Wavedash co-op stories.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 276,
+        "xWeightedCharacters": 234,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 1
+      }
+    },
+    "dust-spawn-skill-chime-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-24",
+      "status": "Released Spawn A Longer Stride update dated 24 December. Public changelog explicitly confirms rising three-note skill-level-up sound. Separate remake; not an itch.io/Android/Wavedash update or measured performance claim.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/dust-on-the-river",
+        "content/game-app-copy.json#game-dust-on-the-river"
+      ],
+      "rationale": "One small audible cue explains player progress without a feature list. The public still can accompany a separately captioned scene post but cannot demonstrate the sound.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/44f8a48e-6634-4896-874d-7537135dc139/seo-preview/publish-ee843a88-517b-4f5d-a4ca-a91da6a76b0f/value.3576b28237f9eacca326a13b2e9dc6bfa75acddc54adb3733e60275761beccd5.webp",
+        "provenance": "Visually inspected public still attached to A Longer Stride: actual renderer view with road, rain, grass, character, minimap and work-board objective, 1000x563. No clip/audio verified this run.",
+        "publishing": "Current scripts/social-post.mjs createBufferPost is text-only; manual attachment only. Bank text stands alone and implies no media."
+      },
+      "validation": {
+        "rawCharacters": 240,
+        "xWeightedCharacters": 216,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "defend-keep-crown-team-frenzy-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-22",
+      "status": "Released Spawn Crown Frenzy update dated 22 December. Crowned goblin takedown grants team-wide seven-second firing frenzy, reloaded guns and horn fanfare. No inference about exact damage or measured gains.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/defend-the-keep",
+        "content/game-app-copy.json#game-defend-the-keep"
+      ],
+      "rationale": "Material new development justifies returning to this title after the 15 December tap-to-aim and 19 December pyre posts. Those concerned input and wave timing; this concerns a shared combat reward. Avoid adding another Keep post in this proposed week.",
+      "primaryPlatform": "Spawn",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 261,
+        "xWeightedCharacters": 239,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "lastguard-emergency-cooling-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Existing released Wavedash original The Last Guard. Current public listing confirms heat/overheating, emergency cooling and E/W and touch controls; not The Last Guard 2 and not a new update.",
+      "sources": [
+        "https://wavedash.com/games/the-last-guard",
+        "content/game-app-copy.json#game-the-last-guard"
+      ],
+      "rationale": "A concrete fire-versus-cool decision; distinct from the November army-size/stress-profile explanation. This is the single Wavedash-led candidate, counted by primary project/CTA.",
+      "primaryPlatform": "Wavedash",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 268,
+        "xWeightedCharacters": 250,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "colossal-young-recruit-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Published adult historical novel according to current first-party catalogue and book page. Protecting a young recruit and seeking escape are verified in public synopsis. Amazon AU signed-out listing could not be inspected this run; no current price, edition, purchase availability or new-release claim.",
+      "sources": [
+        "https://samfa12.com/books/colossal/",
+        "https://samfa12.com/books/",
+        "data/projects.json#book-colossal",
+        "content/book-music-copy.json#book-colossal",
+        "https://www.amazon.com.au/dp/B0H738LPJ5"
+      ],
+      "rationale": "An act of care inside the arena gives readers a concrete story tension. Distinct from the older fame/ownership promotion; Colossal last recorded in early November. Direct Amazon destination matches current first-party catalogue; manually verify storefront availability.",
+      "primaryPlatform": "Amazon",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 275,
+        "xWeightedCharacters": 259,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "td-ost-main-menu-to-library-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Released album listed on current first-party music page. Nineteen tracks and menu/Ship Blockade/Bug Maze/Coop Guard/Library Lockdown grouping verified there. Direct Spotify URL resolves to matching album-title metadata, but full signed-out tracklist/player was not accessible. No music playback, performance claim or game-edition mapping.",
+      "sources": [
+        "https://samfa12.com/music/tower-defense-pack-ost/",
+        "https://open.spotify.com/album/0suDmn5Oj3Uwx6Tt1ghtiS",
+        "content/book-music-copy.json#music-tower-defense-pack-ost"
+      ],
+      "rationale": "The contrasting small battlefields give the older album a specific listening angle. Different album and story from Drink OST recorded 21 December, Billions of Years interactive video 15 December, or Bug Maze save/continue 26 December.",
+      "primaryPlatform": "Spotify",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 277,
+        "xWeightedCharacters": 247,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "pattern-four-colour-reshuffle-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Existing released itch.io HTML5 puzzle. Current public how-to says four or more same-colour cubes cause target reshuffling. No claim that this was newly implemented or guarantees a solution.",
+      "sources": [
+        "https://samfa12.itch.io/pocket-pattern"
+      ],
+      "rationale": "A specific target-generation rule differs from the 8 December move-count/row-slide story and the November accessibility story.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 258,
+        "xWeightedCharacters": 243,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "wonky-glue-flex-weld-rigid-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Public playable itch.io prototype. Current listing explicitly distinguishes flexible glue joints from rigid welds; no new release or tested physics-performance claim.",
+      "sources": [
+        "https://samfa12.itch.io/wonky-vehicle-lab"
+      ],
+      "rationale": "Gives players a reason to change a joint before redrawing the vehicle. More specific than the older build-code introduction; not a recent-two-week promotion.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 249,
+        "xWeightedCharacters": 231,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "reckless-shift-or-patients-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Existing released itch.io HTML5 game. Public listing confirms timed Shift Mode and fixed-patient Patient Mode plus drag/drop tools. No real-world dental advice or newly shipped feature claim.",
+      "sources": [
+        "https://samfa12.itch.io/reckless-dentist"
+      ],
+      "rationale": "Explains two distinct forms of arcade pressure rather than repeating the October general introduction.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 258,
+        "xWeightedCharacters": 241,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "fish-tank-decorate-no-score-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Existing released itch.io voxel aquarium toy. Current listing confirms decor, fish/crabs/snails/shrimp, no score and no fail state. Does not repeat the unverified fish-care-progression wording of the older bank entry.",
+      "sources": [
+        "https://samfa12.itch.io/fish-tank"
+      ],
+      "rationale": "A useful evergreen play-session choice for an older catalogue item. Bank eligibility starts 4 January as reserve beyond the current ten-title proposal; this does not create a Buffer slot.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 254,
+        "xWeightedCharacters": 244,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
+    },
+    "backwater-one-route-prototype-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-27",
+      "status": "Existing very early downloadable Windows vertical slice: one route, save/load, keyboard tested per public listing. Five levels/economy/upgrades are plans, not present features. No claim that touch/controller were tested or that a full game shipped.",
+      "sources": [
+        "https://samfa12.itch.io/backwater"
+      ],
+      "rationale": "Honest small-scope prototype story for a catalogue item often overshadowed by the novel. Starts bank eligibility 4 January, beyond the current proposed week and more than two weeks after the 11 December novel post.",
+      "primaryPlatform": "Flexible",
+      "media": {
+        "asset": null,
+        "publishing": "None verified for this angle in this run. Current publisher is text-only; text stands alone."
+      },
+      "validation": {
+        "rawCharacters": 251,
+        "xWeightedCharacters": 241,
+        "method": "Publisher Array.from character rule checked in memory. ASCII-only text; X weighted length calculated with each HTTPS URL at 23 characters. Compatible twitter-text validator not available; no non-ASCII weighting ambiguity.",
+        "hashtags": 2
+      }
     }
   },
   "manualCandidates": {
@@ -1486,6 +1739,48 @@
         "method": "ASCII-only copy with URLs counted as 23 characters; no installed twitter-text validator available.",
         "hashtags": 2
       }
+    },
+    "1942-battle-choice-still-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-20",
+      "status": "Existing released Spawn battle-selection UI, publicly captured while the maker played on 20 December; Black Beach, Wake Island, Quick Game and Map Rotation visible. Rotation-after-each-round is separately confirmed in 19 December release notes.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/1942"
+      ],
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/81e9f48f-2e59-4665-a1ca-206faa6c76ca/seo-preview/seo-thumbnail/value.8674d1fbf2133e3650b8607c06ec9b74124c683bbf4ae8d4611f93059f0c76d6.jpg",
+        "provenance": "Public Spawn maker-play screenshot; visually inspected 1000x570 battle-selection UI. This is a menu screenshot, not an action clip or proof of ordinary progression.",
+        "publishing": "Manual attachment only; current publisher is text-only. Alternative to 1942-squad-cover-diamonds-1 in that title's existing slot, never an additional post."
+      },
+      "rationale": "Clear, readable choice between two islands; the existing image directly shows the subject.",
+      "suggestedCaption": "Pick Black Beach or Wake Island in 1942, or let Map Rotation switch islands after each round. This is the battle-selection screen, with Quick Game for finding other players. https://www.spawn.co/@samfa12/1942 #GameUI #BrowserGames",
+      "validation": {
+        "rawCharacters": 230,
+        "xWeightedCharacters": 219,
+        "method": "ASCII text; publisher character rule plus 23-character HTTPS URL weighting; compatible twitter-text validator unavailable.",
+        "hashtags": 2
+      }
+    },
+    "dust-spawn-crossing-rain-still-1": {
+      "reviewedAt": "2026-12-27",
+      "evidenceDate": "2026-12-24",
+      "status": "Public in-game still attached to released Spawn A Longer Stride update dated 24 December; depicts Crossing's road, rain, grass, Caleb and HUD. Does not demonstrate animation or the skill chime.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/dust-on-the-river"
+      ],
+      "media": {
+        "asset": "https://spawnfile.io/dev/spawn-clips/v1/44f8a48e-6634-4896-874d-7537135dc139/seo-preview/publish-ee843a88-517b-4f5d-a4ca-a91da6a76b0f/value.3576b28237f9eacca326a13b2e9dc6bfa75acddc54adb3733e60275761beccd5.webp",
+        "provenance": "Public update renderer screenshot, visually inspected 1000x563; not promotional concept art. No gameplay clip or audio inspected.",
+        "publishing": "Manual attachment only; current publisher is text-only. Alternative to dust-spawn-skill-chime-1 in the existing Dust slot, not an extra post."
+      },
+      "rationale": "A well-framed world still with an objective visible, suited to a scene caption rather than an unsupported animation/performance demonstration.",
+      "suggestedCaption": "Rain across Crossing, long grass beside the road and Caleb outside the public bar. An in-game still from Dust on the River's Spawn remake, taken for the 24 December update. https://www.spawn.co/@samfa12/dust-on-the-river #IndieGames #Worldbuilding",
+      "validation": {
+        "rawCharacters": 247,
+        "xWeightedCharacters": 223,
+        "method": "ASCII text; publisher character rule plus 23-character HTTPS URL weighting; compatible twitter-text validator unavailable.",
+        "hashtags": 2
+      }
     }
   },
   "withheld": {
@@ -1560,6 +1855,61 @@
     "pack-reuse-review-20261220": {
       "reviewedAt": "2026-12-20",
       "reason": "Both completed owner-supplied packs were inspected: all 7 Reef Sweep and 14 Chrome Coalition manifest asset hashes matched. Their historical media does not verify the new Spawn updates or serve as fresh Wavedash promotion. No additional automated or manual Wavedash post is proposed from them this cycle."
+    },
+    "long-noon-launch-review-20261227": {
+      "reviewedAt": "2026-12-27",
+      "status": "Existing Spawn release dated 30 November; newest public update 24 December. Addition to website catalogue is not a new game launch.",
+      "sources": [
+        "https://www.spawn.co/@samfa12/long-noon-desert-surfer",
+        "content/game-app-copy.json#game-long-noon"
+      ],
+      "reason": "No general launch post added. Launch promotion is already known in review context, and complete live/manual topic deduplication is unavailable. Public update may support a later distinct angle after checking actual posts; not publishable bank stock."
+    },
+    "mix-review-20261227": {
+      "reviewedAt": "2026-12-27",
+      "cycle": "2026-12-28/2027-01-03",
+      "target": {
+        "Spawn": 4,
+        "Wavedash": 1,
+        "Amazon": 1,
+        "Spotify": 1,
+        "Flexible": 3
+      },
+      "candidateMix": {
+        "Spawn": 4,
+        "Wavedash": 1,
+        "Amazon": 1,
+        "Spotify": 1,
+        "Flexible": 3
+      },
+      "sources": [
+        "scripts/social-post.mjs",
+        ".github/workflows/daily-social-post.yml",
+        "marketing/posting-history.json",
+        "marketing/content-bank.json"
+      ],
+      "status": "Read-only in-memory preview using the current publisher's pure planning functions and SHA-256 ranking. Ten unique IDs and ten primary titles. Local Node execution was unavailable because the workspace was offline; no Buffer API, scheduling or publishing call made.",
+      "reason": "Keep existing category/hash/project-cooldown scheduler and ten-post workflow unchanged. It does not enforce platform quotas or two-week semantic topic rules. Empty live-queue input is a visibility assumption, not evidence that the queue is empty. Two additional evergreen posts begin eligibility 4 January; existing Last Guard 2 deferral to 4 January retained.",
+      "visibility": "Repository bank and recorded scheduled history checked across the previous two weeks and week boundary. History does not contain full post text; matched IDs to bank copy where available. X/manual timeline and live Buffer sent/queued records unavailable, so deduplication is partial. X post impressions, meaningful engagement and attributed clicks unavailable, not zero; no medians or Premium/algorithm conclusions.",
+      "storefrontVerification": "Reviewed all 14 current first-party book entries, including 12 Amazon-linked books, and all 26 creator-owned entries displayed before the Supported by section on itch.io. Amazon AU product/author-page completeness cannot be live verified in this run. Colossal narrative is supported by current first-party synopsis; its Amazon storefront availability needs manual checking. Spotify destination yields matching album-title metadata; full signed-out player/tracklist not inspected."
+    },
+    "pack-reuse-review-20261227": {
+      "reviewedAt": "2026-12-27",
+      "status": "Historical marketing packs not revalidated in this run. Local workspace offline; no fresh manifest/file/rights inspection or clip-length verification possible. No new pack-derived bank entries.",
+      "sources": [
+        "https://wavedash.com/games/chrome-coalition",
+        "https://wavedash.com/games/reef-sweep"
+      ],
+      "reason": "Historical directed/staged renderer captures remain insufficient evidence of current public features or ordinary player progression. Chrome canyon angle was recorded 16 December and Reef dinghy angle 19 December; no repeat. Use only newly inspected public stills for this run's manual alternatives. Do not infer new media publishing support."
+    },
+    "legacy-fish-care-review-20261227": {
+      "reviewedAt": "2026-12-27",
+      "sources": [
+        "https://samfa12.itch.io/fish-tank",
+        "marketing/content-bank.json#fish-tank-cozy-1"
+      ],
+      "status": "Current public itch.io description supports a score-free voxel decoration toy; older fish-tank-cozy-1 mentions fish-care progression, which is not substantiated by that description.",
+      "reason": "Flag old bank copy for manual edition-specific verification before future reuse. Do not rewrite any possibly queued post without live queue visibility. New reserve copy uses only the currently supported decoration/no-score facts."
     }
   }
 }
