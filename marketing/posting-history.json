@@ -1484,6 +1484,116 @@
       "textSha256": "a6c529563a83b982e199090ed1a89a5bb62a1edae186c71e8e5a68d84f9f7c71",
       "scheduledAt": "2026-12-20T11:38:16.727Z",
       "dueAt": "2026-12-26T21:15:00.000Z"
+    },
+    {
+      "id": "td-ost-main-menu-to-library-1",
+      "project": "Tower Defense Pack OST",
+      "category": "Music",
+      "date": "2026-12-28",
+      "status": "scheduled",
+      "bufferPostId": "6b310737bdeb193644b2a814",
+      "textSha256": "ac69b7271c253fe7073dfb1a39069e2b27747f35e9bdcff0745849e6f4cd88cf",
+      "scheduledAt": "2026-12-27T12:40:23.594Z",
+      "dueAt": "2026-12-27T21:15:00.000Z"
+    },
+    {
+      "id": "dust-spawn-skill-chime-1",
+      "project": "Dust on the River",
+      "category": "Games",
+      "date": "2026-12-29",
+      "status": "scheduled",
+      "bufferPostId": "6b310737bdeb193644b2a816",
+      "textSha256": "d356e3062b80927636b0004336ffd42daed067da0c2b1b98d75b47e419cb17db",
+      "scheduledAt": "2026-12-27T12:40:23.849Z",
+      "dueAt": "2026-12-28T21:15:00.000Z"
+    },
+    {
+      "id": "colossal-young-recruit-1",
+      "project": "Colossal",
+      "category": "Books",
+      "date": "2026-12-29",
+      "status": "scheduled",
+      "bufferPostId": "6b3107373e18cd5004ac2288",
+      "textSha256": "9bb37e7bee04e6e5b1c422cc21e7b0feffdce78a234a4ea1570d77713722ef89",
+      "scheduledAt": "2026-12-27T12:40:24.053Z",
+      "dueAt": "2026-12-29T06:15:00.000Z"
+    },
+    {
+      "id": "spinvector-spawn-open-nine-arenas-1",
+      "project": "Spin Vector",
+      "category": "Games",
+      "date": "2026-12-30",
+      "status": "scheduled",
+      "bufferPostId": "6b3107387b4f623d926b1925",
+      "textSha256": "d3e1816191f5708b408ed4262dd98d7f90befa55148c14d0702ff7aaecae165e",
+      "scheduledAt": "2026-12-27T12:40:24.387Z",
+      "dueAt": "2026-12-29T21:15:00.000Z"
+    },
+    {
+      "id": "defend-keep-crown-team-frenzy-1",
+      "project": "Defend the Keep",
+      "category": "Games",
+      "date": "2026-12-31",
+      "status": "scheduled",
+      "bufferPostId": "6b3107383e18cd5004ac2289",
+      "textSha256": "fe69851ea07441fe49e1998df59983551eb73cec17c4248edbaf9cfd962abb4a",
+      "scheduledAt": "2026-12-27T12:40:24.629Z",
+      "dueAt": "2026-12-30T21:15:00.000Z"
+    },
+    {
+      "id": "lastguard-emergency-cooling-1",
+      "project": "The Last Guard",
+      "category": "Games",
+      "date": "2026-12-31",
+      "status": "scheduled",
+      "bufferPostId": "6b3107387ef1858d8516b23d",
+      "textSha256": "0f814069bd18f8500f6a296fba7a5a2e24d148b0613d668db73582152203eea5",
+      "scheduledAt": "2026-12-27T12:40:24.919Z",
+      "dueAt": "2026-12-31T06:15:00.000Z"
+    },
+    {
+      "id": "1942-squad-cover-diamonds-1",
+      "project": "1942",
+      "category": "Games",
+      "date": "2027-01-01",
+      "status": "scheduled",
+      "bufferPostId": "6b3107393e18cd5004ac228b",
+      "textSha256": "84d37f571d03ae1ebfa8729baed08b5395de753819dd16e0e60824cb7ae1c9a0",
+      "scheduledAt": "2026-12-27T12:40:25.170Z",
+      "dueAt": "2026-12-31T21:15:00.000Z"
+    },
+    {
+      "id": "wonky-glue-flex-weld-rigid-1",
+      "project": "Wonky Vehicle Lab",
+      "category": "Games",
+      "date": "2027-01-02",
+      "status": "scheduled",
+      "bufferPostId": "6b310739cd21efd2628c8dad",
+      "textSha256": "87fa4e21986af4d82faddabdd45e55a8d4e6a38884847c8eb66be676fc562dc8",
+      "scheduledAt": "2026-12-27T12:40:25.451Z",
+      "dueAt": "2027-01-01T21:15:00.000Z"
+    },
+    {
+      "id": "pattern-four-colour-reshuffle-1",
+      "project": "Pocket Pattern",
+      "category": "Games",
+      "date": "2027-01-02",
+      "status": "scheduled",
+      "bufferPostId": "6b3107397ef1858d8516b251",
+      "textSha256": "b9fc74341ae6638639cccb1f4e9df49c08d8724a1fd7a26c31b5a2a6009c4532",
+      "scheduledAt": "2026-12-27T12:40:25.737Z",
+      "dueAt": "2027-01-02T06:15:00.000Z"
+    },
+    {
+      "id": "reckless-shift-or-patients-1",
+      "project": "Reckless Dentist",
+      "category": "Games",
+      "date": "2027-01-03",
+      "status": "scheduled",
+      "bufferPostId": "6b310739d0309689438057d5",
+      "textSha256": "116f06a796d54e6ec0fba899fd087e83f0ff5aced1fcfc85e946f9ac7a38f29c",
+      "scheduledAt": "2026-12-27T12:40:25.981Z",
+      "dueAt": "2027-01-02T21:15:00.000Z"
     }
   ]
 }
