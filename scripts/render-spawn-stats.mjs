@@ -1,6 +1,7 @@
 import { summariseSpawn } from './spawn-summary.mjs';
 import { statsThumbnail } from './stats-artwork.mjs';
 import { isWithdrawnItch } from './marketplace/withdrawn-itch.mjs';
+import { storefrontCardPeriod } from './marketplace/stats-card-period.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
 const file = new URL('stats/index.html', root);
@@ -23,7 +24,7 @@ for (const [key, label, metrics] of [
  // Keep historical source counters, but never advertise withdrawn itch releases.
  if (key === 'itch' && isWithdrawnItch(game)) continue;
  if (key === 'steam' && steamReportMatches) continue;
- cards.push(card(game.title,label,`Lifetime figures; refreshed ${market.generatedAt.slice(0,10)} (UTC)`,metrics.map(([name,field])=>[name,game[field]]),game.pagesReadUpdatedAt ? `KENP read updated ${game.pagesReadUpdatedAt}; other counters retain their original refresh date.` : ''));
+ cards.push(card(game.title,label,storefrontCardPeriod(key, market.generatedAt),metrics.map(([name,field])=>[name,game[field]]),game.pagesReadUpdatedAt ? `KENP read updated ${game.pagesReadUpdatedAt}; other counters are carried forward.` : ''));
 }
 if (steamReportMatches) for (const game of steamReport.projects) cards.push(card(game.title,'Steam',`${steamReport.periodStart} to ${steamReport.periodEnd}; report received ${steamReport.capturedAt}`, [['Gross units',game.grossUnits],['Returned',game.returnedUnits],['Net units',game.netUnits]], 'Paid units, not unique customers; press and review keys excluded.'));
 for (const game of wavedash.projects) cards.push(card(game.title,'Wavedash',game.unavailable ? 'Metrics pending verification' : `${wavedash.period}; ${wavedash.timezone}; final day partial`,game.unavailable ? [] : [['Players',game.players],['Plays',game.plays],['Time played',game.timePlayed]],game.unavailable ? 'No verified figures available; this does not mean zero activity.' : 'Dated snapshot, not lifetime totals.'));

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {preserveWithdrawnItch} from '../scripts/marketplace/withdrawn-itch.mjs';
+import {storefrontCardPeriod} from '../scripts/marketplace/stats-card-period.mjs';
 
 test('Steam report separates game and soundtrack without double-counting the aggregate', async () => {
  const report = JSON.parse(await readFile(new URL('../data/steam-sales-report.json', import.meta.url), 'utf8'));
@@ -62,4 +63,24 @@ test('browser platform summaries preserve distinct reporting scopes and filters 
  assert.ok(html.includes('data-stats-filters hidden'));
  assert.ok(html.includes('id="stats-release-grid"'));
  assert.ok(html.includes('data-stats-filter-status role="status" aria-live="polite"'));
+});
+
+test('marketplace refresh does not relabel carried KDP totals', async () => {
+ const market = JSON.parse(await readFile(new URL('../data/public-stats.json', import.meta.url), 'utf8'));
+ const html = await readFile(new URL('../stats/index.html', import.meta.url), 'utf8');
+ const cards = [...html.matchAll(/<article class="stats-project-panel">[\s\S]*?<\/article>/g)].map(match => match[0]);
+ const kdp = cards.filter(card => card.includes('<p class="technical-label">Amazon KDP</p>'));
+ const before = '2026-12-14T00:00:00Z', after = '2026-12-21T00:00:00Z';
+ assert.equal(storefrontCardPeriod('amazon', before), storefrontCardPeriod('amazon', after));
+ assert.notEqual(storefrontCardPeriod('itch', before), storefrontCardPeriod('itch', after));
+ assert.equal(kdp.length, market.projects.amazon.length);
+ for (const card of kdp) {
+  assert.ok(card.includes('Recorded totals from prior KDP reports; carried forward'));
+  assert.ok(!card.includes('Lifetime figures; refreshed'));
+ }
+ const concubine = kdp.find(card => card.includes('<h3>Concubine</h3>'));
+ const row = market.projects.amazon.find(project => project.title === 'Concubine');
+ if (row.pagesReadUpdatedAt) assert.ok(concubine.includes(`KENP read updated ${row.pagesReadUpdatedAt}`));
+ const itch = cards.filter(card => card.includes('<p class="technical-label">itch.io</p>'));
+ assert.ok(itch.every(card => card.includes(storefrontCardPeriod('itch', market.generatedAt))));
 });
