@@ -28,7 +28,7 @@ for (const [key, label, metrics] of [
 }
 if (steamReportMatches) for (const game of steamReport.projects) cards.push(card(game.title,'Steam',`${steamReport.periodStart} to ${steamReport.periodEnd}; report received ${steamReport.capturedAt}`, [['Gross units',game.grossUnits],['Returned',game.returnedUnits],['Net units',game.netUnits]], 'Paid units, not unique customers; press and review keys excluded.'));
 for (const game of wavedash.projects) cards.push(card(game.title,'Wavedash',game.unavailable ? 'Metrics pending verification' : `${wavedash.period}; ${wavedash.timezone}; final day partial`,game.unavailable ? [] : [['Players',game.players],['Plays',game.plays],['Time played',game.timePlayed]],game.unavailable ? 'No verified figures available; this does not mean zero activity.' : 'Dated snapshot, not lifetime totals.'));
-for (const game of spawn.projects) cards.push(card(game.title,'Spawn','Lifetime figures',[['Plays',game.plays],['Players',game.players],['Likes',game.likes]]));
+for (const game of spawn.projects) cards.push(card(game.title,'Spawn','Lifetime figures',[['Plays',game.plays],['Players',game.players],['Likes',game.likes === null ? 'Not reported' : game.likes]]));
 
 const availableWavedash = wavedash.projects.filter(game => !game.unavailable);
 const seconds = value => { const match = /^(\d+)h (\d+)m (\d+)s$/.exec(value); if (!match) throw new Error('Invalid playtime'); return +match[1]*3600 + +match[2]*60 + +match[3]; };
@@ -48,7 +48,7 @@ const block = `<!-- SPAWN STATS START -->
         <p data-stats-filter-status role="status" aria-live="polite" hidden></p>
         <div id="stats-release-grid" class="stats-project-grid" data-marketplace-projects>${cards.join('\n')}</div>
         <p data-stats-empty hidden>No releases match. Try a different platform or clear your search.</p>
-        <details><summary>Reporting periods and sources</summary><p>Wavedash: ${escape(wavedash.note)}</p><p>Spawn reports lifetime plays for the tracked editions. The date records when we captured the figures. Some counters may include activity that day. Player counts apply to individual editions.</p><p>Storefront figures retain their original lifetime counters. Withdrawn itch.io listings are omitted from release cards; historical lifetime totals are preserved.</p></details>
+        <details><summary>Reporting periods and sources</summary><p>Wavedash: ${escape(wavedash.note)}</p><p>Spawn reports lifetime plays for the tracked published games, excluding emulators and non-game experiences. The date records when we captured the figures. Some counters may include activity that day. Player counts apply to individual editions. Likes not shown by Spawn are labelled Not reported.</p><p>Storefront figures retain their original lifetime counters. Withdrawn itch.io listings are omitted from release cards; historical lifetime totals are preserved.</p></details>
       </div></section>
       <!-- SPAWN STATS END -->`;
 const html = await readFile(file, 'utf8');

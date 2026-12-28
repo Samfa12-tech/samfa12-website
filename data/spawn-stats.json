@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-27T22:51:56.202Z",
-  "providerAsOf": "2026-12-26",
+  "capturedAt": "2026-12-28T01:57:00.000Z",
+  "providerAsOf": null,
   "period": "provider-all-time",
-  "source": "https://www.spawn.co/api/agent/v1/me/numbers",
-  "note": "All-time figures reported by Spawn for the listed editions. Provider cut-off timezone is unconfirmed; some counters may include live activity. Players are per game, not unique people across games. No revenue or personal data is included.",
+  "source": "https://www.spawn.co/create/numbers",
+  "note": "All-time figures captured from the Spawn creator dashboard for the 26 reviewed published games. Emulators and non-game experiences excluded. Provider cutoff is not specified; some counters may include live activity. Player counts are per game. Missing likes are not reported; no revenue or personal data included.",
   "projects": [
     {
-      "id": "8706054d-b0cb-474e-ac69-ed9cf2a220ad",
-      "title": "Red Line: Parkour and Surf",
-      "plays": 51,
-      "players": 43,
-      "likes": 9
-    },
-    {
-      "id": "460aa904-7820-4cc4-8e18-00dd1161b9bd",
-      "title": "Pocket Chordsmith: Spawn Edition",
-      "plays": 14,
-      "players": 13,
-      "likes": 2
+      "id": "5b71d1f3-976d-4940-b012-b0b23e4b577e",
+      "title": "Explorers",
+      "plays": 103,
+      "players": 70,
+      "likes": 3
     },
     {
       "id": "0d62202a-8fea-415d-9176-29c61aa05958",
@@ -28,6 +21,27 @@
       "likes": 15
     },
     {
+      "id": "d27bdbf6-0d08-49a6-833f-7c3355e229b1",
+      "title": "The Horde (Playable Teaser)",
+      "plays": 54,
+      "players": 18,
+      "likes": 2
+    },
+    {
+      "id": "8706054d-b0cb-474e-ac69-ed9cf2a220ad",
+      "title": "Red Line: Parkour and Surf",
+      "plays": 51,
+      "players": 43,
+      "likes": 9
+    },
+    {
+      "id": "d44727f6-ed36-4aca-a1f3-13625db58db5",
+      "title": "Long Noon: Desert Surfer",
+      "plays": 41,
+      "players": 36,
+      "likes": 5
+    },
+    {
       "id": "62e39ad9-0f05-4993-a429-9fa158494b53",
       "title": "Sober",
       "plays": 30,
@@ -35,10 +49,24 @@
       "likes": 4
     },
     {
-      "id": "bca9f2ce-1a7c-486b-9c57-a3b122eb1dae",
-      "title": "Dust on the River: Spawn Edition",
-      "plays": 13,
-      "players": 8,
+      "id": "f90ab728-1cac-4789-a655-2164d9b8860e",
+      "title": "Defend the Keep",
+      "plays": 27,
+      "players": 21,
+      "likes": 2
+    },
+    {
+      "id": "0883d709-b349-4c5b-8018-8a56e3b97ca9",
+      "title": "What Would Win: Creature Battle Simulator",
+      "plays": 23,
+      "players": 17,
+      "likes": 7
+    },
+    {
+      "id": "65c5783b-f6c1-4b45-accb-4840038a9adb",
+      "title": "Night Shift at Possum's Cafe",
+      "plays": 22,
+      "players": 10,
       "likes": 3
     },
     {
@@ -49,11 +77,53 @@
       "likes": 10
     },
     {
-      "id": "a6b1f574-034a-44e7-9311-67d60169450f",
-      "title": "Spin Vector: Spawn Edition",
-      "plays": 5,
-      "players": 5,
-      "likes": 4
+      "id": "460aa904-7820-4cc4-8e18-00dd1161b9bd",
+      "title": "Pocket Chordsmith: Spawn Edition",
+      "plays": 14,
+      "players": 13,
+      "likes": 2
+    },
+    {
+      "id": "8ad663b7-55d8-494c-b7ef-6f8ece6fc16d",
+      "title": "Clay & Target: Competition Shooting Simulator",
+      "plays": 13,
+      "players": 10,
+      "likes": 1
+    },
+    {
+      "id": "bca9f2ce-1a7c-486b-9c57-a3b122eb1dae",
+      "title": "Dust on the River: Spawn Edition",
+      "plays": 13,
+      "players": 8,
+      "likes": 3
+    },
+    {
+      "id": "065f205e-2b1f-43e4-b8c9-ee18c1122a75",
+      "title": "Class Clown",
+      "plays": 12,
+      "players": 9,
+      "likes": 2
+    },
+    {
+      "id": "4029c69a-cca8-4cb6-947c-e20b89b935d5",
+      "title": "P.A.R.T.Y. Bus: Wasteland Run",
+      "plays": 12,
+      "players": 10,
+      "likes": 2
+    },
+    {
+      "id": "6a26ff24-5ee1-48e2-bdfe-d76969ae7222",
+      "title": "The Last Guard: Spawn 7 Edition",
+      "plays": 10,
+      "players": 7,
+      "likes": 3
+    },
+    {
+      "id": "874a178b-d440-414b-acf8-ed467761b1c5",
+      "title": "B-17: Flying Fortress",
+      "plays": 7,
+      "players": 7,
+      "likes": 1
     },
     {
       "id": "9ed586e2-8d65-42f8-8a7d-a5d44a835297",
@@ -61,6 +131,62 @@
       "plays": 6,
       "players": 5,
       "likes": 3
+    },
+    {
+      "id": "03f6f443-2aea-48d4-a6b3-13499df00241",
+      "title": "Gremlin Grenade Pinball",
+      "plays": 6,
+      "players": 6,
+      "likes": 2
+    },
+    {
+      "id": "e6f41d59-0331-4aeb-b0b5-1f01cf99d32b",
+      "title": "Shovel Kid Tycoon",
+      "plays": 6,
+      "players": 6,
+      "likes": 1
+    },
+    {
+      "id": "a6b1f574-034a-44e7-9311-67d60169450f",
+      "title": "Spin Vector: Spawn Edition",
+      "plays": 5,
+      "players": 5,
+      "likes": 4
+    },
+    {
+      "id": "117710ab-dc6d-497c-ab50-e44e0b41eff0",
+      "title": "Wonky Vehicle Lab",
+      "plays": 5,
+      "players": 5,
+      "likes": 2
+    },
+    {
+      "id": "e954cac8-7585-4bc3-8aea-8336b6667011",
+      "title": "I Have a Printer",
+      "plays": 3,
+      "players": 3,
+      "likes": null
+    },
+    {
+      "id": "c0aa1162-3a4c-4f6f-bbb2-08851547fd6e",
+      "title": "Simpson Desert Crossing Simulator",
+      "plays": 3,
+      "players": 2,
+      "likes": 1
+    },
+    {
+      "id": "ce78f78b-77be-4190-a51b-4d4deef4e6b3",
+      "title": "1942",
+      "plays": 3,
+      "players": 3,
+      "likes": 1
+    },
+    {
+      "id": "72285cec-beb0-47b1-9e57-3662dd9b0c77",
+      "title": "Beechwood Wastes",
+      "plays": 1,
+      "players": 1,
+      "likes": null
     }
   ]
 }

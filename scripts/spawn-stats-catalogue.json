@@ -1,28 +1,18 @@
 [
   {
+    "appId": "5b71d1f3-976d-4940-b012-b0b23e4b577e",
+    "title": "Explorers",
+    "slug": "explorers"
+  },
+  {
     "appId": "0d62202a-8fea-415d-9176-29c61aa05958",
     "title": "The Last Guard: Spawn Edition",
     "slug": "samfa12-s-the-last-guard-spawn-edition"
   },
   {
-    "appId": "897a32b9-03c4-48f3-bb85-bdab75c8fe3d",
-    "title": "Chrome Coalition: Spawn Edition",
-    "slug": "samfa12-s-chrome-coalition-spawn-edition"
-  },
-  {
-    "appId": "9ed586e2-8d65-42f8-8a7d-a5d44a835297",
-    "title": "Briarhold: Fortress Defence",
-    "slug": "samfa12-s-briarhold-fortress-defence"
-  },
-  {
-    "appId": "460aa904-7820-4cc4-8e18-00dd1161b9bd",
-    "title": "Pocket Chordsmith: Spawn Edition",
-    "slug": "samfa12-s-pocket-chordsmith-make-music-in-spawn"
-  },
-  {
-    "appId": "a6b1f574-034a-44e7-9311-67d60169450f",
-    "title": "Spin Vector: Spawn Edition",
-    "slug": "samfa12-s-spin-vector-spawn-edition"
+    "appId": "d27bdbf6-0d08-49a6-833f-7c3355e229b1",
+    "title": "The Horde (Playable Teaser)",
+    "slug": "the-horde-playable-teaser"
   },
   {
     "appId": "8706054d-b0cb-474e-ac69-ed9cf2a220ad",
@@ -30,13 +20,113 @@
     "slug": "red-line-parkour-and-surf"
   },
   {
+    "appId": "d44727f6-ed36-4aca-a1f3-13625db58db5",
+    "title": "Long Noon: Desert Surfer",
+    "slug": "long-noon-desert-surfer"
+  },
+  {
     "appId": "62e39ad9-0f05-4993-a429-9fa158494b53",
     "title": "Sober",
     "slug": "sober"
   },
   {
+    "appId": "f90ab728-1cac-4789-a655-2164d9b8860e",
+    "title": "Defend the Keep",
+    "slug": "defend-the-keep"
+  },
+  {
+    "appId": "0883d709-b349-4c5b-8018-8a56e3b97ca9",
+    "title": "What Would Win: Creature Battle Simulator",
+    "slug": "samfa12-s-what-would-win-creature-battle-simulator"
+  },
+  {
+    "appId": "65c5783b-f6c1-4b45-accb-4840038a9adb",
+    "title": "Night Shift at Possum's Cafe",
+    "slug": "night-shift-at-possum-s-cafe"
+  },
+  {
+    "appId": "897a32b9-03c4-48f3-bb85-bdab75c8fe3d",
+    "title": "Chrome Coalition: Spawn Edition",
+    "slug": "chrome-coalition"
+  },
+  {
+    "appId": "460aa904-7820-4cc4-8e18-00dd1161b9bd",
+    "title": "Pocket Chordsmith: Spawn Edition",
+    "slug": "samfa12-s-pocket-chordsmith-make-music-in-spawn"
+  },
+  {
+    "appId": "8ad663b7-55d8-494c-b7ef-6f8ece6fc16d",
+    "title": "Clay & Target: Competition Shooting Simulator",
+    "slug": "clay-target-competition-shooting-simulator"
+  },
+  {
     "appId": "bca9f2ce-1a7c-486b-9c57-a3b122eb1dae",
     "title": "Dust on the River: Spawn Edition",
     "slug": "dust-on-the-river"
+  },
+  {
+    "appId": "065f205e-2b1f-43e4-b8c9-ee18c1122a75",
+    "title": "Class Clown",
+    "slug": "class-clown"
+  },
+  {
+    "appId": "4029c69a-cca8-4cb6-947c-e20b89b935d5",
+    "title": "P.A.R.T.Y. Bus: Wasteland Run",
+    "slug": "p-a-r-t-y-bus-wasteland-run"
+  },
+  {
+    "appId": "6a26ff24-5ee1-48e2-bdfe-d76969ae7222",
+    "title": "The Last Guard: Spawn 7 Edition",
+    "slug": "the-last-guard-spawn-7-edition-2"
+  },
+  {
+    "appId": "874a178b-d440-414b-acf8-ed467761b1c5",
+    "title": "B-17: Flying Fortress",
+    "slug": "b-17-flying-fortress"
+  },
+  {
+    "appId": "9ed586e2-8d65-42f8-8a7d-a5d44a835297",
+    "title": "Briarhold: Fortress Defence",
+    "slug": "samfa12-s-briarhold-fortress-defence"
+  },
+  {
+    "appId": "03f6f443-2aea-48d4-a6b3-13499df00241",
+    "title": "Gremlin Grenade Pinball",
+    "slug": "gremlin-grenade-pinball"
+  },
+  {
+    "appId": "e6f41d59-0331-4aeb-b0b5-1f01cf99d32b",
+    "title": "Shovel Kid Tycoon",
+    "slug": "shovel-kid-tycoon"
+  },
+  {
+    "appId": "a6b1f574-034a-44e7-9311-67d60169450f",
+    "title": "Spin Vector: Spawn Edition",
+    "slug": "samfa12-s-spin-vector-spawn-edition"
+  },
+  {
+    "appId": "117710ab-dc6d-497c-ab50-e44e0b41eff0",
+    "title": "Wonky Vehicle Lab",
+    "slug": "wonky-vehicle-lab"
+  },
+  {
+    "appId": "e954cac8-7585-4bc3-8aea-8336b6667011",
+    "title": "I Have a Printer",
+    "slug": "i-have-a-printer"
+  },
+  {
+    "appId": "c0aa1162-3a4c-4f6f-bbb2-08851547fd6e",
+    "title": "Simpson Desert Crossing Simulator",
+    "slug": "simpson-desert-crossing-simulator"
+  },
+  {
+    "appId": "ce78f78b-77be-4190-a51b-4d4deef4e6b3",
+    "title": "1942",
+    "slug": "1942"
+  },
+  {
+    "appId": "72285cec-beb0-47b1-9e57-3662dd9b0c77",
+    "title": "Beechwood Wastes",
+    "slug": "beechwood-wastes"
   }
 ]

@@ -84,3 +84,19 @@ test('marketplace refresh does not relabel carried KDP totals', async () => {
  const itch = cards.filter(card => card.includes('<p class="technical-label">itch.io</p>'));
  assert.ok(itch.every(card => card.includes(storefrontCardPeriod('itch', market.generatedAt))));
 });
+
+test('all approved Spawn card counts and unknown likes render without guessing', async () => {
+ const data = JSON.parse(await readFile(new URL('../data/spawn-stats.json', import.meta.url), 'utf8'));
+ const html = await readFile(new URL('../stats/index.html', import.meta.url), 'utf8');
+ const cards = [...html.matchAll(/<article class="stats-project-panel">[\s\S]*?<\/article>/g)].map(m=>m[0]).filter(c=>c.includes('>Spawn<'));
+ assert.equal(cards.length,26);
+ for(const p of data.projects) {
+   const title=p.title.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+   const card=cards.find(c=>c.includes('<h3>'+title+'</h3>'));
+   assert.ok(card,p.title);
+   for(const [label,value] of [['Plays',p.plays],['Players',p.players],['Likes',p.likes]]) {
+     assert.ok(card.includes('<dt>'+label+'</dt><dd>'+(value===null?'Not reported':new Intl.NumberFormat('en-AU').format(value))+'</dd>'),p.title+' '+label);
+   }
+ }
+ assert.ok(html.includes('excluding emulators and non-game experiences'));
+});
