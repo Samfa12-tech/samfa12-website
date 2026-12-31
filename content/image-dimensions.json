@@ -366,5 +366,109 @@
   "assets/thumbnails/game-sober-480.webp": [
     480,
     320
+  ],
+  "assets/thumbnails/sick-of-your-sh-t-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/sick-of-your-sh-t-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/explorers-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/explorers-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/i-have-a-printer-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/i-have-a-printer-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/class-clown-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/class-clown-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/b-17-flying-fortress-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/b-17-flying-fortress-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/shovel-kid-tycoon-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/shovel-kid-tycoon-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/clay-target-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/clay-target-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/simpson-desert-crossing-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/simpson-desert-crossing-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/beechwood-wastes-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/beechwood-wastes-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/maccas-chai-at-midnight-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/maccas-chai-at-midnight-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/pull-up-another-chair-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/pull-up-another-chair-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/samfa12-bookshop-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/samfa12-bookshop-spawn-960.webp": [
+    960,
+    504
+  ],
+  "assets/thumbnails/spawn-7-bench-spawn-480.webp": [
+    480,
+    252
+  ],
+  "assets/thumbnails/spawn-7-bench-spawn-960.webp": [
+    960,
+    504
   ]
 }

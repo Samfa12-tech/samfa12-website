@@ -55,3 +55,7 @@ The public Spawn page confirms the released game, free browser play, and the Nov
 ## 1942 (2026-12-24)
 
 The public Spawn listing confirms the released game, free browser play and 2026-12-19 release date. The owner supplied 1942-launch-kit.zip, including the cover, banner and gameplay clips. Two stills from the supplied landscape clips at 4 seconds are published as WebP variants. No real-device performance claim or separately hosted game is made.
+
+## Spawn catalogue refresh (2026-12-31)
+
+Official public Spawn pages identify the new original titles and their published share artwork. Existing cross-platform games retain their native/itch/Wavedash builds, and distinct Spawn editions receive separate actions. Interactive music experiences remain separate from album releases. No emulator/ROM listings, unlisted drafts, player-library titles or private analytics are added; no gameplay performance claims. Source-review dates are not release dates.

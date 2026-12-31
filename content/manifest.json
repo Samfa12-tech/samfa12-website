@@ -68,10 +68,11 @@
       "officialSources": [
         "https://samfa12.itch.io/the-last-guard",
         "https://wavedash.com/games/the-last-guard",
-        "https://www.spawn.co/@samfa12/samfa12-s-the-last-guard-spawn-edition"
+        "https://www.spawn.co/@samfa12/samfa12-s-the-last-guard-spawn-edition",
+        "https://www.spawn.co/@samfa12/the-last-guard-spawn-7-edition-2"
       ],
       "notes": "Cross-link Briarhold as the catalogue describes a spiritual-sequel relationship; verify public wording.",
-      "pageModified": "2026-11-13"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "game-the-last-guard-2",
@@ -113,7 +114,7 @@
         "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play"
       ],
       "notes": "Preserve experimental/tech-demo limitations and platform requirements. Do not market unverified hardware compatibility.",
-      "pageModified": "2026-12-25"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "game-bug-swarm",
@@ -148,10 +149,11 @@
       "officialSources": [
         "https://samfa12.com/apps/what-would-win/",
         "https://github.com/Samfa12-tech/What-Would-Win",
-        "https://www.spawn.co/mods/what-would-win"
+        "https://www.spawn.co/mods/what-would-win",
+        "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator"
       ],
       "notes": "Cross-listed in Games but one entity and one marketing page. Leave the generated app, manifest, service worker, legal notices, assets and share URLs unchanged. Explain simulation assumptions, not scientific predictive accuracy.",
-      "pageModified": "2026-11-24"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "app-pocket-chordsmith",
@@ -309,7 +311,7 @@
         "https://www.spawn.co/@samfa12/gremlin-grenade-pinball"
       ],
       "notes": "",
-      "pageModified": "2026-11-27"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "game-wonky-vehicle-lab",
@@ -318,10 +320,11 @@
       "path": "/games/wonky-vehicle-lab/",
       "action": "create",
       "officialSources": [
-        "https://samfa12.itch.io/wonky-vehicle-lab"
+        "https://samfa12.itch.io/wonky-vehicle-lab",
+        "https://www.spawn.co/@samfa12/wonky-vehicle-lab"
       ],
       "notes": "",
-      "pageModified": "2026-11-11"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "book-toknight",
@@ -434,7 +437,7 @@
         "https://www.spawn.co/@samfa12/samfa12-s-spin-vector-spawn-edition"
       ],
       "notes": "Itch sampled text has an old closed-testing line despite a live Google Play listing and a launch devlog. Resolve by source date and platform, not blind copying.",
-      "pageModified": "2026-12-25"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "app-pocket-dj",
@@ -636,10 +639,11 @@
       "officialSources": [
         "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE",
         "https://www.spawn.co/@samfa12/billions-of-years-interactive-music-video?c=15qqml4",
-        "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play"
+        "https://www.spawn.co/@samfa12/permission-to-fall-interactive-music-video/play",
+        "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
       ],
       "notes": "The Spotify album and the interactive videos for its title track and Permission to Fall share this Music page.",
-      "pageModified": "2026-12-14"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "music-tower-defense-pack-ost",
@@ -712,7 +716,7 @@
         "https://wavedash.com/games/reef-sweep"
       ],
       "notes": "Owner-supplied playable browser prototype with landscape touch feel approved after physical Android Chrome play. The implemented update is 0.2.0-preview.3; its local High shadow build has owner approval. Keep in development status and do not infer a public release date or third-party storefront. High-only depth-map shadows, saved/reapplied High quality, compact mobile footer, fullscreen control, portrait layout without forced pause, and Backbone One mapping/calibration are implemented and covered by automated Chromium validation; the USB Backbone controls have owner approval in Windows Chrome; physical acceptance of revised portrait and fullscreen behavior remains outstanding. iPhone/Safari compatibility, sustained performance and full natural-campaign acceptance remain outstanding. Game artwork remains procedural prototype art. The v0.3.0-preview.1 update adds three authored sites, per-site recovery across productive completed visits, animated wildlife and arms, and a wrist computer with optional HUD air/time. Its exact distribution passed source/package and Chromium gameplay/render checks. Publication was explicitly authorized on 2026-10-14; physical phone/controller acceptance of the new watch/sites, sustained performance and natural campaign pacing remain unverified. The v0.4.0-preview.1 campaign update is a review candidate only: canonical source, correctness regressions, research gating, early reward/service rebalance, tutorial, events, recognition, Passage route, optional boats and shared disabled start analytics. Browser fixtures and short paired laptop GPU evidence are retained; physical acceptance and natural pacing remain manual. Do not infer publication from this review. Expedition candidate v0.5.0-preview.1 adds boat navigation, Blender skiff, touch fixes, mesh-continuous catches, size-aware economics, keepsakes, preparation/recipes and treatment. User authorized publication on 2026-10-15 after quality review; this local candidate still requires parent review. Physical phone acceptance is not claimed. Sam authorized publication of the combined 0.5.0-preview.3 audio, original Blender crew/water-entry and anatomical lionfish defensive-display update to samfa12.com and the existing Wavedash game on 2026-10-17. The local candidate passed 198 tests, 8 package checks and 76 muted browser assertions, including actual per-fish GPU colour/depth binding. Existing damage/save rules remain. Physical-phone/thermal acceptance and dedicated human Reef listening are not claimed. Sam confirmed the local audio, dive animation/transition and lionfish near display, then confirmed the corrected driving camera on 2026-10-17. Candidate 63d06883e6aae98146c092e8ea552859c359691e passed 201 tests, typecheck, 8 package checks and 26 additional camera browser checks. The tested preview.3 payload is frozen for the authorized release to both hosts. Physical-device/thermal certification remains unclaimed. Sam confirmed the full campaign is published on Wavedash on 2026-10-28; the early website demo remains separate. Cross-device recovery is not verified.",
-      "pageModified": "2026-12-12"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "game-chrome-coalition",
@@ -723,10 +727,10 @@
       "officialSources": [
         "https://wavedash.com/games/chrome-coalition",
         "https://samfa12.com/games/chrome-coalition-warlords/",
-        "https://www.spawn.co/@samfa12/samfa12-s-chrome-coalition-spawn-edition"
+        "https://www.spawn.co/@samfa12/chrome-coalition"
       ],
       "notes": "Preserve the existing landing-page URL and cover. The public Wavedash early build was independently opened at its rendered menu on 2026-11-10. Invite online testing and feedback; do not imply finished-game status or verified cross-device progression.",
-      "pageModified": "2026-11-13"
+      "pageModified": "2026-12-31"
     },
     {
       "id": "game-red-line",
@@ -765,6 +769,162 @@
       ],
       "notes": "Standalone Samfa12 Spawn browser game. Official public listing released 2026-12-19. Artwork and gameplay stills from creator-provided launch kit.",
       "pageModified": "2026-12-25"
+    },
+    {
+      "id": "game-sick-of-your-sh-t",
+      "category": "Games",
+      "title": "Sick of Your Sh*t",
+      "path": "/games/sick-of-your-sh-t/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-explorers",
+      "category": "Games",
+      "title": "Explorers",
+      "path": "/games/explorers/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/explorers"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-i-have-a-printer",
+      "category": "Games",
+      "title": "I Have a Printer",
+      "path": "/games/i-have-a-printer/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/i-have-a-printer"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-class-clown",
+      "category": "Games",
+      "title": "Class Clown",
+      "path": "/games/class-clown/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/class-clown"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-b-17-flying-fortress",
+      "category": "Games",
+      "title": "B-17: Flying Fortress",
+      "path": "/games/b-17-flying-fortress/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/b-17-flying-fortress"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-shovel-kid-tycoon",
+      "category": "Games",
+      "title": "Shovel Kid Tycoon",
+      "path": "/games/shovel-kid-tycoon/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/shovel-kid-tycoon"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-clay-target",
+      "category": "Games",
+      "title": "Clay & Target: Competition Shooting Simulator",
+      "path": "/games/clay-target/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/clay-target-competition-shooting-simulator"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-simpson-desert-crossing",
+      "category": "Games",
+      "title": "Simpson Desert Crossing Simulator",
+      "path": "/games/simpson-desert-crossing/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/simpson-desert-crossing-simulator"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "game-beechwood-wastes",
+      "category": "Games",
+      "title": "Beechwood Wastes",
+      "path": "/games/beechwood-wastes/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/beechwood-wastes"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "music-maccas-chai-at-midnight",
+      "category": "Music",
+      "title": "Macca’s Chai at Midnight",
+      "path": "/music/maccas-chai-at-midnight/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "music-pull-up-another-chair",
+      "category": "Music",
+      "title": "Pull Up Another Chair – Merry Xmas",
+      "path": "/music/pull-up-another-chair/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/pull-up-another-chair-merry-xmas"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "app-samfa12-bookshop",
+      "category": "Apps & Tools",
+      "title": "Samfa12’s Bookshop",
+      "path": "/tools/samfa12-bookshop/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/samfa12-s-bookshop"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
+    },
+    {
+      "id": "app-spawn-7-bench",
+      "category": "Apps & Tools",
+      "title": "Spawn 7 Bench",
+      "path": "/tools/spawn-7-bench/",
+      "action": "create",
+      "officialSources": [
+        "https://www.spawn.co/@samfa12/spawn-7-bench"
+      ],
+      "notes": "Public Spawn listing reviewed; cover derived from official share artwork. No performance or exact release-date claim.",
+      "pageModified": "2026-12-31"
     }
   ],
   "directories": [

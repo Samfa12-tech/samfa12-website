@@ -1,15 +1,15 @@
 [
   {
     "route": "/",
-    "pageModified": "2026-12-14"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/games/",
-    "pageModified": "2026-12-24"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/games/chrome-coalition-warlords/",
-    "pageModified": "2026-11-13"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/games/bug-swarm/",
@@ -29,7 +29,7 @@
   },
   {
     "route": "/books/",
-    "pageModified": "2026-12-12"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/pocket-audio/",
@@ -37,7 +37,7 @@
   },
   {
     "route": "/apps/",
-    "pageModified": "2026-11-14"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/stats/",
@@ -49,7 +49,7 @@
   },
   {
     "route": "/music/",
-    "pageModified": "2026-12-14"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/links/",
@@ -81,7 +81,7 @@
   },
   {
     "route": "/updates/",
-    "pageModified": "2026-12-25"
+    "pageModified": "2026-12-31"
   },
   {
     "route": "/reef-for-good/",

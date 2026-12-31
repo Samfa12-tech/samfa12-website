@@ -247,6 +247,10 @@
       {
         "label": "Play Spawn edition",
         "url": "https://www.spawn.co/@samfa12/samfa12-s-the-last-guard-spawn-edition"
+      },
+      {
+        "label": "Play Spawn 7 edition",
+        "url": "https://www.spawn.co/@samfa12/the-last-guard-spawn-7-edition-2"
       }
     ],
     "sortOrder": 2.1,
@@ -343,7 +347,7 @@
     "category": "Games",
     "type": "Tech demo",
     "status": "Version 1.7 · Experimental",
-    "description": "A native hardware-ray-tracing action showcase for Windows and Android. Version 1.7 adds denser forest surroundings, staged combat and healing, save slots and community benchmark sharing.",
+    "description": "Explore the active browser teaser on Spawn, or download the paused native ray-tracing tech demo for Windows and Android.",
     "tags": [
       "Game",
       "Tech Demo",
@@ -387,8 +391,8 @@
     "detailUrl": "/games/the-horde/",
     "cardLinks": [
       {
-        "label": "Download on itch.io",
-        "url": "https://samfa12.itch.io/the-horde"
+        "label": "Play the teaser on Spawn",
+        "url": "https://www.spawn.co/@samfa12/the-horde-playable-teaser/play"
       },
       {
         "label": "Source on GitHub",
@@ -502,6 +506,10 @@
       {
         "label": "Source on GitHub",
         "url": "https://github.com/Samfa12-tech/What-Would-Win"
+      },
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator"
       }
     ],
     "sortOrder": 3.75,
@@ -887,6 +895,10 @@
       {
         "url": "https://samfa12.itch.io/gremlin-grenade-pinball",
         "label": "Play on itch.io"
+      },
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/gremlin-grenade-pinball"
       }
     ],
     "sortOrder": 10,
@@ -912,6 +924,10 @@
       {
         "url": "https://samfa12.itch.io/wonky-vehicle-lab",
         "label": "Play on itch.io"
+      },
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/wonky-vehicle-lab"
       }
     ],
     "sortOrder": 11,
@@ -1755,7 +1771,7 @@
     "category": "Music",
     "type": "Album",
     "status": "Published",
-    "description": "Play interactive music videos for Billions of Years and Permission to Fall on Spawn, or stream the album on Spotify.",
+    "description": "Play interactive music videos for Billions of Years, Permission to Fall and Macca’s Chai at Midnight, or stream the album on Spotify.",
     "tags": [
       "Music",
       "Album"
@@ -1773,6 +1789,10 @@
       {
         "label": "Listen on Spotify",
         "url": "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE"
+      },
+      {
+        "label": "Play Macca’s Chai at Midnight",
+        "url": "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
       }
     ],
     "thumbnail": "assets/thumbnails/billions-of-years-1f8c2a.webp",
@@ -2211,7 +2231,7 @@
       },
       {
         "label": "Play Spawn edition",
-        "url": "https://www.spawn.co/@samfa12/samfa12-s-chrome-coalition-spawn-edition"
+        "url": "https://www.spawn.co/@samfa12/chrome-coalition"
       }
     ],
     "engine": "Three.js"
@@ -2319,6 +2339,528 @@
       {
         "label": "Play on Spawn",
         "url": "https://www.spawn.co/@samfa12/1942/play"
+      }
+    ]
+  },
+  {
+    "id": "game-sick-of-your-sh-t",
+    "title": "Sick of Your Sh*t",
+    "category": "Games",
+    "type": "Browser action comedy",
+    "status": "Published on Spawn",
+    "description": "Quit your diner job after one pickle too many and take on ten levels of everyday annoyances.",
+    "tags": [
+      "Action",
+      "Comedy",
+      "Arcade",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 0.21,
+    "thumbnail": "assets/thumbnails/sick-of-your-sh-t-spawn-960.webp",
+    "thumbnailAlt": "Sick of Your Sh*t official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/sick-of-your-sh-t-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/sick-of-your-sh-t-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/sick-of-your-sh-t/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+      }
+    ]
+  },
+  {
+    "id": "game-explorers",
+    "title": "Explorers",
+    "category": "Games",
+    "type": "Exploration adventure",
+    "status": "Published on Spawn",
+    "description": "Follow mysterious signals, photograph cryptids and fill your explorer passport across a playable Earth.",
+    "tags": [
+      "Exploration",
+      "Adventure",
+      "Earth",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 0.25,
+    "thumbnail": "assets/thumbnails/explorers-spawn-960.webp",
+    "thumbnailAlt": "Explorers official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/explorers-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/explorers-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/explorers/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/explorers"
+      }
+    ]
+  },
+  {
+    "id": "game-i-have-a-printer",
+    "title": "I Have a Printer",
+    "category": "Games",
+    "type": "Retro simulation",
+    "status": "Published on Spawn",
+    "description": "Sit in a late-eighties home office, type a message and watch an 80-column, nine-pin dot-matrix printer bring it to paper.",
+    "tags": [
+      "Simulation",
+      "Retro",
+      "Sandbox",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 0.26,
+    "thumbnail": "assets/thumbnails/i-have-a-printer-spawn-960.webp",
+    "thumbnailAlt": "I Have a Printer official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/i-have-a-printer-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/i-have-a-printer-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/i-have-a-printer/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/i-have-a-printer"
+      }
+    ]
+  },
+  {
+    "id": "game-class-clown",
+    "title": "Class Clown",
+    "category": "Games",
+    "type": "Comedy game",
+    "status": "Published on Spawn",
+    "description": "Pull classroom pranks, make your classmates laugh and try not to catch the teacher’s attention.",
+    "tags": [
+      "Comedy",
+      "Stealth",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.1,
+    "thumbnail": "assets/thumbnails/class-clown-spawn-960.webp",
+    "thumbnailAlt": "Class Clown official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/class-clown-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/class-clown-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/class-clown/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/class-clown"
+      }
+    ]
+  },
+  {
+    "id": "game-b-17-flying-fortress",
+    "title": "B-17: Flying Fortress",
+    "category": "Games",
+    "type": "Co-op flight game",
+    "status": "Published on Spawn",
+    "description": "Crew a B-17 with friends in a cooperative aerial adventure.",
+    "tags": [
+      "Co-op",
+      "Flight",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.2,
+    "thumbnail": "assets/thumbnails/b-17-flying-fortress-spawn-960.webp",
+    "thumbnailAlt": "B-17: Flying Fortress official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/b-17-flying-fortress-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/b-17-flying-fortress-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/b-17-flying-fortress/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/b-17-flying-fortress"
+      }
+    ]
+  },
+  {
+    "id": "game-shovel-kid-tycoon",
+    "title": "Shovel Kid Tycoon",
+    "category": "Games",
+    "type": "First-person tycoon",
+    "status": "Published on Spawn",
+    "description": "Shovel snow, rake leaves and mow lawns around Maple Court as the seasons change.",
+    "tags": [
+      "Tycoon",
+      "Co-op",
+      "Simulation",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.3,
+    "thumbnail": "assets/thumbnails/shovel-kid-tycoon-spawn-960.webp",
+    "thumbnailAlt": "Shovel Kid Tycoon official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/shovel-kid-tycoon-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/shovel-kid-tycoon-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/shovel-kid-tycoon/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/shovel-kid-tycoon"
+      }
+    ]
+  },
+  {
+    "id": "game-clay-target",
+    "title": "Clay & Target: Competition Shooting Simulator",
+    "category": "Games",
+    "type": "Sport simulation",
+    "status": "Published on Spawn",
+    "description": "Try virtual clay and target competitions and compare your scores on online leaderboards.",
+    "tags": [
+      "Sport",
+      "Simulation",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.4,
+    "thumbnail": "assets/thumbnails/clay-target-spawn-960.webp",
+    "thumbnailAlt": "Clay & Target: Competition Shooting Simulator official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/clay-target-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/clay-target-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/clay-target/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/clay-target-competition-shooting-simulator"
+      }
+    ]
+  },
+  {
+    "id": "game-simpson-desert-crossing",
+    "title": "Simpson Desert Crossing Simulator",
+    "category": "Games",
+    "type": "Exploration simulation",
+    "status": "Published on Spawn",
+    "description": "Plan a virtual Simpson Desert crossing from Birdsville, pick a vehicle and explore the dunes with friends.",
+    "tags": [
+      "Simulation",
+      "Exploration",
+      "Earth",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.5,
+    "thumbnail": "assets/thumbnails/simpson-desert-crossing-spawn-960.webp",
+    "thumbnailAlt": "Simpson Desert Crossing Simulator official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/simpson-desert-crossing-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/simpson-desert-crossing-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/simpson-desert-crossing/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/simpson-desert-crossing-simulator"
+      }
+    ]
+  },
+  {
+    "id": "game-beechwood-wastes",
+    "title": "Beechwood Wastes",
+    "category": "Games",
+    "type": "Fictional sandbox",
+    "status": "Published on Spawn",
+    "description": "Explore an absurd post-apocalyptic version of Beechwood, with rival crews, a flying cow and a power-grid showdown.",
+    "tags": [
+      "Sandbox",
+      "Comedy",
+      "Earth",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 18.6,
+    "thumbnail": "assets/thumbnails/beechwood-wastes-spawn-960.webp",
+    "thumbnailAlt": "Beechwood Wastes official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/beechwood-wastes-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/beechwood-wastes-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/games/beechwood-wastes/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play on Spawn",
+        "url": "https://www.spawn.co/@samfa12/beechwood-wastes"
+      }
+    ]
+  },
+  {
+    "id": "music-maccas-chai-at-midnight",
+    "title": "Macca’s Chai at Midnight",
+    "category": "Music",
+    "type": "Immersive music video",
+    "status": "Published on Spawn",
+    "description": "Revisit a memory from Broken Hill: two people under a sky full of stars, with chai in hand.",
+    "tags": [
+      "Music",
+      "Interactive video",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 30.1,
+    "thumbnail": "assets/thumbnails/maccas-chai-at-midnight-spawn-960.webp",
+    "thumbnailAlt": "Macca’s Chai at Midnight official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/maccas-chai-at-midnight-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/maccas-chai-at-midnight-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/music/maccas-chai-at-midnight/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Play immersive video",
+        "url": "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+      },
+      {
+        "label": "Explore Billions of Years",
+        "url": "/music/billions-of-years/"
+      }
+    ]
+  },
+  {
+    "id": "music-pull-up-another-chair",
+    "title": "Pull Up Another Chair – Merry Xmas",
+    "category": "Music",
+    "type": "Interactive music film",
+    "status": "Published on Spawn",
+    "description": "A Christmas lyric film about belonging around the world, then explore the places featured in the video.",
+    "tags": [
+      "Music",
+      "Christmas",
+      "Earth",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 30.2,
+    "thumbnail": "assets/thumbnails/pull-up-another-chair-spawn-960.webp",
+    "thumbnailAlt": "Pull Up Another Chair – Merry Xmas official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/pull-up-another-chair-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/pull-up-another-chair-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/music/pull-up-another-chair/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Watch on Spawn",
+        "url": "https://www.spawn.co/@samfa12/pull-up-another-chair-merry-xmas"
+      }
+    ]
+  },
+  {
+    "id": "app-samfa12-bookshop",
+    "title": "Samfa12’s Bookshop",
+    "category": "Apps & Tools",
+    "type": "Interactive bookshop",
+    "status": "Published on Spawn",
+    "description": "Visit a cosy bookshop at dusk, sit beside the fire and browse sample chapters of Samfa12’s novels.",
+    "tags": [
+      "Books",
+      "Interactive experience",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 19.1,
+    "thumbnail": "assets/thumbnails/samfa12-bookshop-spawn-960.webp",
+    "thumbnailAlt": "Samfa12’s Bookshop official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/samfa12-bookshop-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/samfa12-bookshop-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/tools/samfa12-bookshop/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Visit on Spawn",
+        "url": "https://www.spawn.co/@samfa12/samfa12-s-bookshop"
+      }
+    ],
+    "catalogues": [
+      "Books"
+    ]
+  },
+  {
+    "id": "app-spawn-7-bench",
+    "title": "Spawn 7 Bench",
+    "category": "Apps & Tools",
+    "type": "Browser benchmark",
+    "status": "Published on Spawn",
+    "description": "Explore a series of real-time graphics and CPU workloads to see how your device handles Spawn 7.",
+    "tags": [
+      "Benchmark",
+      "Graphics",
+      "Experimental",
+      "Spawn",
+      "Samfa12"
+    ],
+    "featured": false,
+    "sortOrder": 19.2,
+    "thumbnail": "assets/thumbnails/spawn-7-bench-spawn-960.webp",
+    "thumbnailAlt": "Spawn 7 Bench official Spawn share artwork",
+    "thumbnailWidth": 960,
+    "thumbnailHeight": 504,
+    "thumbnailVariants": [
+      {
+        "path": "assets/thumbnails/spawn-7-bench-spawn-480.webp",
+        "width": 480
+      },
+      {
+        "path": "assets/thumbnails/spawn-7-bench-spawn-960.webp",
+        "width": 960
+      }
+    ],
+    "imageFit": "cover",
+    "detailUrl": "/tools/spawn-7-bench/",
+    "browserPlayable": true,
+    "links": [
+      {
+        "label": "Run on Spawn",
+        "url": "https://www.spawn.co/@samfa12/spawn-7-bench"
       }
     ]
   }

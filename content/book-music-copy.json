@@ -369,8 +369,15 @@
       {
         "heading": "Play the game adaptation",
         "text": "Sober is also a twelve-chapter narrative adventure on Spawn. Play both perspectives in the game adaptation of the novel.",
-        "links": [{ "label": "Explore the Sober game", "url": "/games/sober/" }],
-        "sources": ["https://www.spawn.co/@samfa12/sober"]
+        "links": [
+          {
+            "label": "Explore the Sober game",
+            "url": "/games/sober/"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/sober"
+        ]
       },
       {
         "heading": "Two lives moving forward",
@@ -424,7 +431,11 @@
       "game-drink",
       "music-drink-ost"
     ],
-    "relatedLabels": {"game-sober": "Play the Sober game adaptation", "game-drink": "Play Drink, the earlier game", "music-drink-ost": "Listen to the Drink original soundtrack"},
+    "relatedLabels": {
+      "game-sober": "Play the Sober game adaptation",
+      "game-drink": "Play Drink, the earlier game",
+      "music-drink-ost": "Listen to the Drink original soundtrack"
+    },
     "authorCredit": "Samfa12"
   },
   "music-drink-ost": {
@@ -503,6 +514,19 @@
         "sources": [
           "https://open.spotify.com/album/5VdeivtOdHyPniSFIBlTEE"
         ]
+      },
+      {
+        "heading": "Macca’s Chai at Midnight immersive music video",
+        "text": "Return to a star-lit memory of Broken Hill in the interactive video. This is the same album track, reimagined in Spawn.",
+        "links": [
+          {
+            "label": "Play Macca’s Chai at Midnight",
+            "url": "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+        ]
       }
     ],
     "faqs": [
@@ -528,8 +552,11 @@
         ]
       }
     ],
-    "relatedIds": [],
-    "metaDescription": "Play the Billions of Years and Permission to Fall interactive music videos on Spawn, or listen to Samfa12’s ten-track album on Spotify."
+    "relatedIds": [
+      "music-maccas-chai-at-midnight",
+      "music-pull-up-another-chair"
+    ],
+    "metaDescription": "Explore three interactive music videos on Spawn or stream Samfa12’s Billions of Years album on Spotify."
   },
   "music-tower-defense-pack-ost": {
     "intro": "Samfa12's Tower Defense Pack brings together 19 tracks, including music named for Ship Blockade, Bug Maze TD, Coop Guard TD and Library Lockdown TD, plus the pack's menu track.",
@@ -641,7 +668,9 @@
     "relatedIds": [
       "game-dust-on-the-river"
     ],
-    "relatedLabels": {"game-dust-on-the-river": "Play the separate Dust on the River game"},
+    "relatedLabels": {
+      "game-dust-on-the-river": "Play the separate Dust on the River game"
+    },
     "authorCredit": "Samfa 12"
   },
   "book-the-wall-that-lied": {
@@ -673,8 +702,8 @@
         ]
       },
       {
-      "question": "Where can I get the Kindle edition?",
-      "answer": "View the Kindle edition on Amazon Australia for current purchase information.",
+        "question": "Where can I get the Kindle edition?",
+        "answer": "View the Kindle edition on Amazon Australia for current purchase information.",
         "sources": [
           "https://www.amazon.com.au/dp/B0H6VJ4VG1"
         ]
@@ -800,6 +829,67 @@
           "https://samfa12.com/books/the-bell-in-the-mist/the-bell-in-the-mist.pdf"
         ]
       }
+    ]
+  },
+  "music-maccas-chai-at-midnight": {
+    "seoTitle": "Macca’s Chai at Midnight | Interactive music video",
+    "intro": "Revisit a memory from Broken Hill: two people under a sky full of stars, with chai in hand.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "An interactive visual interpretation of the track from Billions of Years, inspired by Sam’s early years in Broken Hill. Play the experience on Spawn or explore the album.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "music-billions-of-years"
+    ],
+    "updates": [
+      {
+        "id": "music-maccas-chai-at-midnight-catalogue-refresh",
+        "kind": "announcement",
+        "date": "2026-12-31",
+        "dateMeaning": "Date of Samfa12.com catalogue update, not original release date",
+        "title": "Macca’s Chai at Midnight immersive video",
+        "summary": "Revisit Broken Hill under the stars in an interactive music video from Billions of Years.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video"
+        ]
+      }
+    ]
+  },
+  "music-pull-up-another-chair": {
+    "seoTitle": "Pull Up Another Chair – Merry Xmas | Interactive music video",
+    "intro": "A Christmas lyric film about belonging around the world, then explore the places featured in the video.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Watch the film and explore scenes in Beechwood, Montréal, George Town, Nairobi and Valparaíso on Spawn’s Earth.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/pull-up-another-chair-merry-xmas"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/pull-up-another-chair-merry-xmas"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "music-maccas-chai-at-midnight",
+      "music-billions-of-years"
     ]
   }
 }

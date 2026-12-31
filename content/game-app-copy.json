@@ -329,6 +329,19 @@
         "sources": [
           "https://www.spawn.co/@samfa12/samfa12-s-the-last-guard-spawn-edition"
         ]
+      },
+      {
+        "heading": "Spawn 7 edition",
+        "text": "A separate Spawn 7 take on the fortress-wall defence. The original Spawn edition, itch.io and Wavedash versions remain available.",
+        "links": [
+          {
+            "label": "Play Spawn 7 edition",
+            "url": "https://www.spawn.co/@samfa12/the-last-guard-spawn-7-edition-2"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/the-last-guard-spawn-7-edition-2"
+        ]
       }
     ],
     "faqs": [
@@ -389,7 +402,8 @@
     ],
     "relatedIds": [
       "game-briarhold",
-      "game-gremlin-grenade-pinball"
+      "game-gremlin-grenade-pinball",
+      "game-the-last-guard-2"
     ],
     "relatedLabels": {
       "game-briarhold": "Explore Briarhold action-defence and co-op testing",
@@ -711,6 +725,19 @@
         "sources": [
           "https://www.spawn.co/mods/what-would-win",
           "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator?c=tseah"
+        ]
+      },
+      {
+        "heading": "Spawn edition",
+        "text": "Try the separate creature battle experience on Spawn. The original simulator and its documented assumptions remain available above.",
+        "links": [
+          {
+            "label": "Play on Spawn",
+            "url": "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator"
         ]
       }
     ],
@@ -1277,6 +1304,19 @@
         "sources": [
           "https://samfa12.itch.io/gremlin-grenade-pinball"
         ]
+      },
+      {
+        "heading": "Spawn edition",
+        "text": "Flip a grenade pinball into the oncoming gremlins in the Spawn edition. The original itch.io prototype is still available.",
+        "links": [
+          {
+            "label": "Play on Spawn",
+            "url": "https://www.spawn.co/@samfa12/gremlin-grenade-pinball"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/gremlin-grenade-pinball"
+        ]
       }
     ],
     "faqs": [
@@ -1305,6 +1345,19 @@
         "text": "This is a prototype. Earlier player feedback identified poor mobile scaling, and current mobile usability still needs checking.",
         "sources": [
           "https://samfa12.itch.io/wonky-vehicle-lab"
+        ]
+      },
+      {
+        "heading": "Spawn edition",
+        "text": "Build a contraption and send it over the hills in the published Spawn edition. The itch.io prototype remains a separate build.",
+        "links": [
+          {
+            "label": "Play on Spawn",
+            "url": "https://www.spawn.co/@samfa12/wonky-vehicle-lab"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@samfa12/wonky-vehicle-lab"
         ]
       }
     ],
@@ -1522,6 +1575,9 @@
           "https://play.google.com/store/apps/details?id=com.samsmall.spinvector"
         ]
       }
+    ],
+    "relatedIds": [
+      "game-reef-sweep"
     ]
   },
   "game-mandible-wars": {
@@ -2390,7 +2446,8 @@
       }
     ],
     "relatedIds": [
-      "app-pocket-chordsmith"
+      "app-pocket-chordsmith",
+      "game-spin-vector"
     ],
     "relatedLabels": {
       "app-pocket-chordsmith": "Explore Pocket Chordsmith, used to create the score"
@@ -2531,7 +2588,7 @@
         "heading": "Spawn edition",
         "text": "A separate Spawn edition is also available to play in your browser. Its features and updates may differ from the other editions linked here.",
         "sources": [
-          "https://www.spawn.co/@samfa12/samfa12-s-chrome-coalition-spawn-edition"
+          "https://www.spawn.co/@samfa12/chrome-coalition"
         ]
       }
     ],
@@ -2870,6 +2927,289 @@
           "https://www.spawn.co/@samfa12/1942/play"
         ]
       }
+    ]
+  },
+  "game-sick-of-your-sh-t": {
+    "seoTitle": "Sick of Your Sh*t | On Spawn",
+    "intro": "Quit your diner job after one pickle too many and take on ten levels of everyday annoyances.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "A comic arcade romp through the little frustrations of everyday life. The diner is only the beginning.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-class-clown",
+      "game-i-have-a-printer"
+    ],
+    "updates": [
+      {
+        "id": "game-sick-of-your-sh-t-catalogue-refresh",
+        "kind": "announcement",
+        "date": "2026-12-31",
+        "dateMeaning": "Date of Samfa12.com catalogue update, not original release date",
+        "title": "Sick of Your Sh*t joins the catalogue",
+        "summary": "A comic action game about everyday annoyances, playable on Spawn.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+        ]
+      }
+    ]
+  },
+  "game-explorers": {
+    "seoTitle": "Explorers | On Spawn",
+    "intro": "Follow mysterious signals, photograph cryptids and fill your explorer passport across a playable Earth.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Track six creatures using your detector, explore by 4WD and travel as far as the Moon. An exploration experience built as a mod of Spawn’s Earth.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/explorers"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/explorers"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-simpson-desert-crossing",
+      "game-long-noon"
+    ]
+  },
+  "game-i-have-a-printer": {
+    "seoTitle": "I Have a Printer | On Spawn",
+    "intro": "Sit in a late-eighties home office, type a message and watch an 80-column, nine-pin dot-matrix printer bring it to paper.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "A deliberately small, tactile retro-computing experiment: old-school printing, paper movement and mechanical sounds rather than a race against a score.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/i-have-a-printer"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/i-have-a-printer"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-wonky-vehicle-lab"
+    ]
+  },
+  "game-class-clown": {
+    "seoTitle": "Class Clown | On Spawn",
+    "intro": "Pull classroom pranks, make your classmates laugh and try not to catch the teacher’s attention.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "A mischievous timing game about getting laughs without being caught.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/class-clown"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/class-clown"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-sick-of-your-sh-t"
+    ]
+  },
+  "game-b-17-flying-fortress": {
+    "seoTitle": "B-17: Flying Fortress | On Spawn",
+    "intro": "Crew a B-17 with friends in a cooperative aerial adventure.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Work together aboard the aircraft through an arcade-style wartime sortie.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/b-17-flying-fortress"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/b-17-flying-fortress"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-1942"
+    ]
+  },
+  "game-shovel-kid-tycoon": {
+    "seoTitle": "Shovel Kid Tycoon | On Spawn",
+    "intro": "Shovel snow, rake leaves and mow lawns around Maple Court as the seasons change.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Save for a console, then grow your neighbourhood business by hiring helpers. Play cooperatively or tackle the chores from a first-person perspective.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/shovel-kid-tycoon"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/shovel-kid-tycoon"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-possum-cafe"
+    ]
+  },
+  "game-clay-target": {
+    "seoTitle": "Clay & Target: Competition Shooting Simulator | On Spawn",
+    "intro": "Try virtual clay and target competitions and compare your scores on online leaderboards.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "A sporting clay-target experience for browsers.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/clay-target-competition-shooting-simulator"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/clay-target-competition-shooting-simulator"
+        ]
+      },
+      {
+        "heading": "Community creations",
+        "text": "Spawn creator @clayman made Les Lacets du Bois, a wooded sporting-clays course featuring five clearings and 25 targets, as a mod of Clay & Target.",
+        "links": [
+          {
+            "label": "Explore Les Lacets du Bois by @clayman",
+            "url": "https://www.spawn.co/@clayman/les-lacets-du-bois"
+          }
+        ],
+        "sources": [
+          "https://www.spawn.co/@clayman/les-lacets-du-bois"
+        ]
+      }
+    ],
+    "relatedIds": []
+  },
+  "game-simpson-desert-crossing": {
+    "seoTitle": "Simpson Desert Crossing Simulator | On Spawn",
+    "intro": "Plan a virtual Simpson Desert crossing from Birdsville, pick a vehicle and explore the dunes with friends.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Choose a route, manage your supplies and experience the desert by day or night. This is a virtual Earth experience, not a real-world route planner.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/simpson-desert-crossing-simulator"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/simpson-desert-crossing-simulator"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-explorers",
+      "game-long-noon"
+    ]
+  },
+  "game-beechwood-wastes": {
+    "seoTitle": "Beechwood Wastes | On Spawn",
+    "intro": "Explore an absurd post-apocalyptic version of Beechwood, with rival crews, a flying cow and a power-grid showdown.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "A fictional Earth sandbox with a What Would Win-style finale.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/beechwood-wastes"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/beechwood-wastes"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "app-what-would-win"
+    ]
+  },
+  "app-samfa12-bookshop": {
+    "seoTitle": "Samfa12’s Bookshop | On Spawn",
+    "intro": "Visit a cosy bookshop at dusk, sit beside the fire and browse sample chapters of Samfa12’s novels.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "An immersive companion to the book catalogue, with free first-chapter reading inside Spawn.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/samfa12-s-bookshop"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/samfa12-s-bookshop"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "book-toknight",
+      "book-what-we-save",
+      "book-dust-on-the-river"
+    ]
+  },
+  "app-spawn-7-bench": {
+    "seoTitle": "Spawn 7 Bench | On Spawn",
+    "intro": "Explore a series of real-time graphics and CPU workloads to see how your device handles Spawn 7.",
+    "details": [
+      {
+        "heading": "Explore the experience",
+        "text": "Run the benchmark in your browser, including the flooded night-canyon scene. Results depend on hardware and settings; no performance rating is claimed here.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/spawn-7-bench"
+        ]
+      },
+      {
+        "heading": "Open on Spawn",
+        "text": "Use the link above to open the public Spawn listing and play in your browser.",
+        "sources": [
+          "https://www.spawn.co/@samfa12/spawn-7-bench"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "game-the-horde"
     ]
   }
 }

@@ -2,14 +2,14 @@
   "version": 1,
   "site": "https://samfa12.com",
   "summary": {
-    "htmlPages": 87,
-    "indexableRoutes": 81,
-    "sitemapRoutes": 81,
+    "htmlPages": 100,
+    "indexableRoutes": 94,
+    "sitemapRoutes": 94,
     "explicitlyExcluded": 6,
     "routesWithFindings": 0,
     "siteFindings": 0,
-    "oneContextualIncoming": 5,
-    "relationshipEdges": 93
+    "oneContextualIncoming": 10,
+    "relationshipEdges": 116
   },
   "excluded": [
     {
@@ -180,8 +180,18 @@
       "kind": "editorial-related"
     },
     {
+      "from": "/games/b-17-flying-fortress/",
+      "to": "/games/1942/",
+      "kind": "editorial-related"
+    },
+    {
       "from": "/games/banana-banana-ducky/",
       "to": "/games/hop-bunny/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/beechwood-wastes/",
+      "to": "/tools/what-would-win/",
       "kind": "editorial-related"
     },
     {
@@ -225,6 +235,11 @@
       "kind": "editorial-related"
     },
     {
+      "from": "/games/class-clown/",
+      "to": "/games/sick-of-your-sh-t/",
+      "kind": "editorial-related"
+    },
+    {
       "from": "/games/defend-the-keep/",
       "to": "/games/briarhold/",
       "kind": "editorial-related"
@@ -252,6 +267,21 @@
     {
       "from": "/games/dust-on-the-river/",
       "to": "/books/dust-on-the-river/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/explorers/",
+      "to": "/games/long-noon/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/explorers/",
+      "to": "/games/simpson-desert-crossing/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/i-have-a-printer/",
+      "to": "/games/wonky-vehicle-lab/",
       "kind": "editorial-related"
     },
     {
@@ -336,6 +366,11 @@
     },
     {
       "from": "/games/reef-sweep/",
+      "to": "/games/spin-vector/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/reef-sweep/",
       "to": "/pocket-audio/pocket-chordsmith/",
       "kind": "editorial-related"
     },
@@ -350,6 +385,31 @@
       "kind": "editorial-related"
     },
     {
+      "from": "/games/shovel-kid-tycoon/",
+      "to": "/games/possum-cafe/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/sick-of-your-sh-t/",
+      "to": "/games/class-clown/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/sick-of-your-sh-t/",
+      "to": "/games/i-have-a-printer/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/simpson-desert-crossing/",
+      "to": "/games/explorers/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/simpson-desert-crossing/",
+      "to": "/games/long-noon/",
+      "kind": "editorial-related"
+    },
+    {
       "from": "/games/sober/",
       "to": "/books/sober/",
       "kind": "editorial-related"
@@ -357,6 +417,11 @@
     {
       "from": "/games/sober/",
       "to": "/games/drink/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/games/spin-vector/",
+      "to": "/games/reef-sweep/",
       "kind": "editorial-related"
     },
     {
@@ -395,6 +460,11 @@
       "kind": "editorial-related"
     },
     {
+      "from": "/games/the-last-guard/",
+      "to": "/games/the-last-guard-2/",
+      "kind": "editorial-related"
+    },
+    {
       "from": "/games/towtal-chaos/",
       "to": "/games/party-bus/",
       "kind": "editorial-related"
@@ -402,6 +472,16 @@
     {
       "from": "/games/towtal-chaos/",
       "to": "/games/wonky-vehicle-lab/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/music/billions-of-years/",
+      "to": "/music/maccas-chai-at-midnight/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/music/billions-of-years/",
+      "to": "/music/pull-up-another-chair/",
       "kind": "editorial-related"
     },
     {
@@ -437,6 +517,21 @@
     {
       "from": "/music/lofi-and-chill-pack-ost/",
       "to": "/games/pocket-fish-tank/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/music/maccas-chai-at-midnight/",
+      "to": "/music/billions-of-years/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/music/pull-up-another-chair/",
+      "to": "/music/billions-of-years/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/music/pull-up-another-chair/",
+      "to": "/music/maccas-chai-at-midnight/",
       "kind": "editorial-related"
     },
     {
@@ -503,6 +598,26 @@
       "from": "/pocket-audio/pocket-dj/",
       "to": "/pocket-audio/pocket-chordsmith/",
       "kind": "editorial-related"
+    },
+    {
+      "from": "/tools/samfa12-bookshop/",
+      "to": "/books/dust-on-the-river/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/tools/samfa12-bookshop/",
+      "to": "/books/toknight/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/tools/samfa12-bookshop/",
+      "to": "/books/what-we-save/",
+      "kind": "editorial-related"
+    },
+    {
+      "from": "/tools/spawn-7-bench/",
+      "to": "/games/the-horde/",
+      "kind": "editorial-related"
     }
   ],
   "routes": [
@@ -540,19 +655,25 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -566,6 +687,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -580,6 +704,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -589,6 +715,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -612,19 +740,25 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -638,6 +772,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -649,15 +786,19 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/godot-addon/",
         "/pocket-audio/pocket-chordsmith/",
         "/pocket-audio/pocket-daw/",
         "/pocket-audio/pocket-dj/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/"
       ],
-      "localAssetCount": 21,
+      "localAssetCount": 24,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -701,17 +842,23 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -725,6 +872,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -736,12 +886,16 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/godot-addon/",
         "/pocket-audio/pocket-chordsmith/",
         "/pocket-audio/pocket-daw/",
         "/pocket-audio/pocket-dj/",
         "/reef-for-good/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -794,18 +948,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -819,6 +979,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -833,6 +996,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -842,15 +1007,19 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/apps/pocket-audio-handoff/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/"
       ],
-      "localAssetCount": 14,
+      "localAssetCount": 16,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -1017,18 +1186,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -1042,6 +1217,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -1056,6 +1234,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -1065,6 +1245,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -1089,7 +1271,7 @@
         "/books/toknight/",
         "/books/what-we-save/"
       ],
-      "localAssetCount": 22,
+      "localAssetCount": 23,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -1264,11 +1446,13 @@
       "inSitemap": true,
       "incoming": [
         "/books/",
-        "/games/dust-on-the-river/"
+        "/games/dust-on-the-river/",
+        "/tools/samfa12-bookshop/"
       ],
       "incomingMain": [
         "/books/",
-        "/games/dust-on-the-river/"
+        "/games/dust-on-the-river/",
+        "/tools/samfa12-bookshop/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -1591,12 +1775,14 @@
       "incoming": [
         "/books/",
         "/books/jason-proud/",
-        "/books/toknight-2-the-fire-beneath/"
+        "/books/toknight-2-the-fire-beneath/",
+        "/tools/samfa12-bookshop/"
       ],
       "incomingMain": [
         "/books/",
         "/books/jason-proud/",
-        "/books/toknight-2-the-fire-beneath/"
+        "/books/toknight-2-the-fire-beneath/",
+        "/tools/samfa12-bookshop/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -1625,14 +1811,16 @@
         "/books/",
         "/books/no-wall-to-hold/",
         "/books/the-broken-road/",
-        "/books/the-wall-that-lied/"
+        "/books/the-wall-that-lied/",
+        "/tools/samfa12-bookshop/"
       ],
       "incomingMain": [
         "/",
         "/books/",
         "/books/no-wall-to-hold/",
         "/books/the-broken-road/",
-        "/books/the-wall-that-lied/"
+        "/books/the-wall-that-lied/",
+        "/tools/samfa12-bookshop/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -1680,19 +1868,25 @@
         "/books/toknight/",
         "/books/what-we-save/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -1706,6 +1900,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -1720,6 +1917,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -1729,6 +1928,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -1736,19 +1937,25 @@
         "/",
         "/about/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
         "/games/chrome-coalition-warlords/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -1762,6 +1969,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -1771,7 +1981,7 @@
         "/games/towtal-chaos/",
         "/games/wonky-vehicle-lab/"
       ],
-      "localAssetCount": 44,
+      "localAssetCount": 53,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -1794,10 +2004,12 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/b-17-flying-fortress/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/b-17-flying-fortress/",
         "/updates/"
       ],
       "localAssetCount": 11,
@@ -1811,6 +2023,36 @@
       ],
       "findings": [],
       "advisories": []
+    },
+    {
+      "route": "/games/b-17-flying-fortress/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/b-17-flying-fortress/",
+      "title": "B-17: Flying Fortress | On Spawn | Samfa12",
+      "description": "Crew a B-17 with friends in a cooperative aerial adventure.",
+      "h1": [
+        "B-17: Flying Fortress"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/"
+      ],
+      "incomingMain": [
+        "/games/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": [
+        "one contextual incoming page; review only when a genuine relationship exists"
+      ]
     },
     {
       "route": "/games/banana-banana-ducky/",
@@ -1841,6 +2083,36 @@
       ],
       "findings": [],
       "advisories": []
+    },
+    {
+      "route": "/games/beechwood-wastes/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/beechwood-wastes/",
+      "title": "Beechwood Wastes | On Spawn | Samfa12",
+      "description": "Explore an absurd post-apocalyptic version of Beechwood, with rival crews, a flying cow and a power-grid showdown.",
+      "h1": [
+        "Beechwood Wastes"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/"
+      ],
+      "incomingMain": [
+        "/games/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": [
+        "one contextual incoming page; review only when a genuine relationship exists"
+      ]
     },
     {
       "route": "/games/breakfast-beat-down/",
@@ -2082,6 +2354,66 @@
       "advisories": []
     },
     {
+      "route": "/games/class-clown/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/class-clown/",
+      "title": "Class Clown | On Spawn | Samfa12",
+      "description": "Pull classroom pranks, make your classmates laugh and try not to catch the teacher’s attention.",
+      "h1": [
+        "Class Clown"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/games/sick-of-your-sh-t/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/games/sick-of-your-sh-t/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/clay-target/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/clay-target/",
+      "title": "Clay &amp; Target: Competition Shooting Simulator | On Spawn | Samfa12",
+      "description": "Try virtual clay and target competitions and compare your scores on online leaderboards.",
+      "h1": [
+        "Clay & Target: Competition Shooting Simulator"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/"
+      ],
+      "incomingMain": [
+        "/games/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": [
+        "one contextual incoming page; review only when a genuine relationship exists"
+      ]
+    },
+    {
       "route": "/games/cursed-cutter-guide/",
       "kind": "product",
       "canonical": "https://samfa12.com/games/cursed-cutter-guide/",
@@ -2236,6 +2568,36 @@
       "advisories": []
     },
     {
+      "route": "/games/explorers/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/explorers/",
+      "title": "Explorers | On Spawn | Samfa12",
+      "description": "Follow mysterious signals, photograph cryptids and fill your explorer passport across a playable Earth.",
+      "h1": [
+        "Explorers"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/games/simpson-desert-crossing/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/games/simpson-desert-crossing/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
       "route": "/games/gremlin-grenade-pinball/",
       "kind": "product",
       "canonical": "https://samfa12.com/games/gremlin-grenade-pinball/",
@@ -2282,6 +2644,38 @@
       "incomingMain": [
         "/games/",
         "/games/banana-banana-ducky/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/i-have-a-printer/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/i-have-a-printer/",
+      "title": "I Have a Printer | On Spawn | Samfa12",
+      "description": "Sit in a late-eighties home office, type a message and watch an 80-column, nine-pin dot-matrix printer bring it to paper.",
+      "h1": [
+        "I Have a Printer"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/",
+        "/games/",
+        "/games/sick-of-your-sh-t/"
+      ],
+      "incomingMain": [
+        "/",
+        "/games/",
+        "/games/sick-of-your-sh-t/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -2345,10 +2739,14 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/explorers/",
+        "/games/simpson-desert-crossing/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/explorers/",
+        "/games/simpson-desert-crossing/",
         "/updates/"
       ],
       "localAssetCount": 11,
@@ -2564,11 +2962,13 @@
       "incoming": [
         "/",
         "/games/",
+        "/games/shovel-kid-tycoon/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/games/",
+        "/games/shovel-kid-tycoon/",
         "/updates/"
       ],
       "localAssetCount": 10,
@@ -2658,12 +3058,14 @@
       "incoming": [
         "/",
         "/games/",
+        "/games/spin-vector/",
         "/music/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/games/",
+        "/games/spin-vector/",
         "/music/",
         "/updates/"
       ],
@@ -2698,6 +3100,100 @@
         "/games/",
         "/games/td-pack/",
         "/music/tower-defense-pack-ost/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/shovel-kid-tycoon/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/shovel-kid-tycoon/",
+      "title": "Shovel Kid Tycoon | On Spawn | Samfa12",
+      "description": "Shovel snow, rake leaves and mow lawns around Maple Court as the seasons change.",
+      "h1": [
+        "Shovel Kid Tycoon"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/"
+      ],
+      "incomingMain": [
+        "/games/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": [
+        "one contextual incoming page; review only when a genuine relationship exists"
+      ]
+    },
+    {
+      "route": "/games/sick-of-your-sh-t/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/sick-of-your-sh-t/",
+      "title": "Sick of Your Sh*t | On Spawn | Samfa12",
+      "description": "Quit your diner job after one pickle too many and take on ten levels of everyday annoyances.",
+      "h1": [
+        "Sick of Your Sh*t"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/",
+        "/games/",
+        "/games/class-clown/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/",
+        "/games/",
+        "/games/class-clown/",
+        "/updates/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "VideoGame",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/games/simpson-desert-crossing/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/games/simpson-desert-crossing/",
+      "title": "Simpson Desert Crossing Simulator | On Spawn | Samfa12",
+      "description": "Plan a virtual Simpson Desert crossing from Birdsville, pick a vehicle and explore the dunes with friends.",
+      "h1": [
+        "Simpson Desert Crossing Simulator"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/games/",
+        "/games/explorers/"
+      ],
+      "incomingMain": [
+        "/games/",
+        "/games/explorers/"
       ],
       "localAssetCount": 9,
       "jsonLdStatus": "parsed",
@@ -2760,11 +3256,13 @@
       "incoming": [
         "/games/",
         "/games/red-line/",
+        "/games/reef-sweep/",
         "/updates/"
       ],
       "incomingMain": [
         "/games/",
         "/games/red-line/",
+        "/games/reef-sweep/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2829,12 +3327,14 @@
         "/",
         "/books/the-bell-in-the-mist/",
         "/games/",
+        "/tools/spawn-7-bench/",
         "/updates/"
       ],
       "incomingMain": [
         "/",
         "/books/the-bell-in-the-mist/",
         "/games/",
+        "/tools/spawn-7-bench/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2864,6 +3364,7 @@
         "/games/",
         "/games/1942/",
         "/games/defend-the-keep/",
+        "/games/the-last-guard/",
         "/updates/"
       ],
       "incomingMain": [
@@ -2871,6 +3372,7 @@
         "/games/",
         "/games/1942/",
         "/games/defend-the-keep/",
+        "/games/the-last-guard/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -2961,10 +3463,12 @@
       "inSitemap": true,
       "incoming": [
         "/games/",
+        "/games/i-have-a-printer/",
         "/games/towtal-chaos/"
       ],
       "incomingMain": [
         "/games/",
+        "/games/i-have-a-printer/",
         "/games/towtal-chaos/"
       ],
       "localAssetCount": 9,
@@ -3014,18 +3518,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3039,6 +3549,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3052,6 +3565,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -3061,6 +3576,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3113,18 +3630,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3138,6 +3661,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3151,6 +3677,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -3160,6 +3688,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3214,18 +3744,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3239,6 +3775,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3252,6 +3791,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -3261,6 +3802,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3270,9 +3813,11 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/"
       ],
-      "localAssetCount": 15,
+      "localAssetCount": 17,
       "jsonLdStatus": "parsed",
       "jsonLdTypes": [
         "Organization",
@@ -3288,7 +3833,7 @@
       "kind": "product",
       "canonical": "https://samfa12.com/music/billions-of-years/",
       "title": "Billions of Years | Samfa12",
-      "description": "Play the Billions of Years and Permission to Fall interactive music videos on Spawn, or listen to Samfa12’s ten-track album on Spotify.",
+      "description": "Explore three interactive music videos on Spawn or stream Samfa12’s Billions of Years album on Spotify.",
       "h1": [
         "Billions of Years"
       ],
@@ -3296,11 +3841,15 @@
       "incoming": [
         "/music/",
         "/music/drink-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/updates/"
       ],
       "incomingMain": [
         "/music/",
         "/music/drink-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -3384,6 +3933,72 @@
       "advisories": []
     },
     {
+      "route": "/music/maccas-chai-at-midnight/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/music/maccas-chai-at-midnight/",
+      "title": "Macca’s Chai at Midnight | Interactive music video | Samfa12",
+      "description": "Revisit a memory from Broken Hill: two people under a sky full of stars, with chai in hand.",
+      "h1": [
+        "Macca’s Chai at Midnight"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/",
+        "/music/",
+        "/music/billions-of-years/",
+        "/music/pull-up-another-chair/",
+        "/updates/"
+      ],
+      "incomingMain": [
+        "/",
+        "/music/",
+        "/music/billions-of-years/",
+        "/music/pull-up-another-chair/",
+        "/updates/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/music/pull-up-another-chair/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/music/pull-up-another-chair/",
+      "title": "Pull Up Another Chair – Merry Xmas | Interactive music video | Samfa12",
+      "description": "A Christmas lyric film about belonging around the world, then explore the places featured in the video.",
+      "h1": [
+        "Pull Up Another Chair – Merry Xmas"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/music/",
+        "/music/billions-of-years/"
+      ],
+      "incomingMain": [
+        "/music/",
+        "/music/billions-of-years/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "CreativeWork",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
       "route": "/music/tower-defense-pack-ost/",
       "kind": "product",
       "canonical": "https://samfa12.com/music/tower-defense-pack-ost/",
@@ -3452,18 +4067,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3477,6 +4098,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3491,6 +4115,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/godot-addon/",
         "/pocket-audio/pocket-chordsmith/",
@@ -3499,6 +4125,8 @@
         "/privacy/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3709,18 +4337,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3734,6 +4368,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3748,6 +4385,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -3756,6 +4395,8 @@
         "/pocket-audio/pocket-dj/",
         "/reef-for-good/",
         "/stats/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3837,18 +4478,24 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/briarhold/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3862,6 +4509,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -3876,6 +4526,8 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/",
         "/pocket-audio/godot-addon/",
@@ -3884,6 +4536,8 @@
         "/pocket-audio/pocket-dj/",
         "/privacy/",
         "/reef-for-good/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/",
         "/updates/"
       ],
@@ -3903,6 +4557,66 @@
       ]
     },
     {
+      "route": "/tools/samfa12-bookshop/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/tools/samfa12-bookshop/",
+      "title": "Samfa12’s Bookshop | On Spawn | Samfa12",
+      "description": "Visit a cosy bookshop at dusk, sit beside the fire and browse sample chapters of Samfa12’s novels.",
+      "h1": [
+        "Samfa12’s Bookshop"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/apps/",
+        "/books/"
+      ],
+      "incomingMain": [
+        "/apps/",
+        "/books/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": []
+    },
+    {
+      "route": "/tools/spawn-7-bench/",
+      "kind": "product",
+      "canonical": "https://samfa12.com/tools/spawn-7-bench/",
+      "title": "Spawn 7 Bench | On Spawn | Samfa12",
+      "description": "Explore a series of real-time graphics and CPU workloads to see how your device handles Spawn 7.",
+      "h1": [
+        "Spawn 7 Bench"
+      ],
+      "inSitemap": true,
+      "incoming": [
+        "/apps/"
+      ],
+      "incomingMain": [
+        "/apps/"
+      ],
+      "localAssetCount": 9,
+      "jsonLdStatus": "parsed",
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "SoftwareApplication",
+        "BreadcrumbList"
+      ],
+      "findings": [],
+      "advisories": [
+        "one contextual incoming page; review only when a genuine relationship exists"
+      ]
+    },
+    {
       "route": "/tools/what-would-win/",
       "kind": "product",
       "canonical": "https://samfa12.com/tools/what-would-win/",
@@ -3915,11 +4629,13 @@
       "incoming": [
         "/apps/",
         "/games/",
+        "/games/beechwood-wastes/",
         "/updates/"
       ],
       "incomingMain": [
         "/apps/",
         "/games/",
+        "/games/beechwood-wastes/",
         "/updates/"
       ],
       "localAssetCount": 9,
@@ -3968,17 +4684,23 @@
         "/books/what-we-save/",
         "/games/",
         "/games/1942/",
+        "/games/b-17-flying-fortress/",
         "/games/banana-banana-ducky/",
+        "/games/beechwood-wastes/",
         "/games/breakfast-beat-down/",
         "/games/breakfast-beat/",
         "/games/bug-maze-td/",
         "/games/bug-swarm-guide/",
+        "/games/class-clown/",
+        "/games/clay-target/",
         "/games/cursed-cutter-guide/",
         "/games/defend-the-keep/",
         "/games/drink/",
         "/games/dust-on-the-river/",
+        "/games/explorers/",
         "/games/gremlin-grenade-pinball/",
         "/games/hop-bunny/",
+        "/games/i-have-a-printer/",
         "/games/lofi-and-chill-pack/",
         "/games/long-noon/",
         "/games/mandible-wars/",
@@ -3992,6 +4714,9 @@
         "/games/red-line/",
         "/games/reef-sweep/",
         "/games/ship-blockade/",
+        "/games/shovel-kid-tycoon/",
+        "/games/sick-of-your-sh-t/",
+        "/games/simpson-desert-crossing/",
         "/games/sober/",
         "/games/spin-vector/",
         "/games/td-pack/",
@@ -4003,12 +4728,16 @@
         "/music/billions-of-years/",
         "/music/drink-ost/",
         "/music/lofi-and-chill-pack-ost/",
+        "/music/maccas-chai-at-midnight/",
+        "/music/pull-up-another-chair/",
         "/music/tower-defense-pack-ost/",
         "/pocket-audio/godot-addon/",
         "/pocket-audio/pocket-chordsmith/",
         "/pocket-audio/pocket-daw/",
         "/pocket-audio/pocket-dj/",
         "/reef-for-good/",
+        "/tools/samfa12-bookshop/",
+        "/tools/spawn-7-bench/",
         "/tools/what-would-win/"
       ],
       "incomingMain": [

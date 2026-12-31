@@ -143,6 +143,12 @@
           "url": "https://www.spawn.co/@samfa12/samfa12-s-the-last-guard-spawn-edition",
           "identity": "Separate Spawn edition of The Last Guard",
           "access": "Public page verified without sign-in on 2026-11-13; live gameplay not tested"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/the-last-guard-spawn-7-edition-2",
+          "identity": "The Last Guard: Spawn 7 Edition on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "engineReview": {
@@ -279,6 +285,12 @@
           "url": "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator?c=tseah",
           "identity": "Playable What Would Win visualiser on Spawn",
           "access": "read-public-source"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/samfa12-s-what-would-win-creature-battle-simulator",
+          "identity": "Samfa12's \"What Would Win\": Creature Battle Simulator on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ]
     },
@@ -532,6 +544,12 @@
           "access": "read-public-source",
           "reviewedAt": "2026-11-27",
           "notes": "The public listing returned HTTP 200 and identifies Gremlin Grenade Pinball. Sam confirmed the Spawn version is live. Gameplay and feature parity with the itch.io prototype were not checked."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/gremlin-grenade-pinball",
+          "identity": "Gremlin Grenade Pinball on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "engineReview": {
@@ -548,6 +566,12 @@
           "url": "https://samfa12.itch.io/wonky-vehicle-lab",
           "identity": "samfa12.itch.io /wonky-vehicle-lab",
           "access": "read-public-source"
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/wonky-vehicle-lab",
+          "identity": "Wonky Vehicle Lab on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "engineReview": {
@@ -1120,6 +1144,12 @@
           "access": "read-public-source",
           "reviewedAt": "2026-12-14",
           "notes": "Creator supplied the play URL. The public play page title confirms the interactive music video; no release date or gameplay details inferred."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video",
+          "identity": "Macca’s Chai at Midnight - Immersive Music Video on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ]
     },
@@ -1364,6 +1394,12 @@
           "access": "verified-release-records; public text extraction limited",
           "reviewedAt": "2026-11-13",
           "notes": "Build 39 public publication verified against release receipt and current public store confirmation, 2026-11-13. CTF, touch movement and objective bots; no claim that network issues are solved."
+        },
+        {
+          "url": "https://www.spawn.co/@samfa12/chrome-coalition",
+          "identity": "Chrome Coalition on Spawn",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31"
         }
       ],
       "engineReview": {
@@ -1495,6 +1531,182 @@
           "identity": "Direct Spawn play page",
           "access": "read-public-source",
           "reviewedAt": "2026-12-24"
+        }
+      ]
+    },
+    "game-sick-of-your-sh-t": {
+      "disposition": "create",
+      "landingPath": "/games/sick-of-your-sh-t/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/sick-of-your-sh-t",
+          "identity": "Sick of Your Sh*t by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-explorers": {
+      "disposition": "create",
+      "landingPath": "/games/explorers/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/explorers",
+          "identity": "Explorers by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-i-have-a-printer": {
+      "disposition": "create",
+      "landingPath": "/games/i-have-a-printer/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/i-have-a-printer",
+          "identity": "I Have a Printer by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-class-clown": {
+      "disposition": "create",
+      "landingPath": "/games/class-clown/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/class-clown",
+          "identity": "Class Clown by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-b-17-flying-fortress": {
+      "disposition": "create",
+      "landingPath": "/games/b-17-flying-fortress/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/b-17-flying-fortress",
+          "identity": "B-17: Flying Fortress by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-shovel-kid-tycoon": {
+      "disposition": "create",
+      "landingPath": "/games/shovel-kid-tycoon/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/shovel-kid-tycoon",
+          "identity": "Shovel Kid Tycoon by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-clay-target": {
+      "disposition": "create",
+      "landingPath": "/games/clay-target/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/clay-target-competition-shooting-simulator",
+          "identity": "Clay & Target: Competition Shooting Simulator by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        },
+        {
+          "url": "https://www.spawn.co/@clayman/les-lacets-du-bois",
+          "identity": "Les Lacets du Bois by @clayman",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Official public listing identifies Clay & Target as the parent project; community mod, not a Samfa12 release."
+        }
+      ]
+    },
+    "game-simpson-desert-crossing": {
+      "disposition": "create",
+      "landingPath": "/games/simpson-desert-crossing/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/simpson-desert-crossing-simulator",
+          "identity": "Simpson Desert Crossing Simulator by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "game-beechwood-wastes": {
+      "disposition": "create",
+      "landingPath": "/games/beechwood-wastes/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/beechwood-wastes",
+          "identity": "Beechwood Wastes by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "music-maccas-chai-at-midnight": {
+      "disposition": "create",
+      "landingPath": "/music/maccas-chai-at-midnight/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/maccas-chai-at-midnight-immersive-music-video",
+          "identity": "Macca’s Chai at Midnight by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "music-pull-up-another-chair": {
+      "disposition": "create",
+      "landingPath": "/music/pull-up-another-chair/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/pull-up-another-chair-merry-xmas",
+          "identity": "Pull Up Another Chair – Merry Xmas by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "app-samfa12-bookshop": {
+      "disposition": "create",
+      "landingPath": "/tools/samfa12-bookshop/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/samfa12-s-bookshop",
+          "identity": "Samfa12’s Bookshop by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
+        }
+      ]
+    },
+    "app-spawn-7-bench": {
+      "disposition": "create",
+      "landingPath": "/tools/spawn-7-bench/",
+      "sources": [
+        {
+          "url": "https://www.spawn.co/@samfa12/spawn-7-bench",
+          "identity": "Spawn 7 Bench by @samfa12, official public Spawn listing",
+          "access": "read-public-source",
+          "reviewedAt": "2026-12-31",
+          "notes": "Public listing title, description and official OG box artwork verified; no testing of gameplay or compatibility claimed."
         }
       ]
     }

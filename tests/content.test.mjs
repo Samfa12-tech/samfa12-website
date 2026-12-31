@@ -153,9 +153,9 @@ test("descriptive SEO titles stay aligned across generated metadata", () => {
   for (const plan of manifest.products.filter((item)=>item.action==="create" && copy[item.id]?.seoTitle)) {
     const source = fs.readFileSync(path.join(root,safeRoute(plan.path)),"utf8");
     const title = `${copy[plan.id].seoTitle} | Samfa12`;
-    assert.ok(source.includes(`<title>${title}</title>`),plan.id);
-    assert.ok(source.includes(`<meta property="og:title" content="${title}"`),plan.id);
-    assert.ok(source.includes(`<meta name="twitter:title" content="${title}"`),plan.id);
+    assert.ok(source.includes(`<title>${html(title)}</title>`),plan.id);
+    assert.ok(source.includes(`<meta property="og:title" content="${html(title)}"`),plan.id);
+    assert.ok(source.includes(`<meta name="twitter:title" content="${html(title)}"`),plan.id);
     const graph = JSON.parse(source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
     assert.equal(graph.find((item)=>item["@type"]==="WebPage").name,title,plan.id);
   }
@@ -312,7 +312,7 @@ test("saved generated cards retain Play action labels and exclude Horde informat
     assert.ok(links.length, id);
     return savedCardFixture(type, id, links, { browserPlayable: card.match(/data-browser-playable="(true)"/)?.[1] });
   });
-  assert.deepEqual(savedCardLabels(cards), [["itch.io"], ["Browser"], ["Browser", "Spawn.co"], ["Browser", "Wavedash"]]);
+  assert.deepEqual(savedCardLabels(cards), [["Spawn.co"], ["Browser"], ["Browser", "Spawn.co"], ["Browser", "Wavedash"]]);
 });
 
 test("saved-card adapter uses visible Play text when metadata is absent, not arbitrary local routes", () => {
@@ -367,7 +367,7 @@ test('withdrawn book itch links stay out of public pages while exceptions remain
 
 test("Spawn labels include the verified catalogue links", () => {
   const ids=catalogue.filter(p=>catalogueContext.deriveGameCatalogueLabels(p,p.links||[]).includes("Spawn.co")).map(p=>p.id).sort();
-  assert.deepEqual(ids, ["app-pocket-chordsmith","game-1942","game-briarhold","game-chrome-coalition","game-defend-the-keep","game-dust-on-the-river","game-long-noon","game-party-bus","game-possum-cafe","game-red-line","game-sober","game-spin-vector","game-the-horde","game-the-last-guard","music-billions-of-years"]);
+  assert.deepEqual(ids, ["app-pocket-chordsmith","app-samfa12-bookshop","app-spawn-7-bench","app-what-would-win","game-1942","game-b-17-flying-fortress","game-beechwood-wastes","game-briarhold","game-chrome-coalition","game-class-clown","game-clay-target","game-defend-the-keep","game-dust-on-the-river","game-explorers","game-gremlin-grenade-pinball","game-i-have-a-printer","game-long-noon","game-party-bus","game-possum-cafe","game-red-line","game-shovel-kid-tycoon","game-sick-of-your-sh-t","game-simpson-desert-crossing","game-sober","game-spin-vector","game-the-horde","game-the-last-guard","game-wonky-vehicle-lab","music-billions-of-years","music-maccas-chai-at-midnight","music-pull-up-another-chair"]);
   const briar=catalogue.find(p=>p.id==="game-briarhold");
   assert.match(briar.links[0].url,/spawn\.co/);
   assert.match(briar.status,/Active edition/);
@@ -475,4 +475,24 @@ test("1942 has its own playable listing and official gameplay artwork", () => {
  assert.ok(page.includes("1942-carrier-1280-v2.webp"));
  assert.ok(page.includes("1942-flight-1280-v2.webp"));
  assert.ok(fs.readFileSync(path.join(root,"games/index.html"),"utf8").includes(p.detailUrl));
+});
+
+
+test("Fresh Spawn releases have static homepage, detail and catalogue links", () => {
+  const home = fs.readFileSync(path.join(root,"index.html"),"utf8");
+  const section = home.split('id="fresh-from-spawn"')[1].split('</section>')[0];
+  for (const id of ["game-sick-of-your-sh-t", "music-maccas-chai-at-midnight", "game-i-have-a-printer"]) {
+    const record = catalogue.find(p => p.id === id);
+    assert.ok(section.includes(`href="${record.detailUrl}"`), id);
+    assert.ok(section.includes(`href="${record.links[0].url}"`), id);
+    assert.ok(section.includes(record.thumbnail), id);
+    const page = fs.readFileSync(path.join(root,safeRoute(record.detailUrl)),"utf8");
+    assert.ok(page.includes(`href="${record.links[0].url}"`), id);
+  }
+  const video = fs.readFileSync(path.join(root,"music/maccas-chai-at-midnight/index.html"),"utf8");
+  assert.match(video, /"@type":"CreativeWork"/);
+  assert.doesNotMatch(video, /"@type":"MusicAlbum"/);
+  assert.ok(fs.readFileSync(path.join(root,"music/billions-of-years/index.html"),"utf8").includes('href="/music/maccas-chai-at-midnight/"'));
+  assert.ok(catalogue.find(p=>p.id==="game-the-last-guard").links.some(l=>l.url.endsWith("the-last-guard-spawn-7-edition-2")));
+  assert.ok(catalogue.find(p=>p.id==="game-chrome-coalition").links.some(l=>l.url.endsWith("/@samfa12/chrome-coalition")));
 });
