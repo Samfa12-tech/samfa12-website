@@ -1370,7 +1370,20 @@
         ]
       }
     ],
-    "updates": []
+    "updates": [
+      {
+        "id": "wonky-spawn-splash-bash-december-2026",
+        "kind": "release",
+        "date": "2026-12-28",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Splash Bash opens Track 10",
+        "summary": "Track 10 is available from the start. Sketch a flying contraption, launch it from the pier and see how far it travels before splashdown. Your longest single flight counts on the Splash Bash leaderboard.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/wonky-vehicle-lab"
+        ]
+      }
+    ]
   },
   "game-td-pack": {
     "intro": "Samfa12 Tower Defense Pack brings bite-sized tower-defence games together on Android. Breakfast Beat, Ship Blockade, Bug Maze TD, Coop Guard TD and Library Lockdown TD each have their own theme, towers, enemies and music.",
@@ -1891,6 +1904,18 @@
         "dateMeaning": "Spawn public changelog date",
         "title": "The fortress stalls close at night",
         "summary": "In the Spawn edition, shop stalls close when the bell rings and reopen at dawn. A war horn and a brief red flash mark the start of the night, so you know when to leave the stalls and get back to the defence.",
+        "platform": "Spawn edition",
+        "sources": [
+          "https://www.spawn.co/@samfa12/samfa12-s-briarhold-fortress-defence"
+        ]
+      },
+      {
+        "id": "briarhold-spawn-first-blood-december-2026",
+        "kind": "release",
+        "date": "2026-12-28",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "First Blood on the west wall",
+        "summary": "Ring the bell to start a defence against 640 attackers. Chain eight kills to clear weapon heat and charge bolts. The Spawn edition also supports portrait and landscape controls and refreshes the fortress equipment artwork.",
         "platform": "Spawn edition",
         "sources": [
           "https://www.spawn.co/@samfa12/samfa12-s-briarhold-fortress-defence"
@@ -2964,6 +2989,18 @@
         "sources": [
           "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
         ]
+      },
+      {
+        "id": "sick-spawn-double-tips-december-2026",
+        "kind": "release",
+        "date": "2026-12-31",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Double Tips and a new final ticket",
+        "summary": "The Double Tips trophy rewards five knockouts without losing a heart and doubles trick payouts. The final ticket now shows tips, time and hearts, alongside revised impact effects and lighter mobile lighting.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/sick-of-your-sh-t"
+        ]
       }
     ]
   },
@@ -2989,6 +3026,32 @@
     "relatedIds": [
       "game-simpson-desert-crossing",
       "game-long-noon"
+    ],
+    "updates": [
+      {
+        "id": "explorers-spawn-dents-tell-stories-december-2026",
+        "kind": "release",
+        "date": "2026-12-27",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Dents tell stories",
+        "summary": "Your Explorer 4x4s, utes and motorbike show collision damage based on where the impact happened and its strength. Dents remain when you park the vehicle.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/explorers"
+        ]
+      },
+      {
+        "id": "explorers-spawn-new-earth-december-2026",
+        "kind": "release",
+        "date": "2026-12-30",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Explorers on the new Earth",
+        "summary": "Continue exploring the updated Earth with the Explorer vehicles and cryptid tracker. The Passport offers field briefings, the calendar lists events and the Loch Ness tracker follows the new encounter countdown.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/explorers"
+        ]
+      }
     ]
   },
   "game-i-have-a-printer": {
@@ -3210,6 +3273,20 @@
     ],
     "relatedIds": [
       "game-the-horde"
+    ],
+    "updates": [
+      {
+        "id": "spawn-7-bench-one-tap-start-december-2026",
+        "kind": "release",
+        "date": "2026-12-31",
+        "dateMeaning": "Spawn public changelog date",
+        "title": "Start the benchmark with one tap",
+        "summary": "Start a benchmark immediately and see your results before entering a device model to post to the comparison table. The benchmark remembers your model for later runs.",
+        "platform": "Spawn",
+        "sources": [
+          "https://www.spawn.co/@samfa12/spawn-7-bench"
+        ]
+      }
     ]
   }
 }
